@@ -349,6 +349,13 @@
   @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}
   .packet-note{margin-top:14px;font-size:14.5px;color:var(--ink-soft);min-height:22px}
   .packet-note .serif{font-style:italic;font-size:16.5px;color:var(--ink)}
+  a.packet{display:block;text-decoration:none}
+  .start-guessing{
+    display:inline-flex;align-items:center;min-height:52px;padding:14px 28px;border-radius:999px;
+    background:var(--green-deep);color:var(--cream);font-size:16px;font-weight:600;text-decoration:none;
+    transition:background .25s,transform .25s;
+  }
+  .start-guessing:hover{background:var(--green-dark);transform:translateY(-1px)}
 
   /* all seeds list */
   .all-seeds{margin-top:clamp(64px,9vh,96px)}

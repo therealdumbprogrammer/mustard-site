@@ -1,0 +1,231 @@
+---
+import entries from '../../data/is-it-in-the-bible/entries.json';
+---
+<section class="seed-game" aria-label="Is it actually in the Bible?">
+  <div class="how">
+    <p class="how-eyebrow">how it works</p>
+    <p class="how-intent">
+      We sit under Scripture, not above it. Like the Bereans, we check what
+      we think we know against the Word itself <span class="how-ref">(Acts 17:11)</span> —
+      gently, never to mock, always to learn.
+    </p>
+    <div class="how-card" aria-hidden="true">
+      <p class="how-claim">&ldquo;Jonah was swallowed by a whale.&rdquo;</p>
+      <div class="how-chips">
+        <span>It&rsquo;s in the Bible</span>
+        <span>The Bible doesn&rsquo;t say it</span>
+        <span>Scripture says otherwise</span>
+      </div>
+      <p class="how-blur">Then the reveal: the verdict, what Scripture actually
+      says, the references to read for yourself, and why we believed it.</p>
+    </div>
+    <p class="how-note">That one is just an example. Yours begins below — guess first, then see.</p>
+  </div>
+
+  <div class="play" id="play">
+    <div class="play-meta">
+      <span id="progress">seed 1 of 45</span>
+      <span id="score" aria-live="polite"></span>
+    </div>
+    <div class="claim-card">
+      <p class="claim-label">true, or just familiar?</p>
+      <p class="claim" id="claim"></p>
+      <div class="options" id="options" role="group" aria-label="Your guess">
+        <button type="button" data-guess="in">It&rsquo;s in the Bible</button>
+        <button type="button" data-guess="not">The Bible doesn&rsquo;t say it</button>
+        <button type="button" data-guess="otherwise">Scripture says otherwise</button>
+      </div>
+      <div class="reveal-panel" id="revealPanel" hidden>
+        <p class="verdict-row">
+          <span class="verdict-badge" id="verdictBadge"></span>
+          <span class="verdict-note" id="verdictNote" aria-live="polite"></span>
+        </p>
+        <h3>What Scripture actually says</h3>
+        <p id="closestText"></p>
+        <ul class="ref-cards" id="refCards"></ul>
+        <p id="explanation"></p>
+        <h3>Why we believe it</h3>
+        <p id="whyBelieve"></p>
+        <div id="originWrap" hidden>
+          <h3>Where it came from</h3>
+          <p id="originText"></p>
+        </div>
+        <div class="reveal-actions">
+          <button type="button" class="btn-share" id="shareBtn">Share this seed</button>
+          <button type="button" class="btn-next" id="nextBtn">Next seed →</button>
+        </div>
+        <p class="share-note" id="shareNote" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="end" id="endPanel" hidden>
+    <p class="end-title">That&rsquo;s the whole garden — <span class="serif">for now.</span></p>
+    <p id="endScore"></p>
+    <p>May you leave with a deeper love for His Word. Come back any time;
+    the seeds will be shuffled fresh.</p>
+    <button type="button" class="btn-next" id="restartBtn">Play again</button>
+  </div>
+</section>
+
+<style>
+  .seed-game{margin-top:clamp(36px,6vh,56px)}
+  .serif{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:300}
+  .how{background:rgba(122,155,118,.10);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,4vw,34px)}
+  .how-eyebrow{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+  .how-intent{margin:0;font-size:17px;line-height:1.65;color:var(--ink)}
+  .how-ref{color:var(--green-deep);font-weight:600;white-space:nowrap}
+  .how-card{margin-top:20px;background:var(--cream);border:1px dashed rgba(47,69,49,.3);border-radius:20px;padding:20px}
+  .how-claim{margin:0;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:clamp(21px,3.6vw,26px);color:var(--ink)}
+  .how-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .how-chips span{font-size:13.5px;font-weight:500;color:var(--ink-soft);border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+  .how-blur{margin:16px 0 0;font-size:15px;line-height:1.6;color:var(--ink-soft);filter:blur(3.5px);user-select:none}
+  .how-note{margin:16px 0 0;font-size:14.5px;color:var(--ink-soft)}
+  .play{margin-top:clamp(32px,5vh,48px)}
+  .play-meta{display:flex;justify-content:space-between;gap:16px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+  .claim-card{margin-top:14px;background:#fffdf4;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,5vw,40px);box-shadow:0 18px 44px rgba(47,69,49,.10)}
+  .claim-label{margin:0;font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--mustard)}
+  .claim{margin:14px 0 0;font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(27px,5vw,38px);line-height:1.25;color:var(--ink)}
+  .options{display:grid;gap:10px;margin-top:26px}
+  @media (min-width:640px){.options{grid-template-columns:repeat(3,1fr)}}
+  .options button{
+    appearance:none;border:1.5px solid rgba(47,69,49,.28);background:var(--cream);color:var(--ink);
+    font:inherit;font-size:15.5px;font-weight:500;border-radius:999px;padding:14px 16px;min-height:52px;cursor:pointer;
+    transition:background .25s,border-color .25s,transform .25s;-webkit-tap-highlight-color:transparent;
+  }
+  .options button:hover:not(:disabled){background:rgba(122,155,118,.14);transform:translateY(-1px)}
+  .options button:focus-visible,.btn-next:focus-visible,.btn-share:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+  .options button:disabled{cursor:default;opacity:.55}
+  .options button.correct{opacity:1;background:rgba(122,155,118,.22);border-color:var(--green-deep);color:var(--green-deep);font-weight:600}
+  .options button.wrong{opacity:1;background:rgba(201,147,47,.16);border-color:var(--mustard);color:#7a5a12}
+  .reveal-panel{margin-top:30px;border-top:1px solid var(--line);padding-top:24px}
+  .verdict-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0}
+  .verdict-badge{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:8px 15px;background:var(--green-deep);color:var(--cream)}
+  .verdict-badge.not-stated{background:var(--mustard);color:#4a380e}
+  .verdict-note{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:17px;color:var(--ink-soft)}
+  .reveal-panel h3{margin:24px 0 8px;font-size:14px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+  .reveal-panel p{margin:0;font-size:17px;line-height:1.7;color:var(--ink)}
+  .ref-cards{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+  .ref-cards li{background:rgba(122,155,118,.09);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+  .ref-cards .ref{font-weight:600;color:var(--green-deep)}
+  .ref-cards .rel{display:block;margin-top:3px;font-size:15px;line-height:1.55;color:var(--ink-soft)}
+  .reveal-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn-next{
+    appearance:none;border:0;background:var(--green-deep);color:var(--cream);font:inherit;font-size:16px;font-weight:600;
+    border-radius:999px;padding:15px 28px;min-height:52px;cursor:pointer;transition:background .25s,transform .25s;
+  }
+  .btn-next:hover{background:var(--green-dark);transform:translateY(-1px)}
+  .btn-share{
+    appearance:none;border:1.5px solid rgba(47,69,49,.3);background:transparent;color:var(--green-deep);font:inherit;
+    font-size:15.5px;font-weight:600;border-radius:999px;padding:14px 24px;min-height:52px;cursor:pointer;
+  }
+  .btn-share:hover{background:rgba(122,155,118,.12)}
+  .share-note{margin-top:12px;font-size:14.5px;color:var(--ink-soft);min-height:20px}
+  .end{margin-top:clamp(32px,5vh,48px);text-align:center;background:rgba(122,155,118,.10);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(28px,5vw,44px)}
+  .end-title{margin:0;font-size:clamp(26px,4.6vw,34px);font-weight:500;color:var(--ink)}
+  .end p{margin:14px auto 0;max-width:480px;font-size:16.5px;line-height:1.65;color:var(--ink-soft)}
+  .end .btn-next{margin-top:24px}
+</style>
+
+<script define:vars={{ entries }}>
+  const $ = (id) => document.getElementById(id);
+  const claimEl = $('claim'), progressEl = $('progress'), scoreEl = $('score');
+  const optionsEl = $('options'), panel = $('revealPanel');
+  const badge = $('verdictBadge'), note = $('verdictNote');
+  let order = [], idx = 0, score = 0, answered = 0, current = null;
+
+  function shuffled(n) {
+    const a = Array.from({ length: n }, (_, i) => i);
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function correctGuess(e) { return e.verdict === 'false' ? 'otherwise' : 'not'; }
+  function show() {
+    current = entries[order[idx]];
+    claimEl.textContent = '“' + current.claim + '”';
+    progressEl.textContent = 'seed ' + (idx + 1) + ' of ' + entries.length;
+    scoreEl.textContent = answered ? score + ' of ' + answered + ' so far' : '';
+    panel.hidden = true;
+    $('shareNote').textContent = '';
+    optionsEl.querySelectorAll('button').forEach((b) => {
+      b.disabled = false; b.classList.remove('correct', 'wrong');
+    });
+  }
+  function reveal(guess) {
+    const right = correctGuess(current);
+    answered++;
+    const wasRight = guess === right;
+    if (wasRight) score++;
+    optionsEl.querySelectorAll('button').forEach((b) => {
+      b.disabled = true;
+      if (b.dataset.guess === right) b.classList.add('correct');
+      else if (b.dataset.guess === guess) b.classList.add('wrong');
+    });
+    badge.textContent = current.verdict === 'false' ? 'Scripture says otherwise' : 'Not stated in Scripture';
+    badge.classList.toggle('not-stated', current.verdict !== 'false');
+    note.textContent = wasRight ? 'well guessed — now sit with the text.' : 'a familiar one — now sit with the text.';
+    $('closestText').textContent = current.closest_actual_text || '';
+    $('explanation').textContent = current.explanation;
+    $('whyBelieve').textContent = current.why_we_believe_it;
+    const refs = $('refCards');
+    refs.innerHTML = '';
+    (current.scripture_refs || []).forEach((r) => {
+      const li = document.createElement('li');
+      const s = document.createElement('span'); s.className = 'ref'; s.textContent = r.reference;
+      const rel = document.createElement('span'); rel.className = 'rel'; rel.textContent = r.relevance;
+      li.append(s, rel); refs.append(li);
+    });
+    const ow = $('originWrap');
+    if (current.origin && current.origin.text) {
+      ow.hidden = false;
+      $('originText').textContent = current.origin.text + ' ';
+      if (current.origin.source_url) {
+        const a = document.createElement('a');
+        a.href = current.origin.source_url; a.target = '_blank'; a.rel = 'noopener';
+        a.textContent = 'Source ↗';
+        $('originText').append(a);
+      }
+    } else ow.hidden = true;
+    $('nextBtn').textContent = idx === entries.length - 1 ? 'Finish →' : 'Next seed →';
+    scoreEl.textContent = score + ' of ' + answered + ' so far';
+    panel.hidden = false;
+    panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  optionsEl.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button[data-guess]');
+    if (b && !b.disabled) reveal(b.dataset.guess);
+  });
+  $('nextBtn').addEventListener('click', () => {
+    if (idx < entries.length - 1) { idx++; show(); $('play').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    else {
+      $('play').hidden = true;
+      $('endScore').textContent = 'You guessed ' + score + ' of ' + entries.length + ' rightly.';
+      $('endPanel').hidden = false;
+      $('endPanel').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  });
+  $('restartBtn').addEventListener('click', () => {
+    order = shuffled(entries.length); idx = 0; score = 0; answered = 0;
+    $('endPanel').hidden = true; $('play').hidden = false; show();
+    $('play').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  $('shareBtn').addEventListener('click', async () => {
+    const text = current.share_line + ' — Is it actually in the Bible? · mustard.';
+    try {
+      if (navigator.share) { await navigator.share({ title: 'mustard.', text, url: location.href }); return; }
+      throw new Error('no share');
+    } catch (e) {
+      try {
+        await navigator.clipboard.writeText(text + ' ' + location.href);
+        $('shareNote').textContent = 'Copied — pass the seed on.';
+      } catch (_) {
+        $('shareNote').textContent = text;
+      }
+    }
+  });
+  order = shuffled(entries.length);
+  show();
+</script>

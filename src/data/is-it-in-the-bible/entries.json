@@ -1,0 +1,1610 @@
+[
+  {
+    "slug": "noahs-ark-two-of-every-animal",
+    "claim": "Noah took only two of every animal onto the ark.",
+    "claim_short": "Only two of every animal",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Genesis"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Two of every kind in general, but clean animals and birds in sevens — rendered 'seven pairs' in some translations and 'by sevens' in others.",
+    "scripture_refs": [
+      {
+        "reference": "Genesis 6:19-20",
+        "relevance": "Gives the general instruction: two of every living thing."
+      },
+      {
+        "reference": "Genesis 7:2-3",
+        "relevance": "Adds the fuller instruction for clean animals and birds, in sevens."
+      }
+    ],
+    "explanation": "Genesis 6 speaks of two of every kind, and Genesis 7 then gives a fuller instruction: clean animals and birds were to be taken in greater numbers. Translations differ on whether that means seven or seven pairs, but either way, 'only two of each' leaves part of the story out.",
+    "why_we_believe_it": "The 'two by two' song and storybook pictures are simple and memorable, so the extra detail is easy to miss.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Noah took more than two of the clean animals and birds.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "wise-men-at-the-manger",
+    "claim": "The wise men visited Jesus in the stable on the night he was born.",
+    "claim_short": "Wise men at the manger",
+    "category": "tradition",
+    "biblical_books": [
+      "Matthew",
+      "Luke"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Luke's shepherds find a baby lying in a manger; Matthew's wise men enter a house and see the child with Mary.",
+    "scripture_refs": [
+      {
+        "reference": "Luke 2:15-16",
+        "relevance": "The shepherds find the baby lying in a manger."
+      },
+      {
+        "reference": "Matthew 2:11",
+        "relevance": "The wise men come into a house, not a stable or manger."
+      },
+      {
+        "reference": "Matthew 2:16",
+        "relevance": "Herod's two-years-and-under order hints that some time may have passed, without dating the visit exactly."
+      }
+    ],
+    "explanation": "The shepherds and the wise men come from two different Gospel accounts. Luke places the shepherds at the manger on the night of the birth, while Matthew places the wise men in a house. Matthew does not tell us exactly when they arrived, so it is best not to merge the two visits into one scene.",
+    "why_we_believe_it": "Nativity sets and Christmas pageants kindly gather everyone around the manger at once.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "In Matthew, the wise men visit a house, not the manger.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "god-helps-those-who-help-themselves",
+    "claim": "The Bible says, 'God helps those who help themselves.'",
+    "claim_short": "God helps those who help themselves",
+    "category": "misquote",
+    "biblical_books": [
+      "Proverbs",
+      "Romans"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Proverbs commends diligent hands, while Romans says Christ died for people while they were powerless.",
+    "scripture_refs": [
+      {
+        "reference": "Proverbs 10:4",
+        "relevance": "Praises diligence, without using the famous sentence."
+      },
+      {
+        "reference": "Romans 5:6",
+        "relevance": "Speaks of Christ helping people who could not help themselves."
+      }
+    ],
+    "explanation": "This sentence does not appear in Scripture. The Bible does value honest, diligent work, and it also speaks warmly of God's help for people who are weak or powerless — so the saying is only part of the picture, and it is not a Bible quote.",
+    "why_we_believe_it": "It sounds like a proverb from Proverbs, and it praises effort, which many of us already value.",
+    "origin": {
+      "text": "Similar sayings go back to ancient Greece; the familiar English wording appears in Algernon Sidney's writing and was later used by Benjamin Franklin.",
+      "source_url": "https://en.wikipedia.org/wiki/God_helps_those_who_help_themselves"
+    },
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "'God helps those who help themselves' is not a Bible verse.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "lion-shall-lie-down-with-the-lamb",
+    "claim": "Isaiah says, 'The lion shall lie down with the lamb.'",
+    "claim_short": "The lion lies with the lamb",
+    "category": "misquote",
+    "biblical_books": [
+      "Isaiah"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "The wolf will live with the lamb, and the leopard will lie down with the young goat; the lion is pictured eating straw like the ox.",
+    "scripture_refs": [
+      {
+        "reference": "Isaiah 11:6",
+        "relevance": "Pairs the wolf with the lamb and the leopard with the young goat."
+      },
+      {
+        "reference": "Isaiah 65:25",
+        "relevance": "Repeats the wolf-and-lamb pairing, with the lion eating straw."
+      }
+    ],
+    "explanation": "Isaiah's peaceful picture is real, but the pairing is different: the wolf lives with the lamb. A lion does appear nearby, eating straw like an ox, just not as the lamb's partner.",
+    "why_we_believe_it": "Jesus is called both Lion and Lamb elsewhere, and art often pairs the two, so memory joins them here too.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Isaiah pairs the lamb with a wolf, not a lion.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "three-wise-men",
+    "claim": "There were three wise men who visited Jesus.",
+    "claim_short": "There were three wise men",
+    "category": "tradition",
+    "biblical_books": [
+      "Matthew"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Wise men from the east came and offered gifts of gold, frankincense and myrrh; their number is not given.",
+    "scripture_refs": [
+      {
+        "reference": "Matthew 2:1",
+        "relevance": "Mentions wise men from the east without saying how many."
+      },
+      {
+        "reference": "Matthew 2:11",
+        "relevance": "Lists three kinds of gifts, which is where the number three comes from."
+      }
+    ],
+    "explanation": "Matthew never says how many wise men made the journey. Because they brought three kinds of gifts, tradition settled on three visitors, and later even gave them names — but Scripture leaves their number open.",
+    "why_we_believe_it": "Three gifts naturally suggest three givers, and carols and nativity sets keep the picture in place.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "The Bible never says there were three wise men — only three gifts.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "forbidden-fruit-was-an-apple",
+    "claim": "Adam and Eve ate an apple in the Garden of Eden.",
+    "claim_short": "The forbidden fruit was an apple",
+    "category": "tradition",
+    "biblical_books": [
+      "Genesis"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Genesis speaks simply of the fruit of the tree of the knowledge of good and evil, without naming a species.",
+    "scripture_refs": [
+      {
+        "reference": "Genesis 2:17",
+        "relevance": "Names the tree, not the kind of fruit."
+      },
+      {
+        "reference": "Genesis 3:6",
+        "relevance": "Calls it only 'its fruit', good for food and pleasing to the eye."
+      }
+    ],
+    "explanation": "Genesis never identifies the fruit. Over the centuries it has been pictured as a fig, a grape, a pomegranate and, most famously in Western art, an apple — but the text itself leaves it unnamed.",
+    "why_we_believe_it": "Centuries of paintings and storybooks show an apple, so it is the picture most of us inherit.",
+    "origin": {
+      "text": "Researcher Azzan Yadin-Israel traces the apple partly to Old French pom, once meaning 'fruit' in general, later narrowing to mean 'apple'; the often-cited Latin malum pun has no support in the Latin sources he examined.",
+      "source_url": "https://www.rutgers.edu/news/how-forbidden-fruit-became-apple"
+    },
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "Genesis never says the forbidden fruit was an apple.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "philippians-4-13-sports-superpower",
+    "claim": "Philippians 4:13 promises I can achieve any goal or win any competition through Christ.",
+    "claim_short": "Philippians 4:13 guarantees success",
+    "category": "misinterpretation",
+    "biblical_books": [
+      "Philippians"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Paul says he has learned to be content in plenty and in need, and can do all this through Christ who strengthens him.",
+    "scripture_refs": [
+      {
+        "reference": "Philippians 4:11-13",
+        "relevance": "Places 'I can do all things' right after Paul's words about contentment in every circumstance."
+      }
+    ],
+    "explanation": "Read with the verses before it, Paul is talking about contentment: being well-fed or hungry, having plenty or being in need. Christ's strength, in this passage, is strength to endure every circumstance — not a guarantee of winning or achieving every goal.",
+    "why_we_believe_it": "Quoted on its own, 'I can do all things' sounds like a motivational slogan.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Philippians 4:13 is about contentment, not guaranteed victory.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "money-is-the-root-of-all-evil",
+    "claim": "The Bible says money is the root of all evil.",
+    "claim_short": "Money is the root of evil",
+    "category": "misquote",
+    "biblical_books": [
+      "1 Timothy"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "The love of money is a root of all kinds of evil (some translations read 'the root').",
+    "scripture_refs": [
+      {
+        "reference": "1 Timothy 6:10",
+        "relevance": "Locates the problem in the love of money, not money itself."
+      }
+    ],
+    "explanation": "A few small words carry the meaning here: Paul warns about the love of money, not money itself. Translations differ between 'a root' and 'the root', but both point to craving, not coins.",
+    "why_we_believe_it": "The shortened version is quicker to say, so 'the love of' quietly drops away.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "It is the love of money Paul warns about, not money itself.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "mary-magdalene-was-a-prostitute",
+    "claim": "Mary Magdalene was a prostitute before she followed Jesus.",
+    "claim_short": "Mary Magdalene was a prostitute",
+    "category": "tradition",
+    "biblical_books": [
+      "Luke",
+      "John"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Luke introduces Mary Magdalene as a follower healed of seven demons who supported Jesus' ministry; John presents her as a witness of the risen Jesus.",
+    "scripture_refs": [
+      {
+        "reference": "Luke 8:2-3",
+        "relevance": "Introduces her as healed of seven demons and supporting the ministry from her own resources."
+      },
+      {
+        "reference": "Luke 7:37",
+        "relevance": "Describes a different, unnamed woman, just before Mary Magdalene is introduced."
+      },
+      {
+        "reference": "John 20:16-18",
+        "relevance": "Presents her meeting the risen Jesus and carrying the news to the disciples."
+      }
+    ],
+    "explanation": "No Gospel calls Mary Magdalene a prostitute. She seems to have been merged in later tradition with the unnamed woman of Luke 7, while the Gospels themselves present her as a healed, faithful follower and a witness of the resurrection.",
+    "why_we_believe_it": "Art, film and centuries of retelling repeated the merged picture until it felt like Scripture.",
+    "origin": {
+      "text": "In Western Christianity she came to be viewed as a repentant prostitute largely through Pope Gregory I's influential sermon of 591, despite there being no biblical basis for that portrayal.",
+      "source_url": "https://en.wikipedia.org/wiki/Mary_Magdalene"
+    },
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "The Bible never calls Mary Magdalene a prostitute.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "cleanliness-is-next-to-godliness",
+    "claim": "The Bible says, 'Cleanliness is next to godliness.'",
+    "claim_short": "Cleanliness is next to godliness",
+    "category": "misquote",
+    "biblical_books": [
+      "Leviticus"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Leviticus gives washing instructions tied to ritual purity and calls Israel to be holy, without using this proverb.",
+    "scripture_refs": [
+      {
+        "reference": "Leviticus 11:44",
+        "relevance": "Calls Israel to holiness, in the context of purity laws."
+      },
+      {
+        "reference": "Leviticus 15:5-13",
+        "relevance": "Gives washing rules for ritual uncleanness, not a hygiene slogan."
+      }
+    ],
+    "explanation": "This saying does not appear in the Bible. Scripture does contain many instructions about washing and ritual purity, and it calls God's people to holiness — but the tidy proverb itself comes from later centuries.",
+    "why_we_believe_it": "It sounds like a line from Proverbs, and it has been repeated in homes and churches for generations.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "'Cleanliness is next to godliness' is not in the Bible.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "this-too-shall-pass",
+    "claim": "'This too shall pass' is a verse in the Bible.",
+    "claim_short": "This too shall pass",
+    "category": "misquote",
+    "biblical_books": [
+      "2 Corinthians"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Paul calls present affliction light and momentary, and contrasts what is seen and temporary with what is unseen and eternal.",
+    "scripture_refs": [
+      {
+        "reference": "2 Corinthians 4:17-18",
+        "relevance": "Expresses a related hope about temporary troubles, in different words."
+      }
+    ],
+    "explanation": "It is a comforting and wise saying, but it is not a Bible verse. Paul expresses a related hope — that present troubles are temporary beside what is eternal — in his own words.",
+    "why_we_believe_it": "It has the gentle, reflective ring of Ecclesiastes or the Psalms, so it feels scriptural.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "'This too shall pass' is a lovely proverb, not a Bible verse.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "jesus-born-december-25",
+    "claim": "The Bible says Jesus was born on December 25.",
+    "claim_short": "Jesus was born December 25",
+    "category": "tradition",
+    "biblical_books": [
+      "Matthew",
+      "Luke"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Luke tells of the birth in Bethlehem and Matthew places it in the days of King Herod; neither gives a month or a day.",
+    "scripture_refs": [
+      {
+        "reference": "Luke 2:1-7",
+        "relevance": "Narrates the birth with no calendar date."
+      },
+      {
+        "reference": "Matthew 2:1",
+        "relevance": "Dates it only to Herod's reign."
+      }
+    ],
+    "explanation": "Neither birth account gives a month or a day. December 25 is the day Christians have long chosen to celebrate Jesus' birth together, which is a cherished tradition — it just is not a date Scripture itself provides.",
+    "why_we_believe_it": "Celebrating Christmas on December 25 every year makes the date feel biblical.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "low",
+    "share_line": "The Bible never gives the date of Jesus' birth.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "hate-the-sin-love-the-sinner",
+    "claim": "The Bible says, 'Hate the sin, love the sinner.'",
+    "claim_short": "Hate the sin, love the sinner",
+    "category": "misquote",
+    "biblical_books": [
+      "Romans",
+      "Jude"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Scripture pairs mercy toward people with hatred of evil: Jude urges mercy while hating even the garment stained by the flesh, and Romans says to hate what is evil.",
+    "scripture_refs": [
+      {
+        "reference": "Jude 1:22-23",
+        "relevance": "Pairs mercy toward people with hatred of corruption, without using the slogan."
+      },
+      {
+        "reference": "Romans 12:9",
+        "relevance": "Calls for genuine love and hatred of what is evil."
+      }
+    ],
+    "explanation": "The exact slogan is not a Bible quote, though it gathers up ideas that are present: mercy toward people, and a clear-eyed hatred of evil. It is best received as a later summary, not as a verse.",
+    "why_we_believe_it": "It neatly sums up a balance many believers are trying to hold, so it is easy to assume it is quoted.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "'Hate the sin, love the sinner' is a summary, not a Bible quote.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "spare-the-rod-spoil-the-child",
+    "claim": "The Bible says, 'Spare the rod and spoil the child.'",
+    "claim_short": "Spare the rod, spoil the child",
+    "category": "misquote",
+    "biblical_books": [
+      "Proverbs"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "One who spares the rod hates his son, but one who loves him is careful to discipline him.",
+    "scripture_refs": [
+      {
+        "reference": "Proverbs 13:24",
+        "relevance": "Speaks of loving discipline, without the words 'spoil the child'."
+      }
+    ],
+    "explanation": "The familiar rhyme is not a Bible verse, though Proverbs 13:24 expresses a related idea about loving discipline. This entry is only about the wording; how that ancient proverb should be applied in families today is a separate and important question.",
+    "why_we_believe_it": "The wording is very close to a real proverb, and the rhyme is memorable.",
+    "origin": {
+      "text": "The everyday wording comes from Samuel Butler's satirical poem Hudibras, first published in 1663, echoing Proverbs 13:24.",
+      "source_url": "https://www.phrases.org.uk/meanings/spare-the-rod-and-spoil-the-child.html"
+    },
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "The exact phrase 'spoil the child' is not in the Bible.",
+    "agreement": 3,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "angels-sang-to-the-shepherds",
+    "claim": "The angels sang 'Glory to God in the highest' to the shepherds.",
+    "claim_short": "Angels sang to the shepherds",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Luke"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Luke says a multitude of the heavenly host was praising God and saying, 'Glory to God in the highest.'",
+    "scripture_refs": [
+      {
+        "reference": "Luke 2:13-14",
+        "relevance": "Introduces the praise with 'saying'; singing is not mentioned."
+      }
+    ],
+    "explanation": "Luke's word is 'saying', not singing. The praise may have sounded like song, but the text does not tell us that — a small silence worth leaving as it is.",
+    "why_we_believe_it": "Carols about singing angels may shape the picture we carry into the passage.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Luke says the angels were 'saying' — singing is never mentioned.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "job-never-complained",
+    "claim": "Job suffered silently and never questioned God.",
+    "claim_short": "Job never complained or questioned",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Job",
+      "James"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Job curses the day of his birth and says he will complain in the bitterness of his soul; James praises his endurance.",
+    "scripture_refs": [
+      {
+        "reference": "Job 3:1-3",
+        "relevance": "Job curses the day he was born."
+      },
+      {
+        "reference": "Job 7:11",
+        "relevance": "Job refuses to restrain his mouth and vows to complain."
+      },
+      {
+        "reference": "James 5:11",
+        "relevance": "Commends Job's endurance or perseverance."
+      }
+    ],
+    "explanation": "Job's endurance was not silence. After his losses he laments at length and presses hard questions toward God, and James still holds him up for persevering. Honest grief and holding on can live in the same story.",
+    "why_we_believe_it": "The phrase 'the patience of Job' may sound like quiet acceptance.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Job endured — but he did not suffer in silence.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "paul-fell-off-a-horse",
+    "claim": "Saul (Paul) was knocked off his horse on the road to Damascus.",
+    "claim_short": "Paul fell off a horse",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Acts"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Acts says Saul fell to the ground when the light flashed around him.",
+    "scripture_refs": [
+      {
+        "reference": "Acts 9:3-4",
+        "relevance": "Saul falls to the ground; no horse is mentioned."
+      },
+      {
+        "reference": "Acts 22:7",
+        "relevance": "Paul retells it as falling to the ground."
+      },
+      {
+        "reference": "Acts 26:14",
+        "relevance": "Paul says they all fell to the ground."
+      }
+    ],
+    "explanation": "None of the three accounts in Acts mentions a horse, or how Saul was travelling. He fell to the ground — the rest of the picture is ours, not Luke's.",
+    "why_we_believe_it": "Famous paintings may have put Paul on a horse in our imagination.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Acts never mentions a horse on the Damascus road.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "seven-deadly-sins-listed-in-bible",
+    "claim": "The Bible contains a specific list called the 'Seven Deadly Sins'.",
+    "claim_short": "The Bible lists seven deadly sins",
+    "category": "tradition",
+    "biblical_books": [
+      "Proverbs",
+      "Galatians"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Proverbs lists seven things the Lord hates — a different seven — and Galatians lists works of the flesh without grouping them this way.",
+    "scripture_refs": [
+      {
+        "reference": "Proverbs 6:16-19",
+        "relevance": "A list of seven detestable things, but not the familiar seven vices."
+      },
+      {
+        "reference": "Galatians 5:19-21",
+        "relevance": "A longer list of wrongs, not gathered as seven deadly sins."
+      }
+    ],
+    "explanation": "Pride, greed, wrath, envy, lust, gluttony and sloth are each addressed in Scripture, but never bundled into this list. The familiar seven took shape in later church tradition.",
+    "why_we_believe_it": "The list is so well known that it may simply sound biblical.",
+    "origin": {
+      "text": "Evagrius Ponticus outlined eight vices in the 4th century; Gregory the Great enumerated the seven in the 6th century.",
+      "source_url": "https://www.britannica.com/topic/seven-deadly-sins"
+    },
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "The 'seven deadly sins' list itself is not in the Bible.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "tower-of-babel-destroyed-by-god",
+    "claim": "God knocked down or destroyed the Tower of Babel.",
+    "claim_short": "God destroyed the Tower of Babel",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Genesis"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Genesis says God confused their language and scattered them, and they stopped building the city.",
+    "scripture_refs": [
+      {
+        "reference": "Genesis 11:7-9",
+        "relevance": "Language is confused and the builders scattered; no demolition is mentioned."
+      }
+    ],
+    "explanation": "Genesis records confusion and scattering, and building simply stops. What became of the tower itself is never said.",
+    "why_we_believe_it": "Dramatic pictures of a collapsing tower may have supplied an ending the text does not give.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Genesis never says the Tower of Babel was destroyed.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "eye-of-needle-gate",
+    "claim": "The eye of a needle was a small Jerusalem gate camels could crawl through.",
+    "claim_short": "The needle's eye was a gate",
+    "category": "myth",
+    "biblical_books": [
+      "Matthew",
+      "Mark",
+      "Luke"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Jesus says it is easier for a camel to go through the eye of a needle, and then speaks of what is impossible for people.",
+    "scripture_refs": [
+      {
+        "reference": "Matthew 19:24-26",
+        "relevance": "The saying is followed by 'with God all things are possible', stressing impossibility."
+      },
+      {
+        "reference": "Mark 10:25",
+        "relevance": "Records the same saying with no gate."
+      },
+      {
+        "reference": "Luke 18:25",
+        "relevance": "Records it too, again with no gate."
+      }
+    ],
+    "explanation": "No passage mentions such a gate, and the context points the other way: the disciples hear an impossibility, and Jesus answers with what God can do. The gate explanation appears much later and softens a deliberately startling image.",
+    "why_we_believe_it": "A small gate may feel easier to picture than an impossible camel.",
+    "origin": {
+      "text": "The earliest known mention of a gate called 'the eye of a needle' seems to be a medieval gloss attributed to Anselm of Canterbury, preserved in Aquinas's Catena aurea.",
+      "source_url": "https://www.cambridge.org/core/journals/new-testament-studies/article/origin-of-the-needles-eye-gate-myth-theophylact-or-anselm/51F6B1FD504C36C42D6201F6D87F83C3"
+    },
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "The Bible mentions no 'Needle's Eye' gate.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "saul-name-changed-to-paul-at-conversion",
+    "claim": "God changed Saul's name to Paul at his conversion.",
+    "claim_short": "Saul renamed Paul at conversion",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Acts"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Acts later introduces 'Saul, who was also called Paul', with no renaming event.",
+    "scripture_refs": [
+      {
+        "reference": "Acts 9:4",
+        "relevance": "Jesus addresses him as Saul at his conversion."
+      },
+      {
+        "reference": "Acts 13:2",
+        "relevance": "He is still called Saul well after his conversion."
+      },
+      {
+        "reference": "Acts 13:9",
+        "relevance": "Introduces him as 'Saul, who was also called Paul'."
+      }
+    ],
+    "explanation": "No renaming is recorded. Acts keeps calling him Saul after his conversion, then notes he was also called Paul. Saul is the Hebrew name and Paul the Roman one, so he may simply have carried both.",
+    "why_we_believe_it": "Other biblical figures were renamed by God, which may make this feel like the same pattern.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "The Bible never says God renamed Saul to Paul.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "david-wrote-all-psalms",
+    "claim": "King David wrote all 150 Psalms.",
+    "claim_short": "David wrote all the Psalms",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Psalms"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Psalm headings also name Moses, Asaph and the sons of Korah, and many psalms name no one.",
+    "scripture_refs": [
+      {
+        "reference": "Psalm 90:1",
+        "relevance": "The heading identifies it as a prayer of Moses."
+      },
+      {
+        "reference": "Psalm 73:1",
+        "relevance": "The heading names Asaph."
+      },
+      {
+        "reference": "Psalm 42:1",
+        "relevance": "The heading names the sons of Korah."
+      }
+    ],
+    "explanation": "David is linked with many psalms — around half carry his name in their headings — but not all of them. The headings themselves point to other voices, and many psalms are anonymous.",
+    "why_we_believe_it": "Calling the whole book 'the Psalms of David' may make him sound like its only author.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "Not every psalm is David's — one is headed with Moses' name.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "mary-rode-a-donkey",
+    "claim": "Mary rode a donkey to Bethlehem.",
+    "claim_short": "Mary rode a donkey to Bethlehem",
+    "category": "tradition",
+    "biblical_books": [
+      "Luke"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Luke says Joseph went up to Bethlehem with Mary, who was expecting a child.",
+    "scripture_refs": [
+      {
+        "reference": "Luke 2:4-5",
+        "relevance": "Describes the journey without mentioning any animal."
+      }
+    ],
+    "explanation": "Luke says nothing about how they travelled. A donkey is possible, but it is not recorded — the journey itself is told very quietly.",
+    "why_we_believe_it": "Christmas art may almost always include a donkey, so we picture one.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "Luke never mentions a donkey on the road to Bethlehem.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "pearly-gates-saint-peter-checking-names",
+    "claim": "Saint Peter stands at the pearly gates deciding who gets in.",
+    "claim_short": "Peter guards the pearly gates",
+    "category": "myth",
+    "biblical_books": [
+      "Matthew",
+      "Revelation"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Peter is promised the keys of the kingdom, and the New Jerusalem has twelve gates of pearl with angels at them.",
+    "scripture_refs": [
+      {
+        "reference": "Matthew 16:19",
+        "relevance": "Jesus speaks of giving Peter the keys of the kingdom."
+      },
+      {
+        "reference": "Revelation 21:12",
+        "relevance": "Places twelve angels at the city's gates."
+      },
+      {
+        "reference": "Revelation 21:21",
+        "relevance": "Describes the twelve gates as twelve pearls."
+      }
+    ],
+    "explanation": "No passage puts Peter at heaven's gate admitting people. The familiar picture seems to join two separate images — Peter's keys in Matthew and the pearl gates in Revelation, where angels stand.",
+    "why_we_believe_it": "Generations of jokes and cartoons may have merged the two images for us.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "Scripture never puts Peter at the pearly gates.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "wise-men-were-kings",
+    "claim": "The wise men who visited Jesus were kings.",
+    "claim_short": "The wise men were kings",
+    "category": "tradition",
+    "biblical_books": [
+      "Matthew",
+      "Psalms",
+      "Isaiah"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Matthew calls the visitors magi from the east; other passages speak of kings bringing gifts and coming to the light.",
+    "scripture_refs": [
+      {
+        "reference": "Matthew 2:1",
+        "relevance": "Calls the visitors magi, not kings."
+      },
+      {
+        "reference": "Psalm 72:10-11",
+        "relevance": "Speaks of kings bringing gifts to a royal figure."
+      },
+      {
+        "reference": "Isaiah 60:3",
+        "relevance": "Says kings will come to the brightness of the rising light."
+      }
+    ],
+    "explanation": "Matthew never gives the visitors a royal title — they are magi, learned watchers of the stars from the east. Later readers may have linked their visit with passages about kings bringing gifts.",
+    "why_we_believe_it": "Carols calling them kings may have crowned them in our imagination.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "Matthew calls them magi, not kings.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "peter-was-martyred-upside-down-in-bible",
+    "claim": "The Bible says Peter was crucified upside down.",
+    "claim_short": "Bible says Peter died upside down",
+    "category": "tradition",
+    "biblical_books": [
+      "John",
+      "2 Peter"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Jesus indicates the kind of death by which Peter would glorify God, without describing its posture.",
+    "scripture_refs": [
+      {
+        "reference": "John 21:18-19",
+        "relevance": "Speaks of Peter stretching out his hands in old age, with no mention of an upside-down cross."
+      },
+      {
+        "reference": "2 Peter 1:14",
+        "relevance": "Peter anticipates his death without describing how."
+      }
+    ],
+    "explanation": "The New Testament does not narrate Peter's death. The upside-down detail comes from later tradition outside the Bible, so it can be held gently as tradition rather than read as Scripture.",
+    "why_we_believe_it": "Church history retold alongside Acts may blur where the Bible ends and tradition begins.",
+    "origin": {
+      "text": "Eusebius, citing Origen, reports the tradition that Peter was crucified head-downwards at his own request.",
+      "source_url": "https://www.catholic.com/magazine/online-edition/the-upside-down-cross-satanic-or-symbolic"
+    },
+    "popularity": "medium",
+    "surprise": "high",
+    "share_line": "Peter's upside-down cross is tradition, not Bible text.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "lucifer-was-satans-name-in-hebrew",
+    "claim": "'Lucifer' is the original Hebrew name of Satan in Isaiah 14.",
+    "claim_short": "Lucifer is Satan's Hebrew name",
+    "category": "tradition",
+    "biblical_books": [
+      "Isaiah"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Isaiah 14:12 addresses the king of Babylon as 'morning star, son of the dawn' (Hebrew helel ben shachar).",
+    "scripture_refs": [
+      {
+        "reference": "Isaiah 14:4",
+        "relevance": "Introduces the passage as a taunt against the king of Babylon."
+      },
+      {
+        "reference": "Isaiah 14:12",
+        "relevance": "Uses the Hebrew 'morning star, son of the dawn', rendered 'lucifer' (light-bearer) in the Latin Vulgate."
+      }
+    ],
+    "explanation": "This one depends on translation. The Hebrew of Isaiah 14:12 calls Babylon's king 'morning star, son of the dawn'; Jerome's Latin Bible rendered that picture as lucifer, and the King James Version kept the Latin word. Later tradition came to use it as a name for Satan, but it was never a Hebrew name in the text.",
+    "why_we_believe_it": "Centuries of literature and art may have made the Latin word feel like a personal name given in Scripture itself.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "'Lucifer' is Latin for 'morning star', used in Isaiah 14 for Babylon's king.",
+    "agreement": 2,
+    "sources_models": [
+      "gemini-v2",
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "israel-wandered-forty-years-lost",
+    "claim": "The Israelites spent 40 years in the wilderness because they couldn't find their way to Canaan.",
+    "claim_short": "Israel was lost for 40 years",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Numbers",
+      "Deuteronomy"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Numbers 14:33-34 ties the forty years to the spies' forty days and the people's refusal to enter the land.",
+    "scripture_refs": [
+      {
+        "reference": "Numbers 14:33-34",
+        "relevance": "Gives the forty years as a consequence — a year for each day the spies explored the land."
+      },
+      {
+        "reference": "Deuteronomy 1:2",
+        "relevance": "Notes an eleven-day journey from Horeb to Kadesh-barnea, at the edge of the land."
+      }
+    ],
+    "explanation": "Israel had already reached the edge of the land when the spies went in. Scripture presents the forty years not as a navigation problem, but as the consequence of the people's unwillingness to trust God and enter.",
+    "why_we_believe_it": "The word 'wandering' may simply sound like being lost, and the old joke about Moses and directions probably helps it stick.",
+    "origin": null,
+    "popularity": "medium",
+    "surprise": "medium",
+    "share_line": "The forty years followed a refusal to enter, not a wrong turn.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "book-of-revelations-plural",
+    "claim": "The last book of the Bible is titled 'Revelations' (plural).",
+    "claim_short": "Last book is called 'Revelations'",
+    "category": "misquote",
+    "biblical_books": [
+      "Revelation"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "It opens, 'The revelation of Jesus Christ' (Revelation 1:1) — singular.",
+    "scripture_refs": [
+      {
+        "reference": "Revelation 1:1",
+        "relevance": "Uses the singular 'revelation' (Greek apokalypsis, an unveiling)."
+      }
+    ],
+    "explanation": "A tiny seed of a correction: the title is singular. The book holds many visions, but they belong to one unveiling — the revelation of Jesus Christ.",
+    "why_we_believe_it": "With so many visions inside, a plural may simply sound right.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "low",
+    "share_line": "It's 'Revelation', singular — no 's' at the end.",
+    "agreement": 2,
+    "sources_models": [
+      "claude-sonnet-5-6",
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "bathsheba-rooftop",
+    "claim": "Bathsheba was bathing on a rooftop when David saw her.",
+    "claim_short": "Bathsheba bathed on a roof",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "2 Samuel"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "David walked on the roof of the king's house, and from the roof saw a woman bathing (2 Samuel 11:2).",
+    "scripture_refs": [
+      {
+        "reference": "2 Samuel 11:2",
+        "relevance": "Places David on the roof; it does not say Bathsheba was on a roof."
+      }
+    ],
+    "explanation": "The rooftop in the story belongs to David. From there he saw Bathsheba bathing, but the text never says she was on a roof herself — her exact place is simply not stated.",
+    "why_we_believe_it": "Paintings and songs may have moved her up onto the roof in our imagination.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "It was David on the roof, not Bathsheba.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "cain-mark-curse",
+    "claim": "The mark of Cain was a curse or punishment.",
+    "claim_short": "Cain's mark was a curse",
+    "category": "misinterpretation",
+    "biblical_books": [
+      "Genesis"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "God set a mark on Cain 'lest any finding him should kill him' (Genesis 4:15).",
+    "scripture_refs": [
+      {
+        "reference": "Genesis 4:11-12",
+        "relevance": "Gives Cain's punishment: cursed from the ground, a fugitive and wanderer."
+      },
+      {
+        "reference": "Genesis 4:15",
+        "relevance": "States the mark's purpose — protection, so that no one would kill him."
+      }
+    ],
+    "explanation": "Cain was truly punished, and the story does not soften that. But the mark itself was given for his protection, not as the punishment — and the text never describes what it looked like.",
+    "why_we_believe_it": "In everyday speech the phrase may have come to mean a stigma or a curse.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "The mark of Cain was protection, not punishment.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "elijah-chariot",
+    "claim": "Elijah rode to heaven in a chariot of fire.",
+    "claim_short": "Elijah rode a fiery chariot up",
+    "category": "misquote",
+    "biblical_books": [
+      "2 Kings"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "A chariot of fire and horses of fire separated Elijah and Elisha, 'and Elijah went up by a whirlwind into heaven' (2 Kings 2:11).",
+    "scripture_refs": [
+      {
+        "reference": "2 Kings 2:11",
+        "relevance": "The chariot and horses come between the two men; the whirlwind takes Elijah up."
+      }
+    ],
+    "explanation": "The fiery chariot is really there — but it comes between Elijah and Elisha, parting them. The verse itself says Elijah went up in a whirlwind, not riding in the chariot.",
+    "why_we_believe_it": "Songs and pictures may naturally put Elijah in the chariot, since it is the most vivid part of the scene.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Elijah went up in a whirlwind, not in the chariot.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "flood-forty-days",
+    "claim": "The whole flood lasted only forty days.",
+    "claim_short": "The flood lasted just 40 days",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Genesis"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Rain fell forty days and forty nights, and the waters prevailed on the earth 150 days (Genesis 7:12, 7:24).",
+    "scripture_refs": [
+      {
+        "reference": "Genesis 7:12",
+        "relevance": "Gives forty days and nights of rain."
+      },
+      {
+        "reference": "Genesis 7:24",
+        "relevance": "Says the waters prevailed on the earth for 150 days."
+      },
+      {
+        "reference": "Genesis 8:13-14",
+        "relevance": "Shows the ground drying in Noah's 601st year, about a year after the flood began."
+      }
+    ],
+    "explanation": "Forty days was the rainfall, not the whole story. The waters prevailed for 150 days, and Noah's family remained in the ark until the ground had dried, about a year after the flood began.",
+    "why_we_believe_it": "Forty is the number everyone remembers, so it may quietly stand in for the whole flood.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Noah was in the ark for about a year, not forty days.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "love-neighbor-new",
+    "claim": "Love your neighbour was first taught in the New Testament.",
+    "claim_short": "Jesus first said love your neighbour",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Leviticus",
+      "Matthew"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "'Thou shalt love thy neighbour as thyself' is already in Leviticus 19:18.",
+    "scripture_refs": [
+      {
+        "reference": "Leviticus 19:18",
+        "relevance": "Contains the command in the law of Moses."
+      },
+      {
+        "reference": "Matthew 22:39",
+        "relevance": "Jesus quotes it as the second great commandment."
+      }
+    ],
+    "explanation": "Jesus was quoting Leviticus. He gave the old command central importance, setting it beside love for God — but the words themselves were already there, centuries earlier.",
+    "why_we_believe_it": "The command is so strongly associated with Jesus' teaching that it may sound as though it began with him.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "'Love your neighbour as yourself' comes from Leviticus.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "ruth-whither-wedding",
+    "claim": "Ruth's 'where you go I will go' was a romantic wedding vow.",
+    "claim_short": "Ruth's vow was spoken to a husband",
+    "category": "misinterpretation",
+    "biblical_books": [
+      "Ruth"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Ruth speaks the words to Naomi, her mother-in-law: 'Where you go, I will go' (Ruth 1:16-17).",
+    "scripture_refs": [
+      {
+        "reference": "Ruth 1:16-17",
+        "relevance": "Ruth pledges loyalty to Naomi, refusing to leave her."
+      }
+    ],
+    "explanation": "The words express devotion between a young widow and her mother-in-law, spoken on a road of loss. Couples may still borrow them with joy — but in Ruth, they were never a wedding vow.",
+    "why_we_believe_it": "They are often read at weddings, so we may assume that is where they began.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "Ruth's famous vow was spoken to her mother-in-law.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "delilah-was-a-philistine",
+    "claim": "The Bible states that Delilah was a Philistine.",
+    "claim_short": "Scripture calls Delilah a Philistine",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Judges"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Judges 16:4 says Samson loved a woman in the Valley of Sorek named Delilah, without stating her people.",
+    "scripture_refs": [
+      {
+        "reference": "Judges 16:4",
+        "relevance": "Introduces Delilah by name and place, with no ethnicity given."
+      },
+      {
+        "reference": "Judges 16:5",
+        "relevance": "The rulers of the Philistines offer her silver to learn Samson's secret."
+      }
+    ],
+    "explanation": "Delilah took silver from the Philistine rulers, so it is natural to assume she was one of them. Judges never actually says so. She lived in the Valley of Sorek, border country between Israelite and Philistine towns, and the story leaves her background unstated.",
+    "why_we_believe_it": "Her alliance with the Philistine rulers makes the assumption feel obvious.",
+    "origin": null,
+    "popularity": "medium",
+    "surprise": "high",
+    "share_line": "Judges never says Delilah was a Philistine — she lived near the border.",
+    "agreement": 1,
+    "sources_models": [
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "eve-named-at-creation",
+    "claim": "The first woman was called Eve from the moment she was made.",
+    "claim_short": "Eve was named at creation",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Genesis"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "In Genesis 2 she is called 'woman'; Adam names his wife Eve in Genesis 3:20.",
+    "scripture_refs": [
+      {
+        "reference": "Genesis 2:23",
+        "relevance": "She is called 'woman', taken out of man."
+      },
+      {
+        "reference": "Genesis 3:20",
+        "relevance": "Adam names his wife Eve, after the disobedience and judgement."
+      }
+    ],
+    "explanation": "When she is first brought to Adam, she is called 'woman'. The name Eve comes later, after the events in the garden, when Adam names his wife Eve because she would be the mother of all living.",
+    "why_we_believe_it": "We use her familiar name when retelling the whole story from the start.",
+    "origin": null,
+    "popularity": "medium",
+    "surprise": "high",
+    "share_line": "Eve receives her name only after the events in the garden.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "isaac-ishmael-never-met",
+    "claim": "Isaac and Ishmael never saw each other again after Ishmael was sent away.",
+    "claim_short": "Isaac and Ishmael never reunited",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Genesis"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Genesis 25:9 says Isaac and Ishmael, Abraham's sons, buried him together.",
+    "scripture_refs": [
+      {
+        "reference": "Genesis 25:8-9",
+        "relevance": "Abraham dies, and Isaac and Ishmael bury him in the cave of Machpelah."
+      }
+    ],
+    "explanation": "The parting of the two brothers is the scene we remember. But Genesis quietly brings them back together: when Abraham died, Isaac and Ishmael buried their father side by side. Scripture says little more about their relationship than that.",
+    "why_we_believe_it": "The separation is the memorable scene, so the burial is easily overlooked.",
+    "origin": null,
+    "popularity": "medium",
+    "surprise": "high",
+    "share_line": "Isaac and Ishmael buried their father together.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "jonah-nineveh-final",
+    "claim": "After Jonah, Nineveh was spared for good.",
+    "claim_short": "Nineveh was spared for good",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Jonah",
+      "Nahum",
+      "Zephaniah"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "Jonah 3:10 says God relented; Nahum and Zephaniah later announce Nineveh's ruin.",
+    "scripture_refs": [
+      {
+        "reference": "Jonah 3:10",
+        "relevance": "God relents from the threatened disaster when Nineveh turns from its evil way."
+      },
+      {
+        "reference": "Nahum 3:7",
+        "relevance": "Nineveh is laid waste; who will mourn for her?"
+      },
+      {
+        "reference": "Zephaniah 2:13",
+        "relevance": "Nineveh will be made a desolation, dry like a wilderness."
+      }
+    ],
+    "explanation": "In Jonah, God relents when Nineveh turns from its evil way — a real mercy for that generation. It was not a promise for all time. Later prophets, Nahum and Zephaniah, announce the city's downfall, and Nineveh did fall.",
+    "why_we_believe_it": "Jonah's story ends before the sequel, so the reprieve feels final.",
+    "origin": null,
+    "popularity": "medium",
+    "surprise": "high",
+    "share_line": "Nahum is the sequel to Jonah: Nineveh later falls.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "thomas-touched-jesus-wounds",
+    "claim": "The Bible says Thomas put his hand into Jesus' side.",
+    "claim_short": "Thomas touched Jesus' wounds",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "John"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "John 20:27-28 records Jesus inviting Thomas to reach out his hand, and Thomas answering, 'My Lord and my God!'",
+    "scripture_refs": [
+      {
+        "reference": "John 20:27-28",
+        "relevance": "Jesus offers his hands and side; Thomas confesses. Whether Thomas touched him is not recorded."
+      }
+    ],
+    "explanation": "Famous paintings show Thomas pressing his finger into Jesus' side. John's Gospel is quieter: Jesus invites him to reach out his hand, and the next thing recorded is Thomas's confession, 'My Lord and my God!' Whether he actually touched Jesus, the text does not say.",
+    "why_we_believe_it": "Dramatic paintings may have filled in a moment the Gospel leaves open.",
+    "origin": null,
+    "popularity": "medium",
+    "surprise": "high",
+    "share_line": "John records Jesus' invitation and Thomas's confession — not the touch.",
+    "agreement": 1,
+    "sources_models": [
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "antichrist-revelation-word",
+    "claim": "The book of Revelation talks about the Antichrist by that name.",
+    "claim_short": "Revelation names the Antichrist",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "Revelation",
+      "1 John",
+      "2 John"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "The word 'antichrist' appears in John's letters; Revelation speaks instead of beasts.",
+    "scripture_refs": [
+      {
+        "reference": "1 John 2:18",
+        "relevance": "Speaks of antichrist coming and many antichrists already present."
+      },
+      {
+        "reference": "2 John 1:7",
+        "relevance": "Calls deceivers who deny Jesus Christ come in the flesh 'the deceiver and the antichrist'."
+      },
+      {
+        "reference": "Revelation 13:1",
+        "relevance": "Describes a beast rising from the sea, without using the word antichrist."
+      }
+    ],
+    "explanation": "The word 'antichrist' never appears in Revelation. It belongs to John's letters, where it describes people who deny Jesus. Revelation speaks of beasts instead. Linking the beast with the antichrist is an interpretive step many readers take, but it is a step beyond the wording of either book.",
+    "why_we_believe_it": "Books and films about the end times often merge the figures into one.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "high",
+    "share_line": "The word 'antichrist' never appears in Revelation.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "all-angels-have-wings",
+    "claim": "All angels have wings.",
+    "claim_short": "All angels have wings",
+    "category": "tradition",
+    "biblical_books": [
+      "Genesis",
+      "Hebrews",
+      "Isaiah"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Seraphim in Isaiah's vision have six wings; angels who visit people are often simply called men, with no wings mentioned.",
+    "scripture_refs": [
+      {
+        "reference": "Isaiah 6:2",
+        "relevance": "Seraphim above the throne each have six wings."
+      },
+      {
+        "reference": "Genesis 19:1",
+        "relevance": "Two angels come to Sodom and are received as travelling men."
+      },
+      {
+        "reference": "Hebrews 13:2",
+        "relevance": "Some have shown hospitality to angels without knowing it."
+      }
+    ],
+    "explanation": "Some heavenly beings do have wings in Scripture — the seraphim of Isaiah's vision have six. But angels who arrive as messengers are usually described simply as men, and Hebrews says people have hosted angels without knowing it. The Bible never says every angel has wings.",
+    "why_we_believe_it": "Art has pictured angels with wings for so long that it feels like a given.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "Some heavenly beings have wings; Scripture never says all angels do.",
+    "agreement": 1,
+    "sources_models": [
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "jesus-long-hair",
+    "claim": "Jesus had long hair as commonly depicted in Western art.",
+    "claim_short": "Jesus had long flowing hair",
+    "category": "tradition",
+    "biblical_books": [
+      "1 Corinthians"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "No Gospel describes Jesus' hair; Paul treats long hair on a man as dishonourable in his setting (1 Corinthians 11:14).",
+    "scripture_refs": [
+      {
+        "reference": "1 Corinthians 11:14",
+        "relevance": "Paul asks whether nature itself teaches that long hair is a disgrace for a man — a cultural norm of his day, not a description of Jesus."
+      }
+    ],
+    "explanation": "The New Testament never describes Jesus' hairstyle. Paul's remark that long hair was a disgrace for a man hints at the norms of the time, and many historians think a first-century Jewish man most likely wore his hair shorter than later European art suggests — but that is inference, not a biblical description. The flowing hair of Western paintings is an artistic tradition.",
+    "why_we_believe_it": "Centuries of Western religious art have shown Jesus with long, flowing hair.",
+    "origin": null,
+    "popularity": "high",
+    "surprise": "medium",
+    "share_line": "The Bible never describes Jesus' hair; the long hair is artistic tradition.",
+    "agreement": 1,
+    "sources_models": [
+      "grok"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "lazarus-and-rich-man-names",
+    "claim": "The Bible names the rich man in Jesus' parable 'Dives'.",
+    "claim_short": "The rich man was Dives",
+    "category": "tradition",
+    "biblical_books": [
+      "Luke"
+    ],
+    "verdict": "not_stated",
+    "evidence_type": "text_silent",
+    "closest_actual_text": "Luke 16:19 calls him simply 'a rich man'; 'dives' is the Latin word for 'rich' in the Vulgate.",
+    "scripture_refs": [
+      {
+        "reference": "Luke 16:19-20",
+        "relevance": "Introduces an unnamed rich man, and a beggar named Lazarus at his gate."
+      }
+    ],
+    "explanation": "In Luke's story the poor man has a name — Lazarus, the only named figure in Jesus' parables — and the rich man has none. 'Dives' is not his name; it is simply the Latin word for 'rich' from the Vulgate translation, which later readers mistook for a proper name.",
+    "why_we_believe_it": "Sermons and Latin Bibles likely turned the adjective 'rich' into a name.",
+    "origin": null,
+    "popularity": "low",
+    "surprise": "high",
+    "share_line": "'Dives' is just Latin for 'rich', not the rich man's name.",
+    "agreement": 1,
+    "sources_models": [
+      "gemini-v2"
+    ],
+    "confidence": "high",
+    "locked": true
+  },
+  {
+    "slug": "manasseh-never-repented",
+    "claim": "King Manasseh stayed wicked to the end.",
+    "claim_short": "Manasseh never repented",
+    "category": "unsupported_assumption",
+    "biblical_books": [
+      "2 Kings",
+      "2 Chronicles"
+    ],
+    "verdict": "false",
+    "evidence_type": "text_contradicts",
+    "closest_actual_text": "2 Chronicles 33 says that in his distress Manasseh humbled himself, prayed, and was restored.",
+    "scripture_refs": [
+      {
+        "reference": "2 Kings 21:1-17",
+        "relevance": "Recounts Manasseh's wickedness and coming judgement, with no mention of a change."
+      },
+      {
+        "reference": "2 Chronicles 33:12-16",
+        "relevance": "In distress he humbles himself and prays, is restored, removes foreign gods and repairs the LORD's altar."
+      }
+    ],
+    "explanation": "Read only Kings and Manasseh looks unredeemed to the end. Chronicles tells more of the story: taken captive, he humbled himself, prayed, was restored to Jerusalem, and undid some of his idolatry. Reading both accounts gives the fuller, more hopeful picture.",
+    "why_we_believe_it": "He is remembered as among Judah's worst kings, so the turn is easily missed.",
+    "origin": null,
+    "popularity": "low",
+    "surprise": "high",
+    "share_line": "Even King Manasseh humbled himself, according to Chronicles.",
+    "agreement": 1,
+    "sources_models": [
+      "claude-sonnet-5-6"
+    ],
+    "confidence": "high",
+    "locked": true
+  }
+]
