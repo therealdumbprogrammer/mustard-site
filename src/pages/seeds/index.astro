@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+const seeds = (await getCollection('seeds'))
+  .filter((s) => s.data.status !== 'draft')
+  .sort((a, b) => a.data.order - b.data.order);
+---
+<BaseLayout title="the garden — mustard." description="Come and see what's growing here. Small seeds, planted in His Word, grown for His glory.">
+  <main class="page-main">
+    <div class="wrap">
+      <p class="eyebrow">the garden</p>
+      <h1>come and see <span class="serif">what&rsquo;s growing here.</span></h1>
+      <p>Welcome in. Take your time — this little garden is being prepared for you, one seed at a time.</p>
+      <div class="all-seeds">
+        <div>
+          {seeds.map((seed) => (
+            <div class="seed-row">
+              <span class="num">seed {String(seed.data.order).padStart(2, '0')}</span>
+              <span class="body">
+                <span class="name">{seed.data.status === 'live' ? <a href={`/seeds/${seed.id}/`}>{seed.data.title}</a> : seed.data.title}</span>
+                <div class="desc">{seed.data.oneLiner}</div>
+              </span>
+              <span class="tag">{seed.data.status === 'live' ? 'open' : 'coming'}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

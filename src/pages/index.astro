@@ -1,0 +1,218 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection, getEntry } from 'astro:content';
+
+const home = await getEntry('pages', 'home');
+const seeds = (await getCollection('seeds'))
+  .filter((s) => s.data.status !== 'draft')
+  .sort((a, b) => a.data.order - b.data.order);
+const featured = seeds.find((s) => s.data.featured) ?? seeds[0];
+const rest = seeds.filter((s) => s.id !== featured?.id);
+---
+<BaseLayout title="mustard. — planted in His Word, grown for His glory" description={home.data.description}>
+<!-- ============ HERO ============ -->
+<div class="hero" id="top">
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="orb" aria-hidden="true"></div>
+  <div class="cloud c1" aria-hidden="true"></div>
+  <div class="cloud c2" aria-hidden="true"></div>
+  <div class="cloud c3" aria-hidden="true"></div>
+  <div class="float-seeds" id="floatSeeds" aria-hidden="true"></div>
+
+  <button class="sky-toggle" id="skyToggle" type="button" aria-label="Change the sky">
+    <span id="skyIcon" aria-hidden="true">☀</span><span id="skyLabel">daytime</span>
+  </button>
+
+  <div class="hero-copy">
+    <h1>mustard<span class="dot">.</span></h1>
+    <p class="tagline">Small seeds, planted in His Word, grown for His glory.</p>
+    <p class="subline">A quiet place to explore Scripture, one small seed at a time.</p>
+  </div>
+
+  <div class="scene-wrap">
+    <button class="seed-scene" id="seedScene" type="button" aria-label="Tap the seed to help it grow">
+      <svg class="plant" id="plant" data-stage="0" viewBox="0 0 400 330" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="soilGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8a6b48"/><stop offset="1" stop-color="#6b4f31"/>
+          </linearGradient>
+          <linearGradient id="leafGrad" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#5d8260"/><stop offset="1" stop-color="#93b487"/>
+          </linearGradient>
+        </defs>
+
+        <!-- ghost of what it could become -->
+        <g class="ghost" fill="none" stroke="#7a9b76" stroke-width="2.4" stroke-dasharray="3 9" stroke-linecap="round">
+          <circle cx="200" cy="102" r="62"/>
+          <path d="M200 258 C 198 220, 202 190, 200 164"/>
+        </g>
+
+        <!-- birds -->
+        <g class="birds" fill="none" stroke="#2f4531" stroke-width="3.4" stroke-linecap="round">
+          <path class="bird b1" d="M96 66 q10 -11 20 0 q10 -11 20 0"/>
+          <path class="bird b2" d="M262 44 q8 -9 16 0 q8 -9 16 0"/>
+          <path class="bird b3" d="M300 92 q7 -8 14 0 q7 -8 14 0"/>
+        </g>
+
+        <!-- canopy -->
+        <g class="canopy"><g class="canopy-inner">
+          <circle cx="200" cy="96" r="58" fill="#6f9a6a"/>
+          <circle cx="148" cy="122" r="42" fill="#7fa878"/>
+          <circle cx="254" cy="120" r="44" fill="#7fa878"/>
+          <circle cx="176" cy="74" r="38" fill="#8fb487"/>
+          <circle cx="230" cy="72" r="36" fill="#86ac7e"/>
+          <circle cx="200" cy="128" r="40" fill="#67925f"/>
+          <g class="flowers" fill="#e8b94e">
+            <circle cx="160" cy="92" r="6"/><circle cx="205" cy="66" r="7"/><circle cx="246" cy="98" r="6"/>
+            <circle cx="182" cy="122" r="5.5"/><circle cx="228" cy="130" r="6"/><circle cx="138" cy="126" r="5"/>
+            <circle cx="268" cy="132" r="5"/><circle cx="200" cy="100" r="5"/>
+          </g>
+          <g class="flowers" fill="#fbf6e9">
+            <circle cx="160" cy="92" r="2"/><circle cx="205" cy="66" r="2.4"/><circle cx="246" cy="98" r="2"/>
+            <circle cx="228" cy="130" r="2"/><circle cx="182" cy="122" r="1.8"/>
+          </g>
+        </g></g>
+
+        <!-- branches -->
+        <g class="branch" fill="none" stroke="#6b4f31" stroke-width="7" stroke-linecap="round">
+          <path d="M200 196 C 182 168, 162 152, 142 140"/>
+          <path d="M200 188 C 220 162, 240 148, 260 138"/>
+          <path d="M200 180 C 200 156, 200 140, 200 122"/>
+        </g>
+
+        <!-- stem -->
+        <path class="stem" d="M200 272 C 197 232, 203 196, 200 150" fill="none" stroke="#5d8260" stroke-width="8" stroke-linecap="round"/>
+
+        <!-- leaves -->
+        <path class="leaf l1" d="M198 238 C 168 238, 148 222, 142 196 C 170 198, 192 212, 198 238 Z" fill="url(#leafGrad)"/>
+        <path class="leaf l2 flip" d="M202 238 C 232 238, 252 222, 258 196 C 230 198, 208 212, 202 238 Z" fill="url(#leafGrad)"/>
+        <path class="leaf l3" d="M198 206 C 172 204, 156 190, 152 168 C 176 172, 194 186, 198 206 Z" fill="#7fa878"/>
+        <path class="leaf l4 flip" d="M202 206 C 228 204, 244 190, 248 168 C 224 172, 206 186, 202 206 Z" fill="#7fa878"/>
+
+        <!-- soil -->
+        <ellipse cx="200" cy="292" rx="128" ry="30" fill="url(#soilGrad)"/>
+        <ellipse cx="200" cy="282" rx="96" ry="22" fill="#7d5f3d"/>
+        <g fill="#5d4429" opacity=".55">
+          <circle cx="146" cy="288" r="4"/><circle cx="248" cy="296" r="5"/><circle cx="196" cy="302" r="4"/>
+          <circle cx="226" cy="284" r="3"/><circle cx="168" cy="300" r="3"/>
+        </g>
+        <!-- grass -->
+        <g fill="none" stroke="#6f9a6a" stroke-width="3.4" stroke-linecap="round">
+          <path d="M96 284 q-3 -16 -10 -24"/><path d="M108 286 q0 -17 6 -26"/>
+          <path d="M296 284 q3 -16 10 -24"/><path d="M284 287 q0 -17 -6 -26"/>
+          <path d="M128 292 q-2 -12 -8 -18"/><path d="M272 293 q2 -12 8 -18"/>
+        </g>
+        <g fill="#e8b94e">
+          <circle cx="84" cy="272" r="4.5"/><circle cx="316" cy="270" r="4.5"/><circle cx="262" cy="298" r="3.6"/>
+        </g>
+
+        <!-- seed -->
+        <g>
+          <path class="seed-half left" d="M200 258 C 188 258, 182 268, 186 278 C 192 284, 200 282, 200 274 Z" fill="#c9932f"/>
+          <path class="seed-half right" d="M200 258 C 212 258, 218 268, 214 278 C 208 284, 200 282, 200 274 Z" fill="#d9a441"/>
+          <ellipse class="seed-whole" cx="200" cy="270" rx="13" ry="16" fill="#d9a441"/>
+          <ellipse class="seed-whole" cx="195" cy="263" rx="4" ry="6" fill="#eec25e"/>
+        </g>
+      </svg>
+      <span class="seed-rain" id="seedRain" aria-hidden="true"></span>
+    </button>
+    <p class="scene-hint" id="sceneHint" aria-live="polite"><span class="serif">tap the seed.</span></p>
+    <div class="growth-dots" id="growthDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <a class="hero-cta" href="#offerings">see what&rsquo;s growing <span class="arrow" aria-hidden="true">↓</span></a>
+
+  <div class="hills" aria-hidden="true">
+    <svg viewBox="0 0 1440 190" preserveAspectRatio="none">
+      <path class="hill-far" d="M0 110 C 240 40, 480 130, 760 84 C 1020 42, 1240 116, 1440 70 L1440 190 L0 190 Z"/>
+      <path class="hill-near" d="M0 150 C 260 92, 520 168, 820 128 C 1080 94, 1280 156, 1440 124 L1440 190 L0 190 Z"/>
+    </svg>
+  </div>
+</div>
+
+
+<main>
+  <section id="offerings">
+    <div class="wrap">
+      <p class="eyebrow reveal">the garden</p>
+      <h2 class="reveal">come and see <span class="serif">what&rsquo;s growing here.</span></h2>
+      <p class="lede reveal">Welcome in. Take your time — this little garden is being prepared for you, one seed at a time.</p>
+
+      <div class="featured">
+        <button class="packet reveal" id="packet" type="button" aria-label="First seed packet — being planted. Tap it.">
+          <span class="packet-inner">
+            <span class="p-brand">mustard.</span>
+            <svg viewBox="0 0 120 110" aria-hidden="true">
+              <circle cx="60" cy="34" r="26" fill="#5d8260"/>
+              <circle cx="40" cy="46" r="17" fill="#6f9a6a"/>
+              <circle cx="81" cy="45" r="18" fill="#6f9a6a"/>
+              <g fill="#fbf6e9"><circle cx="48" cy="28" r="3.4"/><circle cx="68" cy="22" r="3.8"/><circle cx="76" cy="42" r="3.2"/><circle cx="56" cy="46" r="3"/></g>
+              <path d="M60 92 C 58 76, 62 64, 60 52" fill="none" stroke="#4a380e" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="60" cy="97" rx="34" ry="8" fill="#4a380e" opacity=".28"/>
+            </svg>
+            <span class="p-title">first seed</span>
+            <span class="p-sub">being planted</span>
+            <span class="p-foot">sow · wait · trust</span>
+          </span>
+        </button>
+
+        <div class="featured-copy reveal">
+          <h3>the first seed is <span class="serif">being planted.</span></h3>
+          <p>{featured.data.oneLiner}</p>
+          <span class="status-pill"><i aria-hidden="true"></i>growing quietly</span>
+          <p class="packet-note" id="packetNote" aria-live="polite"><span class="serif">psst — tap the packet.</span></p>
+        </div>
+      </div>
+
+      <div class="all-seeds reveal">
+        <h3>more seeds to come</h3>
+        <p class="list-note">The garden will grow slowly, in its season.</p>
+        <div>
+          {rest.map((seed) => (
+            <div class="seed-row">
+              <span class="num">seed {String(seed.data.order).padStart(2, '0')}</span>
+              <span class="body">
+                <span class="name">{seed.data.status === 'live' ? <a href={`/seeds/${seed.id}/`}>{seed.data.title}</a> : seed.data.title}</span>
+                <div class="desc">{seed.data.oneLiner}</div>
+              </span>
+              <span class="tag">{seed.data.status === 'live' ? 'open' : 'coming'}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- ============ WHY MUSTARD ============ -->
+  <section class="why" id="why">
+    <div class="wrap">
+      <p class="eyebrow reveal">why mustard?</p>
+      <div class="why-grid">
+        <div class="reveal">
+          <h2>the smallest seed, <span class="serif">the biggest shade.</span></h2>
+          <p class="parable">Jesus told of a mustard seed — among the smallest seeds sown in a garden — that grows larger than the garden plants, until <em>birds can nest in its branches.</em></p>
+          <p class="parable" style="font-size:clamp(19px,2.8vw,23px);color:var(--ink-soft)">So we come humbly to His Word, trusting God with the growth — and giving Him all the glory for every branch, every bird, and every heart that finds rest here.</p>
+          <div class="refs" aria-label="Parable references">
+            <span>Matthew 13:31–32</span>
+            <span>Mark 4:30–32</span>
+          </div>
+        </div>
+        <ul class="posture reveal">
+          <li>
+            <span class="word">small</span>
+            <p>We begin with one seed at a time, content to let God do what only He can do.</p>
+          </li>
+          <li>
+            <span class="word">humble</span>
+            <p>We sit under Scripture, not above it — learning, listening, and trusting His Word.</p>
+          </li>
+          <li>
+            <span class="word">for His glory</span>
+            <p>Whatever grows here is not for our name, but for His. To God alone be the glory.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+</BaseLayout>

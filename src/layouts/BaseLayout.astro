@@ -1,0 +1,43 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description: string; }
+const { title, description } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content={description} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <title>{title}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body data-sky="day">
+<header class="topbar" id="topbar">
+  <a class="wordmark" href="/" aria-label="mustard. — home"><span class="dot-seed" aria-hidden="true"></span>mustard.</a>
+  <nav class="menu" aria-label="Site">
+    <a href="/seeds/">the garden</a>
+    <a href="/why-mustard/">why mustard?</a>
+    <a href="/about/">about</a>
+  </nav>
+</header>
+<slot />
+<footer id="about">
+  <div class="f-seeds" id="footerSeeds" aria-hidden="true"></div>
+  <h2>mustard<span class="dot">.</span></h2>
+  <p class="f-tag">Small seeds, planted in His Word, grown for His glory.</p>
+  <p class="f-about">Welcome to mustard. — a quiet garden for exploring Scripture, one small seed at a time. May you leave with a deeper love for His Word and a heart full of praise.</p>
+  <nav aria-label="Footer">
+    <a href="/seeds/">the garden</a>
+    <a href="/why-mustard/">why mustard?</a>
+    <a href="/#top">back to the seed ↑</a>
+  </nav>
+  <p class="f-fine">mustard. · planted in His Word, grown for His glory · <span id="year"></span></p>
+</footer>
+<script src="/js/mustard.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+// Only live seeds get a page. Growing placeholders are listed as
+// "coming" but never publish a fake product page.
+export async function getStaticPaths() {
+  const seeds = await getCollection('seeds');
+  return seeds
+    .filter((s) => s.data.status === 'live')
+    .map((seed) => ({ params: { slug: seed.id }, props: { seed } }));
+}
+const { seed } = Astro.props;
+const { Content } = await render(seed);
+---
+<BaseLayout title={`${seed.data.title} — mustard.`} description={seed.data.shareDescription}>
+  <main class="page-main">
+    <div class="wrap">
+      <p class="eyebrow">{seed.data.verb}</p>
+      <h1>{seed.data.title}</h1>
+      <p>{seed.data.oneLiner}</p>
+      <Content />
+      {seed.data.scripture.length > 0 && (
+        <div class="refs" aria-label="Scripture references">
+          {seed.data.scripture.map((ref) => <span>{ref}</span>)}
+        </div>
+      )}
+    </div>
+  </main>
+</BaseLayout>
