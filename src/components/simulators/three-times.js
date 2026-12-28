@@ -53,7 +53,7 @@ var TY=[
   choices:[{t:'Build your booth and move in',s:'Branches, stars, seven days',fb:'The roof leaks light and the walls breathe. Comfort, deliberately surrendered, becomes memory and joy.'},
            {t:'Rejoice — with everyone',s:'Servant, Levite, stranger, orphan, widow',fb:'“Altogether joyful” is a command with a guest list. The year ends not with a fast but with a feast nobody eats alone.'}]}
 ];
-var tyIdx=0,tyVisited={},tyLayer='ot';
+var tyIdx=0,tyVisited={},tyLayer='ot',tyPicked={};
 function tyWheel(){
   var w=$('tyWheel');w.innerHTML='';
   var svg='<svg viewBox="0 0 220 220" aria-hidden="true">';
@@ -91,17 +91,23 @@ function tyRender(){
   $('tyLayerOT').setAttribute('aria-pressed',tyLayer==='ot'?'true':'false');
   $('tyLayerNT').setAttribute('aria-pressed',tyLayer==='nt'?'true':'false');
   var act=$('tyActions');act.innerHTML='';
-  f.choices.forEach(function(ch){
-    var btn=document.createElement('button');btn.type='button';btn.className='po-choice';
+  f.choices.forEach(function(ch,i){
+    var btn=document.createElement('button');btn.type='button';
+    btn.className='po-choice'+(tyPicked[tyIdx]===i?' picked':'');
     btn.innerHTML=ch.t+'<small>'+ch.s+'</small>';
+    btn.setAttribute('aria-pressed',tyPicked[tyIdx]===i?'true':'false');
     btn.addEventListener('click',function(){
-      act.querySelectorAll('.po-choice').forEach(function(b){b.classList.remove('picked')});
-      btn.classList.add('picked');
+      tyPicked[tyIdx]=i;
+      act.querySelectorAll('.po-choice').forEach(function(b,j){
+        b.classList.toggle('picked',j===i);
+        b.setAttribute('aria-pressed',j===i?'true':'false');
+      });
       var fb=$('tyFeedback');fb.hidden=false;fb.textContent=ch.fb;
     });
     act.appendChild(btn);
   });
-  $('tyFeedback').hidden=true;
+  if(tyPicked[tyIdx]!==undefined){$('tyFeedback').hidden=false;$('tyFeedback').textContent=f.choices[tyPicked[tyIdx]].fb;}
+  else $('tyFeedback').hidden=true;
   $('tyChunkLink').innerHTML='This feast in full: <a href="/simulators/'+f.chunk[0]+'/">play the full chunk · '+f.chunk[1]+' →</a> · <a href="/simulators/sabbath/">the Sabbath rhythm under the year →</a>';
   var done=Object.keys(tyVisited).length,complete=done===6;
   $('tyClose').hidden=!complete;
@@ -115,7 +121,7 @@ $('tyLayerOT').addEventListener('click',function(){tyLayer='ot';tyRender();});
 $('tyLayerNT').addEventListener('click',function(){tyLayer='nt';tyRender();});
 $('tyBack').addEventListener('click',function(){if(tyIdx>0){tyIdx--;tyRender();}});
 $('tyNext').addEventListener('click',function(){if(tyIdx<5){tyIdx++;tyRender();window.scrollTo({top:0,behavior:'smooth'});}});
-$('tyRestart').addEventListener('click',function(){tyIdx=0;tyVisited={};tyLayer='ot';tyRender();window.scrollTo({top:0,behavior:'smooth'});});
+$('tyRestart').addEventListener('click',function(){tyIdx=0;tyVisited={};tyLayer='ot';tyPicked={};tyRender();window.scrollTo({top:0,behavior:'smooth'});});
 $('tyShare').addEventListener('click',function(){share(this,$('tyShareLine').textContent,'Share this year');});
 tyRender();
 })();

@@ -60,7 +60,7 @@
     nextBtn.textContent=beat===BEATS.length-2?'Dawn →':'Next →';
     document.getElementById('poNav').hidden=beat===BEATS.length-1;
     document.getElementById('poClose').hidden=beat!==BEATS.length-1;
-    hintEl.textContent=done[beat]?'':(BEATS[beat].hint||'');
+    hintEl.textContent=(done[beat]&&beat===0)?'You can change your mind \u2014 Next locks it in.':(done[beat]?'':(BEATS[beat].hint||''));
     for(var i=0;i<dots.length;i++) dots[i].className=i<=beat?'on':'';
   }
   function render(){
@@ -72,7 +72,9 @@
     document.getElementById('poCopy').textContent=b.copy;
     document.getElementById('poRef').textContent=b.ref;
     tapsEl.innerHTML=''; actionsEl.innerHTML='';
-    setFb(done[beat]&&b.fb?b.fb:(done[beat]&&b.tapFb?b.tapFb:''));
+    var poChosen=picked[beat]?Object.keys(picked[beat])[0]:undefined;
+    if(beat===0&&done[beat]&&poChosen!==undefined)setFb(b.choices[poChosen].fb);
+    else setFb(done[beat]&&b.fb?b.fb:(done[beat]&&b.tapFb?b.tapFb:''));
 
     if(b.taps){
       var tapped=picked[beat]||{};
@@ -99,17 +101,28 @@
         var btn=document.createElement('button');
         btn.type='button';btn.className='po-choice'+(chosen[i]?' picked':'');
         btn.innerHTML=ch.label+(ch.sub?'<small>'+ch.sub+'</small>':'');
-        if(beat===0&&done[beat])btn.disabled=true;
+        btn.setAttribute('aria-pressed',chosen[i]?'true':'false');
         btn.addEventListener('click',function(){
-          picked[beat]=picked[beat]||{};picked[beat][i]=true;
-          btn.classList.add('picked');
-          if(ch.ring){var r=document.getElementById(ch.ring);if(r)r.classList.add('on')}
-          if(ch.item){var el=document.getElementById(ch.item);if(el)el.classList.add('on')}
           if(beat===0){
+            /* a choice, not a tap-task: stays open and changeable until Next */
+            picked[beat]={};picked[beat][i]=true;
+            actionsEl.querySelectorAll('.po-choice').forEach(function(x,j){
+              x.classList.toggle('picked',j===i);
+              x.setAttribute('aria-pressed',j===i?'true':'false');
+              var other=b.choices[j];
+              if(other.ring&&other.ring!==ch.ring){
+                var or=document.getElementById(other.ring);if(or)or.classList.remove('on');
+              }
+            });
+            if(ch.ring){var r=document.getElementById(ch.ring);if(r)r.classList.add('on')}
             done[beat]=true;setFb(ch.fb);
-            actionsEl.querySelectorAll('.po-choice').forEach(function(x){x.disabled=true});
-          }else if(Object.keys(picked[beat]).length>=b.choices.length){
-            done[beat]=true;setFb(b.tapFb);
+          }else{
+            picked[beat]=picked[beat]||{};picked[beat][i]=true;
+            btn.classList.add('picked');btn.setAttribute('aria-pressed','true');
+            if(ch.item){var el=document.getElementById(ch.item);if(el)el.classList.add('on')}
+            if(Object.keys(picked[beat]).length>=b.choices.length){
+              done[beat]=true;setFb(b.tapFb);
+            }
           }
           refreshNav();
         });

@@ -16,7 +16,7 @@
       nextBtn.textContent=beat===BEATS.length-2?'Finish →':'Next →';
       document.getElementById(p+'Nav').hidden=beat===BEATS.length-1;
       document.getElementById(p+'Close').hidden=beat!==BEATS.length-1;
-      hintEl.textContent=done[beat]?'':(BEATS[beat].hint||'');
+      hintEl.textContent=(done[beat]&&BEATS[beat].mode==='one')?'You can change your mind \u2014 Next locks it in.':(done[beat]?'':(BEATS[beat].hint||''));
       for(var i=0;i<dots.length;i++) dots[i].className=i<=beat?'on':'';
     }
     function render(){
@@ -61,16 +61,22 @@
           var isPicked=b.mode==='one'?chosen===i:!!(chosen&&chosen[i]);
           btn.className='po-choice'+(isPicked?' picked':'');
           btn.innerHTML=ch.label+(ch.sub?'<small>'+ch.sub+'</small>':'');
-          if(b.mode==='one'&&done[beat])btn.disabled=true;
+          btn.setAttribute('aria-pressed',isPicked?'true':'false');
           btn.addEventListener('click',function(){
             if(b.mode==='one'){
-              picked[beat]=i;btn.classList.add('picked');
+              /* stays open until Next: undo the previous scene state, apply the new one */
+              var prev=picked[beat];
+              if(prev!==undefined&&prev!==i){applyFx(b.choices[prev].fx,false);applyFx(b.choices[prev].off,true);}
+              picked[beat]=i;
+              actionsEl.querySelectorAll('.po-choice').forEach(function(x,j){
+                x.classList.toggle('picked',j===i);
+                x.setAttribute('aria-pressed',j===i?'true':'false');
+              });
               applyFx(ch.fx); applyFx(ch.off,false);
               done[beat]=true;setFb(ch.fb);
-              actionsEl.querySelectorAll('.po-choice').forEach(function(x){x.disabled=true});
             }else{
               picked[beat]=picked[beat]||{};picked[beat][i]=true;
-              btn.classList.add('picked');
+              btn.classList.add('picked');btn.setAttribute('aria-pressed','true');
               if(ch.item)applyFx([ch.item]);
               applyFx(ch.fx);
               if(Object.keys(picked[beat]).length>=b.choices.length){done[beat]=true;setFb(b.tapFb)}

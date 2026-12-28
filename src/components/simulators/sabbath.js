@@ -97,13 +97,24 @@
       var el=document.getElementById(id); if(el)el.classList.remove('on');
     });
   }
+  function clearFx(ch){
+    if(!ch)return;
+    (ch.fx||[]).forEach(function(spec){
+      var parts=spec.split(':'), el=document.getElementById(parts[0]);
+      if(el)el.classList.remove(parts[1]||'on');
+    });
+    (ch.off||[]).forEach(function(id){
+      var el=document.getElementById(id); if(!el)return;
+      if(id==='sbPitDonkey')el.style.opacity=''; else el.classList.add('on');
+    });
+  }
   function refreshNav(){
     backBtn.disabled=beat===0;
     nextBtn.disabled=!done[beat];
     nextBtn.textContent=beat===BEATS.length-2?'Sunset →':'Next →';
     document.getElementById('sbNav').hidden=beat===BEATS.length-1;
     document.getElementById('sbClose').hidden=beat!==BEATS.length-1;
-    hintEl.textContent=done[beat]?'':(BEATS[beat].hint||'');
+    hintEl.textContent=(done[beat]&&BEATS[beat].mode==='one')?'You can change your mind \u2014 Next locks it in.':(done[beat]?'':(BEATS[beat].hint||''));
     refreshArc();
   }
   function render(){
@@ -153,15 +164,21 @@
         var isPicked=b.mode==='one'?chosen===i:!!(chosen&&chosen[i]);
         btn.className='po-choice'+(isPicked?' picked':'');
         btn.innerHTML=ch.label+(ch.sub?'<small>'+ch.sub+'</small>':'');
-        if(b.mode==='one'&&done[beat])btn.disabled=true;
+        btn.setAttribute('aria-pressed',isPicked?'true':'false');
         btn.addEventListener('click',function(){
           if(b.mode==='one'){
-            picked[beat]=i;btn.classList.add('picked');applyFx(ch);
+            /* stays open until Next: undo the previous scene state, apply the new one */
+            var prev=picked[beat];
+            if(prev!==undefined&&prev!==i)clearFx(b.choices[prev]);
+            picked[beat]=i;applyFx(ch);
+            actionsEl.querySelectorAll('.po-choice').forEach(function(x,j){
+              x.classList.toggle('picked',j===i);
+              x.setAttribute('aria-pressed',j===i?'true':'false');
+            });
             done[beat]=true;setFb(ch.fb);
-            actionsEl.querySelectorAll('.po-choice').forEach(function(x){x.disabled=true});
           }else{
             picked[beat]=picked[beat]||{};picked[beat][i]=true;
-            btn.classList.add('picked');
+            btn.classList.add('picked');btn.setAttribute('aria-pressed','true');
             if(ch.item){var el=document.getElementById(ch.item);if(el)el.classList.add('on')}
             if(Object.keys(picked[beat]).length>=b.choices.length){done[beat]=true;setFb(b.tapFb)}
           }

@@ -83,9 +83,10 @@ function odRender(){
   var badge=$('odBadge');badge.hidden=!b.badge;badge.textContent=b.badge||'';
   var act=$('odActions');act.innerHTML='';
   b.choices.forEach(function(ch,i){
-    var btn=document.createElement('button');btn.type='button';btn.className='po-choice';
+    var btn=document.createElement('button');btn.type='button';
+    btn.className='po-choice'+(odPicked[odIdx]===i?' picked':'');
     btn.innerHTML=ch.t+'<small>'+ch.s+'</small>';
-    if(odPicked[odIdx]!==undefined){btn.disabled=true;if(odPicked[odIdx]===i)btn.className+=' picked';}
+    btn.setAttribute('aria-pressed',odPicked[odIdx]===i?'true':'false');
     btn.addEventListener('click',function(){odPicked[odIdx]=i;odRender();});
     act.appendChild(btn);
   });
@@ -105,7 +106,7 @@ function odRender(){
   var needChoice=b.choices.length&&picked===undefined;
   $('odNext').disabled=!!needChoice;
   $('odNext').textContent=odIdx===8?'Sundown →':'Next →';
-  $('odHint').textContent=needChoice?'Choose, and watch the meters. There is no score — only cost, and shelter.':'';
+  $('odHint').textContent=needChoice?'Choose, and watch the meters. There is no score \u2014 only cost, and shelter.':(picked!==undefined&&b.choices.length>1?'You can change your mind \u2014 Next locks it in. The meters follow your final choice.':'');
 }
 $('odBack').addEventListener('click',function(){if(odIdx>0){odIdx--;odRender();}});
 $('odNext').addEventListener('click',function(){if(odIdx<9){odIdx++;odRender();window.scrollTo({top:0,behavior:'smooth'});}});
