@@ -7,37 +7,63 @@
   </nav>
   <p class="sim-kicker">simulators · collection · feasts gathered</p>
   <h1>Three times <em>a year.</em></h1>
-  <p class="sim-lede">“Three times in the year shall all your males appear before the LORD your God… and they shall not appear before the LORD empty-handed” (Deut 16:16). One pilgrim year, feast to feast — and a layer you can flip to see the same calendar in Jesus’ day.</p>
+  <p class="sim-lede">“Three times in the year shall all your males appear before the LORD your God… and they shall not appear before the LORD empty-handed” (Deut 16:16). One pilgrim year, feast to feast — three beats at every feast: arrive, bring, do. Your household travels with you: grain, coins, strength and joy carry over, and every choice trades one against another. No score — only a year that could have gone otherwise.</p>
   <svg class="sim-hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,70 C240,20 480,95 720,60 C960,25 1200,85 1440,45 L1440,120 L0,120 Z" fill="var(--m-hill1)"/><path d="M0,95 C260,55 520,115 780,85 C1040,55 1240,105 1440,80 L1440,120 L0,120 Z" fill="var(--m-hill2)"/></svg>
 </header>
 <main>
   <section class="po-card" aria-label="Three times a year collection">
+    <div class="po-scene">
+      <svg id="tySvg" class="colSvg" viewBox="0 0 400 262" role="img" aria-label="Animated scene for this moment of the pilgrim year">
+        <rect class="sky" id="tySky" x="0" y="0" width="400" height="262" fill="#f7e9c4"/>
+        <circle id="tySun" cx="326" cy="52" r="26" fill="#f2c14e" style="transition:cx 1.4s ease,cy 1.4s ease,opacity 1.2s ease"/>
+        <g id="tyStars" fill="#f4ecd7" opacity="0" style="transition:opacity 1.4s ease"><circle cx="40" cy="34" r="2.2"/><circle cx="120" cy="20" r="1.8"/><circle cx="210" cy="40" r="2"/><circle cx="300" cy="24" r="1.8"/><circle cx="362" cy="44" r="2.2"/></g>
+        <path d="M0 196 C 80 168, 160 204, 240 186 C 310 170, 360 196, 400 184 L400 262 L0 262 Z" fill="#8fb487"/>
+        <path d="M0 224 C 90 202, 200 232, 400 214 L400 262 L0 262 Z" fill="#6f9a6a"/>
+        <g id="tyScene"></g>
+      </svg>
+    </div>
     <div class="po-body">
-      <div class="wheel-wrap">
-        <div class="wheel" id="tyWheel" role="group" aria-label="Year wheel — choose a feast"></div>
+      <div class="wheel-wrap ty-wheel-wrap">
+        <div class="wheel ty-wheel" id="tyWheel" role="img" aria-label="Year wheel — feasts completed so far"></div>
         <div>
           <p class="po-kicker" id="tySeason"></p>
           <h2 class="po-title" id="tyTitle"></h2>
+          <div class="ty-beats" id="tyBeats" aria-hidden="true"><span>Arrive</span><span>Bring</span><span>Do</span></div>
           <p class="po-copy" id="tyCopy"></p>
           <span class="po-ref" id="tyRef"></span>
         </div>
       </div>
-      <div class="nt-toggle" role="group" aria-label="Calendar layer">
-        <button type="button" id="tyLayerOT" aria-pressed="true">Torah year</button>
-        <button type="button" id="tyLayerNT" aria-pressed="false">In Jesus’ day</button>
+      <p class="ty-sabbath" id="tySabbath" hidden></p>
+      <div class="meters ty-meters" aria-live="polite">
+        <p class="meters-label">Your household — just a readout, not a choice</p>
+        <div class="meter grain"><h3>Grain store · <span id="tyGrainVal"></span></h3><div class="bar"><div class="fill" id="tyGrainFill"></div></div><p id="tyGrainText"></p></div>
+        <div class="meter coins"><h3>Coins · <span id="tyCoinsVal"></span></h3><div class="bar"><div class="fill" id="tyCoinsFill"></div></div><p id="tyCoinsText"></p></div>
+        <div class="meter strength"><h3>Strength · <span id="tyStrengthVal"></span></h3><div class="bar"><div class="fill" id="tyStrengthFill"></div></div><p id="tyStrengthText"></p></div>
+        <div class="meter joy"><h3>Joy · <span id="tyJoyVal"></span></h3><div class="bar"><div class="fill" id="tyJoyFill"></div></div><p id="tyJoyText"></p></div>
       </div>
-      <div class="layer-card ot" id="tyLayerCard" aria-live="polite"></div>
       <div class="po-actions" id="tyActions"></div>
       <p class="po-feedback" id="tyFeedback" aria-live="polite" hidden></p>
+      <p class="ty-delta" id="tyDelta" aria-live="polite" hidden></p>
+      <div id="tyLayerWrap" hidden>
+        <div class="nt-toggle" role="group" aria-label="Calendar layer">
+          <button type="button" id="tyLayerOT" aria-pressed="true">Torah year</button>
+          <button type="button" id="tyLayerNT" aria-pressed="false">In Jesus’ day</button>
+        </div>
+        <div class="layer-card ot" id="tyLayerCard" aria-live="polite"></div>
+      </div>
       <p class="chunk-link" id="tyChunkLink"></p>
       <div class="po-close" id="tyClose" hidden>
+        <div class="ty-year-card">
+          <p class="nt-kicker">your year</p>
+          <div id="tyYearCard"></div>
+        </div>
         <div class="nt-card">
           <p class="nt-kicker">the year, fulfilled</p>
-          <p>Spring lamb, first sheaf, fifty days, trumpet, atonement, booths — and under it all, Sabbath after Sabbath, the weekly rest that taught Israel time itself was a gift. The calendar was a story told every year, in food and travel and song, so no generation could forget.</p>
+          <p>Spring lamb, first sheaf, fifty days, trumpet, atonement, booths — and under it all, Sabbath after Sabbath, the weekly rest that taught Israel time itself was a gift. The calendar was a story told every year, in food and travel and song, so no generation could forget who rescued them, who fed them, who forgave them.</p>
           <p class="nt-verse">“These are a shadow of the things to come, but the substance belongs to Christ.” — Colossians 2:17</p>
           <p>Hebrews reads the same year and sees a better priest, a once-for-all offering, a rest that remains (Heb 4:9; 9:11–12). The feasts were never the destination. They were signposts, planted like seeds.</p>
         </div>
-        <div class="share-line2" id="tyShareLine">I walked one pilgrim year — Passover to Tabernacles, up to Jerusalem three times, not empty-handed. “These are a shadow of the things to come, but the substance belongs to Christ.” (Col 2:17) — mustard.</div>
+        <div class="share-line2" id="tyShareLine"></div>
         <div class="po-end-actions">
           <button class="po-next" id="tyRestart" type="button">Walk the year again</button>
           <button class="po-share" id="tyShare" type="button">Share this year</button>
@@ -49,11 +75,11 @@
         </nav>
       </div>
       <div class="po-nav" id="tyNav">
-        <button class="po-back" id="tyBack" type="button">← Previous feast</button>
-        <button class="po-next" id="tyNext" type="button">Next feast →</button>
+        <button class="po-back" id="tyBack" type="button">← Back</button>
+        <button class="po-next" id="tyNext" type="button">Next →</button>
       </div>
       <p class="po-hint" id="tyHint"></p>
-      <p class="sim-note2">Honesty note: temple courts, crowds and pilgrim roads are drawn from the biblical text with Josephus and later tradition where noted in each feast’s full chunk. Sabbath is the rhythm under the whole wheel — every seventh day, all year — and has its own chunk. Flip “In Jesus’ day” at any feast: the Gospels happen on this calendar.</p>
+      <p class="sim-note2">Honesty note: the household readout is a storytelling device, not a measurement — grain, coins, strength and joy are shown so the trade-offs the Law asked of a real family stay visible. Temple courts, crowds and pilgrim roads are drawn from the biblical text, with Josephus and later tradition where each feast’s full chunk notes it. The lamb-or-doves provision follows Leviticus 5:7, where the Law itself priced the poor into the feast. Sabbath is the rhythm under the whole wheel — every seventh day, all year — and has its own chunk.</p>
     </div>
   </section>
 </main>
