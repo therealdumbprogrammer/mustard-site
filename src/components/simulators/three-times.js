@@ -93,7 +93,7 @@ function tyRender(){
   var act=$('tyActions');act.innerHTML='';
   f.choices.forEach(function(ch,i){
     var btn=document.createElement('button');btn.type='button';
-    btn.className='po-choice'+(tyPicked[tyIdx]===i?' picked':'');
+    btn.className='po-choice is-one'+(tyPicked[tyIdx]===i?' picked':'');
     btn.innerHTML=ch.t+'<small>'+ch.s+'</small>';
     btn.setAttribute('aria-pressed',tyPicked[tyIdx]===i?'true':'false');
     btn.addEventListener('click',function(){

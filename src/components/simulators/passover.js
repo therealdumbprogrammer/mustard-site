@@ -99,7 +99,7 @@
       var chosen=picked[beat]||{};
       b.choices.forEach(function(ch,i){
         var btn=document.createElement('button');
-        btn.type='button';btn.className='po-choice'+(chosen[i]?' picked':'');
+        btn.type='button';btn.className='po-choice '+(beat===0?'is-one':'is-all')+(chosen[i]?' picked':'');
         btn.innerHTML=ch.label+(ch.sub?'<small>'+ch.sub+'</small>':'');
         btn.setAttribute('aria-pressed',chosen[i]?'true':'false');
         btn.addEventListener('click',function(){

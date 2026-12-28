@@ -59,7 +59,7 @@
           var btn=document.createElement('button');
           btn.type='button';
           var isPicked=b.mode==='one'?chosen===i:!!(chosen&&chosen[i]);
-          btn.className='po-choice'+(isPicked?' picked':'');
+          btn.className='po-choice '+(b.mode==='one'?'is-one':'is-all')+(isPicked?' picked':'');
           btn.innerHTML=ch.label+(ch.sub?'<small>'+ch.sub+'</small>':'');
           btn.setAttribute('aria-pressed',isPicked?'true':'false');
           btn.addEventListener('click',function(){

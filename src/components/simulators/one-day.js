@@ -84,7 +84,7 @@ function odRender(){
   var act=$('odActions');act.innerHTML='';
   b.choices.forEach(function(ch,i){
     var btn=document.createElement('button');btn.type='button';
-    btn.className='po-choice'+(odPicked[odIdx]===i?' picked':'');
+    btn.className='po-choice is-one'+(odPicked[odIdx]===i?' picked':'');
     btn.innerHTML=ch.t+'<small>'+ch.s+'</small>';
     btn.setAttribute('aria-pressed',odPicked[odIdx]===i?'true':'false');
     btn.addEventListener('click',function(){odPicked[odIdx]=i;odRender();});
