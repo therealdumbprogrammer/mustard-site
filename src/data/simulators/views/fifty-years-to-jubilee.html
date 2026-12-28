@@ -1,0 +1,88 @@
+<div id="sim-jubilee" class="sim-chunk">
+<header class="sim-hero">
+  <div class="orb" aria-hidden="true"></div>
+  <nav class="sim-top" aria-label="Simulators">
+    <a class="sim-mark" href="/" aria-label="mustard. — back to home"><i aria-hidden="true"></i>mustard.</a>
+    <span class="sim-links"><a href="/simulators/">← simulators</a><span aria-hidden="true">·</span><a href="/">home</a></span>
+  </nav>
+  <p class="sim-kicker">simulators · collection · fifty years gathered</p>
+  <h1>Fifty years <em>to Jubilee.</em></h1>
+  <p class="sim-lede">One household, half a century. You inherit a field you may never sell for good — “the land is mine,” says the LORD (Lev 25:23) — and then drought, debt, Sabbath years and a brother in trouble test what that means. Every seventh year, debts are released and the land rests. In the fiftieth, a trumpet sounds on the Day of Atonement and everything resets: land returns, debts end, bound people go free. No score — only fifty years that could have gone otherwise.</p>
+  <svg class="sim-hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,70 C240,20 480,95 720,60 C960,25 1200,85 1440,45 L1440,120 L0,120 Z" fill="var(--m-hill1)"/><path d="M0,95 C260,55 520,115 780,85 C1040,55 1240,105 1440,80 L1440,120 L0,120 Z" fill="var(--m-hill2)"/></svg>
+</header>
+<main>
+  <section class="po-card" aria-label="Fifty years to Jubilee collection">
+    <div class="po-scene">
+      <svg id="jbSvg" class="colSvg" viewBox="0 0 400 262" role="img" aria-label="Animated scene of your household’s fields, house and debt across fifty years">
+        <rect class="sky" id="jbSky" x="0" y="0" width="400" height="262" fill="#f7e9c4"/>
+        <circle id="jbSun" cx="330" cy="48" r="25" fill="#f2c14e" style="transition:cx 1.4s ease,cy 1.4s ease,opacity 1.2s ease"/>
+        <path d="M0 178 C 90 152, 190 182, 280 164 C 340 152, 376 166, 400 158 L400 262 L0 262 Z" fill="#8fb487"/>
+        <g id="jbScene"></g>
+      </svg>
+    </div>
+    <div class="po-body">
+      <div class="jb-timeline" aria-hidden="true">
+        <div class="jb-tl-label"><span>seven sevens of years</span><span id="jbTlNow">year 1 of 50</span></div>
+        <div class="jb-tl-track"><div class="jb-tl-fill" id="jbTlFill"></div><i style="left:14%"></i><i style="left:28%"></i><i style="left:42%"></i><i style="left:56%"></i><i style="left:70%"></i><i style="left:84%"></i><i style="left:98%"></i><i class="jub" style="left:100%"></i></div>
+        <div class="jb-tl-years"><span style="left:14%">7</span><span style="left:28%">14</span><span style="left:42%">21</span><span style="left:56%">28</span><span style="left:70%">35</span><span style="left:84%">42</span><span style="left:98%">49</span><span style="left:100%">50 · Jubilee</span></div>
+      </div>
+      <p class="po-kicker" id="jbKicker"></p>
+      <h2 class="po-title" id="jbTitle"></h2>
+      <p class="po-copy" id="jbCopy"></p>
+      <span class="po-ref" id="jbRef"></span>
+      <p class="jb-reset-note" id="jbResetNote" hidden></p>
+      <div class="meters" aria-live="polite">
+        <p class="meters-label">Your household across fifty years — just a readout, not a choice</p>
+        <div class="meter land"><h3>Land · <span id="jbLandVal"></span></h3><div class="bar"><div class="fill" id="jbLandFill"></div></div><p id="jbLandText"></p></div>
+        <div class="meter grain"><h3>Grain store · <span id="jbGrainVal"></span></h3><div class="bar"><div class="fill" id="jbGrainFill"></div></div><p id="jbGrainText"></p></div>
+        <div class="meter debt"><h3>Debt owed · <span id="jbDebtVal"></span></h3><div class="bar"><div class="fill" id="jbDebtFill"></div></div><p id="jbDebtText"></p></div>
+        <div class="meter freedom"><h3>Freedom · <span id="jbFreedomVal"></span></h3><div class="bar"><div class="fill" id="jbFreedomFill"></div></div><p id="jbFreedomText"></p></div>
+      </div>
+      <div class="po-actions" id="jbActions"></div>
+      <p class="po-feedback" id="jbFeedback" aria-live="polite" hidden></p>
+      <p class="jb-delta" id="jbDelta" aria-live="polite" hidden></p>
+      <p class="chunk-link" id="jbChunkLink"></p>
+      <div class="po-close" id="jbClose" hidden>
+        <div class="jb-year-card">
+          <p class="nt-kicker">your fifty years</p>
+          <div id="jbYearCard"></div>
+        </div>
+        <div class="jb-compare">
+          <h3>What if the trumpet never sounded?</h3>
+          <p class="jb-compare-sub">An illustration, not a measurement: the same household, with and without a built-in reset. Without Jubilee, debt can roll over, gather interest, and take field after field and person after person with it. With Jubilee, the spiral has a scheduled end.</p>
+          <div class="nt-toggle" role="group" aria-label="Compare with and without Jubilee">
+            <button type="button" id="jbCmpWith" aria-pressed="true">With Jubilee</button>
+            <button type="button" id="jbCmpWithout" aria-pressed="false">Without Jubilee</button>
+          </div>
+          <div class="jb-spiral" id="jbSpiral" aria-hidden="true"></div>
+          <div class="jb-compare-bars" id="jbCompareBars" aria-live="polite"></div>
+        </div>
+        <div class="nt-card">
+          <p class="nt-kicker">the year of the LORD’s favour</p>
+          <p>Centuries later, in a synagogue in Nazareth, Jesus unrolls the scroll of Isaiah and reads the Jubilee promise aloud: good news to the poor, liberty to the captives, sight to the blind, freedom for the oppressed. Then He rolls the scroll up and says the sentence that turns a calendar into a person.</p>
+          <p class="nt-verse">“Today this Scripture has been fulfilled in your hearing.” — Luke 4:21</p>
+          <p>“To proclaim the year of the LORD’s favour” (Isa 61:2; Luke 4:18–19). The trumpet of Leviticus 25 was never only about fields. It was rehearsing a release big enough for debts no household could ever repay.</p>
+        </div>
+        <div class="share-line2" id="jbShareLine"></div>
+        <div class="po-end-actions">
+          <button class="po-next" id="jbRestart" type="button">Live the fifty years again</button>
+          <button class="po-share" id="jbShare" type="button">Share these fifty years</button>
+        </div>
+        <nav class="po-links" aria-label="After Fifty years to Jubilee">
+          <a href="/simulators/">← all simulators</a>
+          <a href="/simulators/three-times-a-year/">← collection · Three times a year</a>
+          <a href="/">mustard. home</a>
+        </nav>
+      </div>
+      <div class="po-nav" id="jbNav">
+        <button class="po-back" id="jbBack" type="button">← Back</button>
+        <button class="po-next" id="jbNext" type="button">Next →</button>
+      </div>
+      <p class="po-hint" id="jbHint"></p>
+      <p class="sim-note2">Honesty note: the household readout is a storytelling device, not a measurement, and field prices here are simplified — Leviticus 25:15–16 prices land by the harvests remaining until Jubilee, which this simulator shows in round grain figures. Whether Israel ever fully observed the Jubilee is debated by historians; the text’s vision is clear either way, and later generations — and Jesus in Luke 4 — kept returning to it. Sabbath-year and debt-release laws appear in Exodus 23, Leviticus 25 and Deuteronomy 15, with details that differ by context; each beat notes its source.</p>
+    </div>
+  </section>
+</main>
+<footer><p class="serif">“Proclaim liberty throughout the land to all its inhabitants.” — Leviticus 25:10</p>
+<p>mustard. simulators — Fifty years to Jubilee, a collection.</p></footer>
+</div>

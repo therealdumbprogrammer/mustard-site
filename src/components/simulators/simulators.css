@@ -486,3 +486,47 @@
   #odSvg[data-role="widow"] .bscene path[fill="#7a9b76"]{fill:#7a4a7a}
   #odSvg[data-role="merchant"] .bscene path[fill="#7a9b76"]{fill:#3a5a8a}
   #odSvg[data-role="levite"] .bscene path[fill="#7a9b76"]{fill:#e6d7b8}
+
+/* ---------- fifty years to Jubilee: third collection ---------- */
+  #view-simulators .coll-card.jubilee{grid-column:1/-1;background:linear-gradient(150deg,#7a4a2e,#3d2a18 78%)}
+  #view-simulators .jb-timeline{margin:2px 0 18px;background:var(--m-recess);border-radius:16px;padding:14px 18px 12px;cursor:default}
+  #view-simulators .jb-timeline .jb-tl-label{display:flex;justify-content:space-between;gap:10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--m-soft);margin-bottom:10px;white-space:nowrap}
+  #view-simulators .jb-compare .nt-toggle{display:flex;width:100%}
+  #view-simulators .jb-compare .nt-toggle button{flex:1;white-space:nowrap;padding:10px 8px;font-size:13.5px}
+  #view-simulators .jb-tl-track{position:relative;height:8px;border-radius:99px;background:rgba(47,69,49,.16)}
+  #view-simulators .jb-tl-fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--m-green),var(--m-mustard));transition:width 1s cubic-bezier(.34,1.2,.44,1)}
+  #view-simulators .jb-tl-track i{position:absolute;top:50%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--m-card);border:2px solid var(--m-green)}
+  #view-simulators .jb-tl-track i.jub{width:15px;height:15px;margin:-7.5px 0 0 -7.5px;background:var(--m-mustard);border-color:#8a6420}
+  #view-simulators .jb-tl-years{position:relative;height:18px;margin-top:5px;font-size:11px;font-weight:700;color:var(--m-soft)}
+  #view-simulators .jb-tl-years span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+  #view-simulators .jb-tl-years span:last-child{transform:translateX(-100%);color:#8a6420}
+  #view-simulators .meter.land .fill{background:linear-gradient(90deg,#5d8260,#93b487)}
+  #view-simulators .meter.debt .fill{background:linear-gradient(90deg,#a85440,#c96a55)}
+  #view-simulators .meter.freedom .fill{background:linear-gradient(90deg,#3a5a8a,var(--m-mustard))}
+  #view-simulators .jb-delta{margin:10px 2px 0;font-size:13.5px;font-weight:600;color:var(--m-deep);cursor:default}
+  #view-simulators .jb-delta[hidden]{display:none}
+  #view-simulators .jb-reset-note{margin:16px 0 0;background:rgba(232,185,78,.22);border-left:3px dotted var(--m-mustard);border-radius:0 16px 16px 0;padding:13px 18px;font-size:15px;line-height:1.65;color:var(--m-ink);font-weight:300;cursor:default}
+  #view-simulators .jb-reset-note[hidden]{display:none}
+  #view-simulators .jb-year-card{background:linear-gradient(150deg,#7a4a2e,#3d2a18 78%);color:#fbf6e9;border-radius:22px;padding:26px;cursor:default}
+  #view-simulators .jb-year-card .nt-kicker{font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--m-bright);margin:0 0 12px}
+  #view-simulators .jb-year-card p{margin:0 0 10px;line-height:1.7;font-weight:300;font-size:16px;color:rgba(251,246,233,.94)}
+  #view-simulators .jb-year-card p:last-child{margin-bottom:0}
+  #view-simulators .jb-year-card .jb-lede{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.45;color:#fbf6e9}
+  #view-simulators .jb-compare{background:var(--m-recess);border-radius:22px;padding:22px;cursor:default}
+  #view-simulators .jb-compare h3{margin:0 0 6px;font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:22px}
+  #view-simulators .jb-compare .jb-compare-sub{margin:0 0 14px;color:var(--m-soft);font-size:14.5px;line-height:1.6;font-weight:300}
+  #view-simulators .jb-compare-bars{display:grid;gap:12px;margin-top:6px}
+  #view-simulators .jb-cbar h4{margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--m-soft)}
+  #view-simulators .jb-cbar .bar{height:9px;border-radius:99px;background:rgba(47,69,49,.14);overflow:hidden}
+  #view-simulators .jb-cbar .fill{height:100%;border-radius:99px;transition:width .9s cubic-bezier(.34,1.2,.44,1)}
+  #view-simulators .jb-cbar p{margin:6px 0 0;font-size:13.5px;line-height:1.55;color:var(--m-soft);font-weight:300}
+  #view-simulators .jb-spiral{display:flex;align-items:flex-end;gap:6px;height:74px;margin:14px 0 4px}
+  #view-simulators .jb-spiral i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#c96a55,#a85440);transition:height .9s cubic-bezier(.34,1.2,.44,1)}
+  #view-simulators .jb-spiral i.good{background:linear-gradient(180deg,var(--m-mustard),var(--m-green))}
+  #jbSvg .jb-in{animation:tyIn .8s cubic-bezier(.34,1.2,.44,1)}
+  #jbSvg .bob{animation:poBob 2.8s ease-in-out infinite}
+  #jbSvg .window-glow{animation:poGlow 3s ease-in-out infinite}
+  #jbSvg .jb-plot{transition:fill 1s ease,opacity 1s ease}
+  #jbSvg .jb-stone{transition:opacity .8s ease,transform .8s cubic-bezier(.34,1.3,.44,1)}
+  @media(prefers-reduced-motion:reduce){#jbSvg .jb-in,#jbSvg .bob,#jbSvg .window-glow{animation:none}
+    #jbSvg .jb-plot,#jbSvg .jb-stone,#view-simulators .jb-tl-fill,#view-simulators .jb-cbar .fill,#view-simulators .jb-spiral i{transition:none}}
