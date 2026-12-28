@@ -484,3 +484,5 @@
   #view-simulators .role-coming{margin:12px 2px 14px;font-size:13.5px;color:var(--m-soft);font-weight:300;cursor:default}
   /* the widow wears the purple shawl in the shared scenes */
   #odSvg[data-role="widow"] .bscene path[fill="#7a9b76"]{fill:#7a4a7a}
+  #odSvg[data-role="merchant"] .bscene path[fill="#7a9b76"]{fill:#3a5a8a}
+  #odSvg[data-role="levite"] .bscene path[fill="#7a9b76"]{fill:#e6d7b8}
