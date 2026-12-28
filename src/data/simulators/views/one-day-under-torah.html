@@ -7,11 +7,20 @@
   </nav>
   <p class="sim-kicker">simulators · collection · ordinary days gathered</p>
   <h1>One day <em>under Torah.</em></h1>
-  <p class="sim-lede">You are a farmer near Bethlehem, with land, a labourer, neighbours — and a Law that keeps interrupting your day with mercy. Dawn to sundown, eight ordinary moments. Two quiet meters, no score: what it cost, who it sheltered.</p>
+  <p class="sim-lede" id="odLede">You are a farmer near Bethlehem, with land, a labourer, neighbours — and a Law that keeps interrupting your day with mercy. Dawn to sundown, eight ordinary moments. Two quiet meters, no score: what it cost, who it sheltered.</p>
   <svg class="sim-hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,70 C240,20 480,95 720,60 C960,25 1200,85 1440,45 L1440,120 L0,120 Z" fill="var(--m-hill1)"/><path d="M0,95 C260,55 520,115 780,85 C1040,55 1240,105 1440,80 L1440,120 L0,120 Z" fill="var(--m-hill2)"/></svg>
 </header>
 <main>
   <section class="po-card" aria-label="One day under Torah collection">
+    <div class="role-picker">
+      <p class="role-picker-label">Choose whose day — tap a role</p>
+      <p class="role-picker-sub">The same sun over Bethlehem, the same Law — lived from two sides of it. Switching roles starts that day again at dawn.</p>
+      <div class="role-grid" role="group" aria-label="Choose a role">
+        <button type="button" class="role-card" id="odRoleFarmer" aria-pressed="true"><b>The farmer</b><small>Land, a labourer, neighbours. Meters: what it cost you · who it sheltered.</small></button>
+        <button type="button" class="role-card" id="odRoleWidow" aria-pressed="false"><b>The widow</b><small>No land of your own; the corners are yours by law. Meters: what you gathered · who sheltered you.</small></button>
+      </div>
+      <p class="role-coming">Merchant · Levite — coming as further lenses on the same day.</p>
+    </div>
     <div class="po-scene">
       <svg id="odSvg" class="colSvg" data-beat="1" viewBox="0 0 400 262" role="img" aria-label="Animated scene for this hour of the farmer's day">
         <rect class="sky" id="odSky" x="0" y="0" width="400" height="262" fill="#f2cf9a"/>
@@ -42,19 +51,19 @@
       <span class="po-ref" id="odRef"></span><span class="sb-badge" id="odBadge" hidden></span>
       <div class="meters" aria-live="polite">
         <p class="meters-label">So far today — just a readout</p>
-        <div class="meter cost"><h3>What it cost you</h3><div class="bar"><div class="fill" id="odCostFill"></div></div><p id="odCostText">Nothing yet. The day is young.</p></div>
-        <div class="meter shelter"><h3>Who it sheltered</h3><div class="bar"><div class="fill" id="odShelterFill"></div></div><p id="odShelterText">No one yet — watch who appears.</p></div>
+        <div class="meter cost"><h3 id="odMeter1Title">What it cost you</h3><div class="bar"><div class="fill" id="odCostFill"></div></div><p id="odCostText">Nothing yet. The day is young.</p></div>
+        <div class="meter shelter"><h3 id="odMeter2Title">Who it sheltered</h3><div class="bar"><div class="fill" id="odShelterFill"></div></div><p id="odShelterText">No one yet — watch who appears.</p></div>
       </div>
       <div class="po-actions" id="odActions"></div>
       <p class="po-feedback" id="odFeedback" aria-live="polite" hidden></p>
       <p class="chunk-link" id="odChunkLink"></p>
       <div class="po-close" id="odClose" hidden>
         <div class="nt-card">
-          <p class="nt-kicker">sundown · the fence around the vulnerable</p>
+          <p class="nt-kicker" id="odCloseKicker">sundown · the fence around the vulnerable</p>
           <p id="odSummary"></p>
-          <p>Look at who the Law kept naming today: the widow, the stranger, the worker, the debtor, even the mother bird. Torah built a fence around people with the least power to protect themselves — and asked the man with land to pay for the fence.</p>
-          <p class="nt-verse">“Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them.” — Matthew 5:17</p>
-          <p>“The law was our guardian until Christ came, in order that we might be justified by faith.” — Galatians 3:24. You felt one day. Israel lived it for centuries.</p>
+          <p id="odCloseBody">Look at who the Law kept naming today: the widow, the stranger, the worker, the debtor, even the mother bird. Torah built a fence around people with the least power to protect themselves — and asked the man with land to pay for the fence.</p>
+          <p class="nt-verse" id="odCloseVerse">“Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them.” — Matthew 5:17</p>
+          <p id="odCloseBody2">“The law was our guardian until Christ came, in order that we might be justified by faith.” — Galatians 3:24. You felt one day. Israel lived it for centuries.</p>
         </div>
         <div class="share-line2" id="odShareLine"></div>
         <div class="po-end-actions">
@@ -72,7 +81,7 @@
         <button class="po-next" id="odNext" type="button">Next →</button>
       </div>
       <p class="po-hint" id="odHint"></p>
-      <p class="sim-note2">Honesty note: today you walk as the farmer only. The widow, the merchant and the Levite — the same sun, different laws — are coming as further lenses. Every moment here is also a full chunk of its own; follow “play the full chunk” at any hour. Morning Shema recitation is labelled Traditional: Deuteronomy 6 commands the words on heart, hand and doorpost; the set daily recitation grew in later Jewish practice.</p>
+      <p class="sim-note2" id="odNote">Honesty note: today you walk as the farmer only. The widow, the merchant and the Levite — the same sun, different laws — are coming as further lenses. Every moment here is also a full chunk of its own; follow “play the full chunk” at any hour. Morning Shema recitation is labelled Traditional: Deuteronomy 6 commands the words on heart, hand and doorpost; the set daily recitation grew in later Jewish practice.</p>
     </div>
   </section>
 </main>

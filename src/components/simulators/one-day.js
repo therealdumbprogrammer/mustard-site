@@ -58,26 +58,106 @@ var OD=[
   copy:'The lamps are lit. The field, the road, the market and the roof are quiet. One ordinary day — and the Law touched every hour of it, always in the same direction: toward the person with less.',
   ref:'Matthew 5:17 · Galatians 3:24',choices:[]}
 ];
+/* ===== One day under Torah: the widow =====
+   Same sun, Law from underneath. choices: gathered / shelter feed the meters. */
+var OD_WIDOW=[
+ {hour:'Dawn',kick:'the day begins',title:'“Hear, O Israel…”',sky:'#f2cf9a',sun:[60,120],
+  copy:'Before the field, the words — the same words the farmer binds on his hand, spoken in a house with no land attached to it. Your husband is gone; the basket by the door is empty. The Law that will meet you today keeps naming you on purpose: the widow, the orphan, the stranger. Not as an afterthought. By name.',
+  ref:'Deuteronomy 6:4–9 · Exodus 22:22',badge:'Traditional · set morning recitation',
+  choices:[{t:'Pray the words aloud',s:'Trust, spoken before there is bread',fb:'“You shall not mistreat any widow or fatherless child. If you do mistreat them, and they cry out to me, I will surely hear their cry.” Your day begins with a Defender already named.',gathered:'trust, spoken aloud at dawn',shelter:'the God who hears the widow’s cry'},
+           {t:'Rise and go to the field',s:'Trust with your feet',fb:'Faith and work in the same motion — Ruth’s way. “Where you go I will go… your God my God.” The basket is empty; the corners, by law, are not.',gathered:'resolve, and an empty basket',shelter:'the Law’s promise waiting in the field'}]},
+ {hour:'Morning · the field',kick:'glean the corners',title:'The corners are yours.',sky:'#f7e9c4',sun:[110,74],
+  copy:'The reapers move ahead of you, sickles flashing, and the field’s corners stand unreaped — left standing because the Law ordered it: “You shall leave them for the poor and for the sojourner.” This is not charity you must beg for. It is a right written into harvest itself. Where will you glean?',
+  ref:'Leviticus 19:9–10 · Ruth 2:2–3',chunk:['leave-the-corners','Leave the corners'],
+  choices:[{t:'Glean boldly, close behind the reapers',s:'Near the sheaves, where the fallen heads are thick',fb:'You work close, head high. Ruth gleaned this way, and the field’s owner noticed — “Do not go to glean in another field… keep close to my young women.” Boldness, answered with protection.',gathered:'fallen heads, thick behind the reapers',shelter:'the foreman’s eye, watching over you'},
+           {t:'Stay at the far edge',s:'Quiet, unnoticed, unhurried',fb:'The edge is thinner gleaning, but it is yours and no one can move you from it. The Law drew this boundary for you; dignity does not require an audience.',gathered:'a thinner basket, gathered in peace',shelter:'the corner itself, kept for you by law'}]},
+ {hour:'Mid-morning · the field',kick:'the forgotten sheaf',title:'A sheaf, left behind.',sky:'#f7e9c4',sun:[168,48],
+  copy:'There — a whole sheaf, bound and forgotten where the reapers passed. The owner may not come back for it: “When you reap your harvest in your field and forget a sheaf in the field, you shall not go back to get it. It shall be for the sojourner, the fatherless, and the widow.” That is you. It is, by law, already yours.',
+  ref:'Deuteronomy 24:19',chunk:['leave-the-corners','Leave the corners'],
+  choices:[{t:'Gather the whole sheaf',s:'Receive what the Law set aside for you',fb:'It is heavy on your shoulder — a day’s bread and more. Receiving without shame is also obedience; the sheaf was left for you before you ever saw it.',gathered:'a whole forgotten sheaf',shelter:'the Law, remembering you in advance'},
+           {t:'Take half, leave half',s:'Another gleaner is working the far rows',fb:'You split the sheaf where it lies. The woman at the far rows will find her half and wonder who thought of her. The sheltered, sheltering — the fence holds from both sides.',gathered:'half a sheaf, enough and to share',shelter:'the gleaner behind you, fed by your half'}]},
+ {hour:'Late morning · the field',kick:'water from the jar',title:'“Drink, and rest.”',sky:'#f6dfae',sun:[216,40],
+  copy:'The sun climbs; your throat is dust. At the field’s edge stand the water jars drawn for the reapers. In Ruth’s story the owner himself spoke: “When you are thirsty, go to the vessels and drink what the young men have drawn.” The invitation stands here too — the foreman nods toward the jars, and the shade.',
+  ref:'Ruth 2:9, 14',
+  choices:[{t:'Drink deep and rest in the shade',s:'Receive the kindness whole',fb:'Cool water, bread at the meal break, a place among the reapers — Ruth “ate until she was satisfied, and she had some left over.” Rest is not idleness; it is strength for the afternoon.',gathered:'water, bread, and strength back',shelter:'the owner’s table, opened to a gleaner'},
+           {t:'Drink quickly and keep gleaning',s:'Every head counts today',fb:'A mouthful, and back to the rows while the light is good. No one faults you — the basket fills a little fuller. But the shade will still be there tomorrow; so will the invitation.',gathered:'a fuller basket by midday',shelter:'your own endurance, honoured'}]},
+ {hour:'Midday · your door',kick:'cloak by sunset',title:'Your cloak, returned.',sky:'#f7e9c4',sun:[258,52],
+  copy:'Home at midday, and the creditor is at your door — the man who holds your cloak as a pledge for the grain you borrowed. The Law has already ruled on this hour: “If you take your neighbour’s cloak in pledge, you shall return it to him before the sun goes down, for that is his only covering… in what else shall he sleep?” He holds it out. It comes back before dark, every night, because God said so.',
+  ref:'Exodus 22:26–27',chunk:['cloak-by-sunset','Cloak by sunset'],
+  choices:[{t:'Take it and name the law aloud',s:'“Before the sun goes down — as it is written”',fb:'You speak the words plainly, without flinching, and he hears them. A right named aloud is harder to quietly break tomorrow. “If he cries to me, I will hear, for I am compassionate.”',gathered:'your cloak, and your voice',shelter:'the sunset deadline, guarding your sleep'},
+           {t:'Take it, and thank him',s:'Grace toward the man who obeyed',fb:'He did what the Law asked when keeping it would have been easier. Your thanks costs nothing and may make tomorrow’s return come gladly. Mercy, practised in both directions.',gathered:'your cloak for the night',shelter:'a creditor learning compassion'}]},
+ {hour:'Afternoon · the market',kick:'honest scales',title:'Weighed fairly.',sky:'#f2d49a',sun:[300,78],
+  copy:'Market. Your gathered grain is not quite enough, so you buy a measure more with the coins you have — counted twice, because they must stretch. The merchant’s pouch, you know, may hold two stones: a heavy one for buying, a light one for selling. The Law forbids it in words aimed at exactly this stall: “You shall have a full and fair weight.”',
+  ref:'Leviticus 19:35–36 · Deuteronomy 25:13–16',chunk:['honest-scales','Honest scales'],
+  choices:[{t:'Ask for the true weight, openly',s:'“A full and fair measure, please”',fb:'A pause — then the true stone comes out, and the beam settles level. You carry home exactly what you paid for. Honest scales were written for buyers who could not afford to be cheated.',gathered:'a full, fair measure of grain',shelter:'the Law standing at the scales with you'},
+           {t:'Watch the beam, and say nothing',s:'Count the cost of a quarrel',fb:'The measure looks honest today. Perhaps it is. The Law’s anger at false weights — “an abomination to the LORD” — means the question never rests on your courage alone.',gathered:'grain, and coins still in hand',shelter:'a warning written over every stall'}]},
+ {hour:'Late afternoon · the town',kick:'the stored tithe',title:'“Eat, and be filled.”',sky:'#eec493',sun:[332,106],
+  copy:'This is the third year — the year of the tithe stored within the town, not carried away: “the Levite… the sojourner, the fatherless, and the widow, who are within your towns, shall come and eat and be filled.” A table is being set in the town storehouse, and your name — your kind — is on the guest list by law, “that the LORD your God may bless you in all the work of your hands.”',
+  ref:'Deuteronomy 14:28–29 · 26:12',chunk:['weeks-pentecost','Weeks / Pentecost'],
+  choices:[{t:'Sit and eat with the town',s:'Levites, strangers, orphans — and you',fb:'You eat and are filled, at a table you did not have to earn. The feast guest lists of Torah always read the same: the ones with land, and the ones without, rejoicing together.',gathered:'a full meal, eaten in company',shelter:'the town, keeping its tithe at home'},
+           {t:'Carry your portion home',s:'For tomorrow, and the day after',fb:'The portion travels home in your basket — provision stored against a thinner week. The Law said eat and be filled; it never said the filling must all happen today.',gathered:'a portion stored for the week',shelter:'tomorrow, provided for in advance'}]},
+ {hour:'Sunset approaching · the road',kick:'bird’s nest',title:'The smallest mercy.',sky:'#e8a878',sun:[352,140],
+  copy:'On the road home, a nest in the hedge — a mother bird settled on her eggs, close enough to take both. You, of all people, know what an empty table feels like; nobody would blame you, and nobody would know. But the Law noticed even this, and it speaks to you as a neighbour, not only as one who receives: “You shall let the mother go.”',
+  ref:'Deuteronomy 22:6–7',chunk:['birds-nest','Bird’s nest'],
+  choices:[{t:'Send the mother away',s:'Mercy from the one who received it',fb:'She bursts up in a flutter and circles, alive. Today the fence sheltered you; now your hand holds it for someone smaller. “That it may go well with you, and that you may live long.”',gathered:'a blessing, and clean hands',shelter:'the mother bird, free to return'},
+           {t:'Take mother and eggs together',s:'Hunger is a hard counsellor',fb:'The hedge is quiet behind you, and the walk home heavier than the eggs. The Law protected even a bird’s future — and it will still be there tomorrow, teaching the same small mercy.',gathered:'eggs for tonight’s pot',shelter:'no one in this hedge'}]},
+ {hour:'Evening · home',kick:'the evening meal',title:'Bread from the corners.',sky:'#c97e5e',sun:[366,172],
+  copy:'Home. The gathered grain is threshed and beaten out — Ruth did the same at evening, “about an ephah of barley” — and bread is on the fire. There is enough for tonight, and some over. A neighbour’s orphan has been watching your doorway, the way hungry children do. The day’s gathering is in your hands now. What is it for?',
+  ref:'Ruth 2:17–18 · Deuteronomy 24:19–22',
+  choices:[{t:'Call the child in to eat',s:'The corners, shared onward',fb:'Bread breaks, and the table is not lonely. “Remember that you were a slave in the land of Egypt” — the Law’s reason for the corners becomes your reason for the open door.',gathered:'a table with company at it',shelter:'the orphan, fed from your gathering'},
+           {t:'Keep the extra for tomorrow',s:'Prudence is also a virtue',fb:'The leftover is wrapped and stored; tomorrow’s gleaning is never guaranteed, and providing for your own house is its own faithfulness. The bread keeps. So does the blessing over it.',gathered:'bread stored for tomorrow',shelter:'your household, provided for'}]},
+ {hour:'Sundown',kick:'the day closes',title:'What you gathered. Who sheltered you.',sky:'#33414e',sun:[380,210],close:true,
+  copy:'The lamp is lit, the cloak is around your shoulders, and the basket that left empty this morning is not empty now. One ordinary day — and at every hour the Law had already been there before you, leaving corners, sheaves, water, a deadline, a true weight, a table. You were never an afterthought in it.',
+  ref:'Psalm 68:5 · James 1:27',choices:[]}
+];
+var OD_ROLES={
+ farmer:{beats:OD,
+  lede:'You are a farmer near Bethlehem, with land, a labourer, neighbours — and a Law that keeps interrupting your day with mercy. Dawn to sundown, eight ordinary moments. Two quiet meters, no score: what it cost, who it sheltered.',
+  meter1:'What it cost you',meter2:'Who it sheltered',
+  empty1:'Nothing yet. The day is young.',empty2:'No one yet — watch who appears.',
+  hint:'Choose, and watch the meters. There is no score — only cost, and shelter.',
+  closeKicker:'sundown · the fence around the vulnerable',
+  closeBody:'Look at who the Law kept naming today: the widow, the stranger, the worker, the debtor, even the mother bird. Torah built a fence around people with the least power to protect themselves — and asked the man with land to pay for the fence.',
+  closeVerse:'“Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them.” — Matthew 5:17',
+  closeBody2:'“The law was our guardian until Christ came, in order that we might be justified by faith.” — Galatians 3:24. You felt one day. Israel lived it for centuries.',
+  note:'Honesty note: today you walk as the farmer; the widow’s day is open in the role picker above, and the merchant and the Levite are coming as further lenses. Every moment here is also a full chunk of its own; follow “play the full chunk” at any hour. Morning Shema recitation is labelled Traditional: Deuteronomy 6 commands the words on heart, hand and doorpost; the set daily recitation grew in later Jewish practice.',
+  restart:'Live the day again'},
+ widow:{beats:OD_WIDOW,
+  lede:'You are a widow near Bethlehem, with no land of your own — and a Law that keeps naming you before you ever reach the field. Dawn to sundown, nine ordinary moments. Two quiet meters, no score: what you gathered, who sheltered you.',
+  meter1:'What you gathered',meter2:'Who sheltered you',
+  empty1:'Nothing yet. The basket is empty — for now.',empty2:'No one yet — watch who appears.',
+  hint:'Choose, and watch the meters. There is no score — only gathering, and shelter.',
+  closeKicker:'sundown · defended, not pitied',
+  closeBody:'Look at the shape of the day from underneath: corners left standing, a sheaf forgotten on purpose, water offered, a cloak returned before dark, a true weight, a tithe table with your name on the guest list. Torah did not ask you to beg for any of it. It wrote your protection into harvest, market and sunset — and then honoured you as a neighbour who could shelter others, too.',
+  closeVerse:'“Father of the fatherless and protector of widows is God in his holy habitation.” — Psalm 68:5',
+  closeBody2:'“Religion that is pure and undefiled before God the Father is this: to visit orphans and widows in their affliction, and to keep oneself unstained from the world.” — James 1:27. The fence the Law built, the church is asked to keep.',
+  note:'Honesty note: the widow’s day is woven from the Torah’s own provisions — corners and fallen heads (Lev 19:9–10), the forgotten sheaf (Deut 24:19), the cloak returned by sunset (Exod 22:26–27), honest scales, and the third-year tithe stored in town (Deut 14:28–29), so this day falls in a tithe year. The water jar and the evening threshing echo Ruth’s story (Ruth 2); not every field had a Boaz, and the text does not pretend otherwise. Morning Shema recitation is labelled Traditional. Merchant and Levite lenses are coming.',
+  restart:'Live her day again'}
+};
+var odRole='farmer';
+function odBeats(){return OD_ROLES[odRole].beats}
+
 var odIdx=0,odPicked={},odArcLen=0;
 function odMeters(){
-  var costs=[],shelters=[],paid=0;
-  OD.forEach(function(b,i){var c=odPicked[i];if(c===undefined)return;var ch=b.choices[c];
-    if(ch.cost.indexOf('nothing')!==0){costs.push(ch.cost);paid++}
+  var costs=[],shelters=[],paid=0,role=OD_ROLES[odRole];
+  odBeats().forEach(function(b,i){var c=odPicked[i];if(c===undefined)return;var ch=b.choices[c];
+    var m1=ch.cost!==undefined?ch.cost:ch.gathered;
+    if(m1.indexOf('nothing')!==0){costs.push(m1);paid++}
     if(ch.shelter.indexOf('no one')!==0)shelters.push(ch.shelter);});
   $('odCostFill').style.width=Math.min(100,paid/9*100)+'%';
   $('odShelterFill').style.width=Math.min(100,shelters.length/9*100)+'%';
-  $('odCostText').textContent=costs.length?costs.join(' · '):'Nothing yet. The day is young.';
-  $('odShelterText').textContent=shelters.length?shelters.join(' · '):'No one yet — watch who appears.';
+  $('odCostText').textContent=costs.length?costs.join(' · '):role.empty1;
+  $('odShelterText').textContent=shelters.length?shelters.join(' · '):role.empty2;
   return {costs:costs,shelters:shelters,paid:paid};
 }
 function odRender(){
-  var b=OD[odIdx],svg=$('odSvg');svg.setAttribute('data-beat',odIdx+1);
+  var beats=odBeats(),last=beats.length-1,b=beats[odIdx],svg=$('odSvg');svg.setAttribute('data-beat',odIdx+1);svg.setAttribute('data-role',odRole);
   $('odSky').setAttribute('fill',b.sky);
-  var sun=$('odSun');sun.setAttribute('cx',b.sun[0]);sun.setAttribute('cy',b.sun[1]);sun.style.opacity=odIdx===9?0:1;
-  $('odStars').setAttribute('opacity',odIdx===9?1:0);
+  var sun=$('odSun');sun.setAttribute('cx',b.sun[0]);sun.setAttribute('cy',b.sun[1]);sun.style.opacity=odIdx===last?0:1;
+  $('odStars').setAttribute('opacity',odIdx===last?1:0);
   var arc=$('odArc');if(!odArcLen&&arc.getTotalLength)odArcLen=arc.getTotalLength();
-  if(odArcLen){arc.style.strokeDasharray=odArcLen;arc.style.strokeDashoffset=odArcLen*(1-odIdx/9);
-    var pt=arc.getPointAtLength(odArcLen*odIdx/9),as=$('odArcSun');as.setAttribute('cx',pt.x);as.setAttribute('cy',pt.y);}
+  if(odArcLen){arc.style.strokeDasharray=odArcLen;arc.style.strokeDashoffset=odArcLen*(1-odIdx/last);
+    var pt=arc.getPointAtLength(odArcLen*odIdx/last),as=$('odArcSun');as.setAttribute('cx',pt.x);as.setAttribute('cy',pt.y);}
   $('odHour').textContent=b.hour;$('odKicker').textContent=b.kick;$('odTitle').textContent=b.title;
   $('odCopy').textContent=b.copy;$('odRef').textContent=b.ref;
   var badge=$('odBadge');badge.hidden=!b.badge;badge.textContent=b.badge||'';
@@ -97,21 +177,44 @@ function odRender(){
   var isClose=!!b.close;
   $('odClose').hidden=!isClose;$('odNav').hidden=isClose;
   if(isClose){
-    $('odSummary').textContent=m.shelters.length?
-      ('Today it cost you '+m.costs.join(', ')+'. And it sheltered '+m.shelters.join(', ')+'. That is the shape of the Law in a single day.'):
-      'Today the meters stayed empty — every corner reaped, every pledge kept. Read the day again slowly; the Law was asking for people by name: the widow, the worker, the debtor. The fence is still there to build.';
-    $('odShareLine').textContent='I lived one day under Torah, dawn to sundown — field, road, market, roof. It cost '+(m.costs.length?m.costs.length+' small things':'me a hard look')+'; it sheltered '+(m.shelters.length?m.shelters.length+' neighbours':'no one, and that stung')+'. “I have not come to abolish them but to fulfill them.” (Matt 5:17) — mustard.';
+    if(odRole==='widow'){
+      $('odSummary').textContent='Today you gathered '+m.costs.join(', ')+'. And you were sheltered by '+m.shelters.join(', ')+'. That is the shape of the Law from underneath, in a single day.';
+      $('odShareLine').textContent='I lived one day under Torah as the widow, dawn to sundown — gleaning corners, a forgotten sheaf, my cloak back before dark. I gathered '+(m.costs.length?m.costs.length+' small mercies':'enough')+'; I was sheltered, again and again. “Father of the fatherless and protector of widows is God in his holy habitation.” (Ps 68:5) — mustard.';
+    }else{
+      $('odSummary').textContent=m.shelters.length?
+        ('Today it cost you '+m.costs.join(', ')+'. And it sheltered '+m.shelters.join(', ')+'. That is the shape of the Law in a single day.'):
+        'Today the meters stayed empty — every corner reaped, every pledge kept. Read the day again slowly; the Law was asking for people by name: the widow, the worker, the debtor. The fence is still there to build.';
+      $('odShareLine').textContent='I lived one day under Torah, dawn to sundown — field, road, market, roof. It cost '+(m.costs.length?m.costs.length+' small things':'me a hard look')+'; it sheltered '+(m.shelters.length?m.shelters.length+' neighbours':'no one, and that stung')+'. “I have not come to abolish them but to fulfill them.” (Matt 5:17) — mustard.';
+    }
   }
   $('odBack').disabled=odIdx===0;
   var needChoice=b.choices.length&&picked===undefined;
   $('odNext').disabled=!!needChoice;
-  $('odNext').textContent=odIdx===8?'Sundown →':'Next →';
-  $('odHint').textContent=needChoice?'Choose, and watch the meters. There is no score \u2014 only cost, and shelter.':(picked!==undefined&&b.choices.length>1?'You can change your mind \u2014 Next locks it in. The meters follow your final choice.':'');
+  $('odNext').textContent=odIdx===last-1?'Sundown →':'Next →';
+  $('odHint').textContent=needChoice?OD_ROLES[odRole].hint:(picked!==undefined&&b.choices.length>1?'You can change your mind — Next locks it in. The meters follow your final choice.':'');
 }
 $('odBack').addEventListener('click',function(){if(odIdx>0){odIdx--;odRender();}});
-$('odNext').addEventListener('click',function(){if(odIdx<9){odIdx++;odRender();window.scrollTo({top:0,behavior:'smooth'});}});
+$('odNext').addEventListener('click',function(){if(odIdx<odBeats().length-1){odIdx++;odRender();window.scrollTo({top:0,behavior:'smooth'});}});
 $('odRestart').addEventListener('click',function(){odIdx=0;odPicked={};odRender();window.scrollTo({top:0,behavior:'smooth'});});
 $('odShare').addEventListener('click',function(){share(this,$('odShareLine').textContent,'Share this day');});
+function odSetRole(role){
+  odRole=role;odIdx=0;odPicked={};
+  var r=OD_ROLES[role];
+  $('odRoleFarmer').setAttribute('aria-pressed',role==='farmer'?'true':'false');
+  $('odRoleWidow').setAttribute('aria-pressed',role==='widow'?'true':'false');
+  $('odLede').textContent=r.lede;
+  $('odMeter1Title').textContent=r.meter1;
+  $('odMeter2Title').textContent=r.meter2;
+  $('odCloseKicker').textContent=r.closeKicker;
+  $('odCloseBody').textContent=r.closeBody;
+  $('odCloseVerse').textContent=r.closeVerse;
+  $('odCloseBody2').textContent=r.closeBody2;
+  $('odNote').textContent=r.note;
+  $('odRestart').textContent=r.restart;
+  $('odSvg').setAttribute('aria-label',role==='widow'?'Animated scene for this hour of the widow’s day':'Animated scene for this hour of the farmer’s day');
+  odRender();
+}
+$('odRoleFarmer').addEventListener('click',function(){odSetRole('farmer');});
+$('odRoleWidow').addEventListener('click',function(){odSetRole('widow');});
 odRender();
-
 })();
