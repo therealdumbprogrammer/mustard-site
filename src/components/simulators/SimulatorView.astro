@@ -37,6 +37,10 @@ if (slug === 'index') {
   script = scripts['./jubilee.js'];
 } else if (slug === 'build-the-tabernacle') {
   script = scripts['./build-tabernacle.js'];
+} else if (slug === 'visiting-the-temple') {
+  script = scripts['./visiting-temple.js'];
+} else if (slug === 'jesus-final-week') {
+  script = scripts['./final-week.js'];
 } else {
   const cfg = chunkData[`../../data/simulators/chunks/${slug}.json`];
   if (!cfg) throw new Error(`Unknown simulator chunk data: ${slug}`);

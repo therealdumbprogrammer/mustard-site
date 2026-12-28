@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SimulatorView from '../../components/simulators/SimulatorView.astro';
 import { getCollection } from 'astro:content';
 
-// 22 chunks + 3 collections, each its own route: /simulators/<slug>/.
+// 22 chunks + 5 collections, each its own route: /simulators/<slug>/.
 export async function getStaticPaths() {
   const sims = await getCollection('simulators');
   return sims

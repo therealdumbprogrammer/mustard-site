@@ -1,0 +1,72 @@
+<div id="sim-visiting-temple" class="sim-chunk">
+<header class="sim-hero">
+  <div class="orb" aria-hidden="true"></div>
+  <nav class="sim-top" aria-label="Simulators">
+    <a class="sim-mark" href="/" aria-label="mustard. — back to home"><i aria-hidden="true"></i>mustard.</a>
+    <span class="sim-links"><a href="/simulators/">← simulators</a><span aria-hidden="true">·</span><a href="/">home</a></span>
+  </nav>
+  <p class="sim-kicker">simulators · collection · the temple set gathered</p>
+  <h1>Visiting <em>the temple.</em></h1>
+  <p class="sim-lede">One visit day in Jerusalem, from the road up to the road home. Your wife’s forty days after the birth are complete, a vow you made in a frightened night is waiting to be kept, and the courts are full of singing. What you bring and what you receive carry through the whole day — two quiet readouts, no score.</p>
+  <svg class="sim-hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,70 C240,20 480,95 720,60 C960,25 1200,85 1440,45 L1440,120 L0,120 Z" fill="var(--m-hill1)"/><path d="M0,95 C260,55 520,115 780,85 C1040,55 1240,105 1440,80 L1440,120 L0,120 Z" fill="var(--m-hill2)"/></svg>
+</header>
+<main>
+  <section class="po-card" aria-label="Visiting the temple collection">
+    <div class="po-scene">
+      <svg id="vtSvg" class="colSvg" viewBox="0 0 400 262" role="img" aria-label="Animated scene for this moment of the temple visit">
+        <rect class="sky" id="vtSky" x="0" y="0" width="400" height="262" fill="#f7e9c4"/>
+        <circle id="vtSun" cx="326" cy="52" r="26" fill="#f2c14e" style="transition:cx 1.4s ease,cy 1.4s ease,opacity 1.2s ease"/>
+        <g id="vtStars" fill="#f4ecd7" opacity="0" style="transition:opacity 1.4s ease"><circle cx="40" cy="34" r="2.2"/><circle cx="120" cy="20" r="1.8"/><circle cx="210" cy="40" r="2"/><circle cx="300" cy="24" r="1.8"/><circle cx="362" cy="44" r="2.2"/></g>
+        <path d="M0 196 C 80 168, 160 204, 240 186 C 310 170, 360 196, 400 184 L400 262 L0 262 Z" fill="#8fb487"/>
+        <path d="M0 224 C 90 202, 200 232, 400 214 L400 262 L0 262 Z" fill="#6f9a6a"/>
+        <g id="vtScene"></g>
+      </svg>
+    </div>
+    <div class="po-body">
+      <p class="po-kicker" id="vtKicker"></p>
+      <h2 class="po-title" id="vtTitle"></h2>
+      <p class="po-copy" id="vtCopy"></p>
+      <span class="po-ref" id="vtRef"></span><span class="sb-badge" id="vtBadge" hidden></span>
+      <div class="meters" aria-live="polite">
+        <p class="meters-label">Your visit so far — just a readout, not a choice</p>
+        <div class="meter brought"><h3>What you brought</h3><div class="bar"><div class="fill" id="vtBroughtFill"></div></div><p id="vtBroughtText">Nothing yet. The road is still ahead.</p></div>
+        <div class="meter received"><h3>What you received</h3><div class="bar"><div class="fill" id="vtReceivedFill"></div></div><p id="vtReceivedText">Nothing yet — watch what the day gives back.</p></div>
+      </div>
+      <div class="po-actions" id="vtActions"></div>
+      <p class="po-feedback" id="vtFeedback" aria-live="polite" hidden></p>
+      <p class="chunk-link" id="vtChunkLink"></p>
+      <div class="po-close" id="vtClose" hidden>
+        <div class="vt-card">
+          <p class="nt-kicker">your visit</p>
+          <div id="vtVisitCard"></div>
+        </div>
+        <div class="nt-card">
+          <p class="nt-kicker">the house, and the One who came to it</p>
+          <p>Jesus was carried into these courts as a baby, when Mary brought the poor offering of two doves and Simeon took Him in His arms. He taught here, cleansed here, wept over the city that held it — and at His death the veil tore from top to bottom.</p>
+          <p class="nt-verse">“Therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus… let us draw near with a true heart in full assurance of faith.” — Hebrews 10:19, 22</p>
+          <p>The courts that once sorted people by distance — Gentile, woman, Israelite, priest, high priest — give way to an open door. And stranger still: “Do you not know that you are God’s temple?” (1 Cor 3:16). The visit becomes a dwelling.</p>
+        </div>
+        <div class="share-line2" id="vtShareLine"></div>
+        <div class="po-end-actions">
+          <button class="po-next" id="vtRestart" type="button">Visit again</button>
+          <button class="po-share" id="vtShare" type="button">Share this visit</button>
+        </div>
+        <nav class="po-links" aria-label="After Visiting the temple">
+          <a href="/simulators/">← all simulators</a>
+          <a href="/simulators/fifty-years-to-jubilee/">← collection · Fifty years to Jubilee</a>
+          <a href="/simulators/jesus-final-week/">next collection · Jesus’ final week →</a>
+          <a href="/">mustard. home</a>
+        </nav>
+      </div>
+      <div class="po-nav" id="vtNav">
+        <button class="po-back" id="vtBack" type="button">← Back</button>
+        <button class="po-next" id="vtNext" type="button">Next →</button>
+      </div>
+      <p class="po-hint" id="vtHint"></p>
+      <p class="sim-note2">Honesty note: the courts are drawn as a schematic, not a survey — Herod’s temple courts (Gentiles, Women, Israel, priests) and the warning inscription on the balustrade are known from Josephus, the Mishnah and a surviving inscription; exact dimensions are debated. The day gathers rites that would not all fall on one visit for one household — purification, tamid, thanksgiving, freewill and a completed vow — so you can feel how they belonged together. Each is also a full chunk of its own; follow “play the full chunk” at any beat. The readout is a storytelling device, not a measurement.</p>
+    </div>
+  </section>
+</main>
+<footer><p class="serif">“How lovely is your dwelling place, O LORD of hosts!” — Psalm 84:1</p>
+<p>mustard. simulators — Visiting the temple, a collection.</p></footer>
+</div>

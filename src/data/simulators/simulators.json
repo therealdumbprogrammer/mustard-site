@@ -27,6 +27,24 @@
     "type": "collection"
   },
   {
+    "slug": "visiting-the-temple",
+    "title": "Visiting the temple",
+    "category": "collections",
+    "catLabel": "Collection · the temple set gathered",
+    "description": "One visit day in Jerusalem: the road up singing, courts within courts, purification with two small doves, the morning tamid, a thanksgiving table that must be shared, a vow kept, Levites singing, and the blessing carried home. What you bring and what you receive carry through the whole day.",
+    "meta": "≈ 8 minutes · one visit day · Psalm 84",
+    "type": "collection"
+  },
+  {
+    "slug": "jesus-final-week",
+    "title": "Jesus’ final week",
+    "category": "collections",
+    "catLabel": "Collection · a walk-through, not a game",
+    "description": "Palm Sunday to resurrection morning, day by day. Nothing to win and nothing to change — you only choose where to stand and what to notice: branches, a widow’s coins, bread broken, a garden, darkness at noon, a silent Sabbath, an empty tomb.",
+    "meta": "≈ 8 minutes · Sunday to Sunday · Matthew 21–28",
+    "type": "collection"
+  },
+  {
     "slug": "passover-night",
     "title": "Passover night",
     "category": "feasts",

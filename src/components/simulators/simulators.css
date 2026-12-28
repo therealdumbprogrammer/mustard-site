@@ -530,3 +530,41 @@
   #jbSvg .jb-stone{transition:opacity .8s ease,transform .8s cubic-bezier(.34,1.3,.44,1)}
   @media(prefers-reduced-motion:reduce){#jbSvg .jb-in,#jbSvg .bob,#jbSvg .window-glow{animation:none}
     #jbSvg .jb-plot,#jbSvg .jb-stone,#view-simulators .jb-tl-fill,#view-simulators .jb-cbar .fill,#view-simulators .jb-spiral i{transition:none}}
+
+  /* ---------- visiting the temple + Jesus' final week: collections 4 & 5 ---------- */
+  #view-simulators .coll-card.temple-visit{background:linear-gradient(150deg,#5a6d8a,#2e3a4a 78%)}
+  #view-simulators .coll-card.final-week{background:linear-gradient(150deg,#4a3a5a,#241a30 78%)}
+  #view-simulators .meter.brought .fill{background:linear-gradient(90deg,#8a6420,var(--m-mustard))}
+  #view-simulators .meter.received .fill{background:linear-gradient(90deg,#3a5a8a,#93b4c9)}
+  #view-simulators .vt-card{background:linear-gradient(150deg,#5a6d8a,#2e3a4a 78%);color:#fbf6e9;border-radius:22px;padding:26px;cursor:default}
+  #view-simulators .jw-card{background:linear-gradient(150deg,#4a3a5a,#241a30 78%);color:#fbf6e9;border-radius:22px;padding:26px;cursor:default}
+  #view-simulators .vt-card .nt-kicker,#view-simulators .jw-card .nt-kicker{font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--m-bright);margin:0 0 12px}
+  #view-simulators .vt-card p,#view-simulators .jw-card p{margin:0 0 10px;line-height:1.7;font-weight:300;font-size:16px;color:rgba(251,246,233,.94)}
+  #view-simulators .vt-card p:last-child,#view-simulators .jw-card p:last-child{margin-bottom:0}
+  #view-simulators .vt-card .vt-lede,#view-simulators .jw-card .jw-lede{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.45;color:#fbf6e9}
+  /* witness readout + day strip: flat and recessed, never tappable-looking */
+  #view-simulators .witness{margin:20px 0 4px;background:var(--m-recess);border:0;border-left:3px dotted var(--m-mustard);
+    border-radius:0 16px 16px 0;padding:14px 18px 16px;cursor:default}
+  #view-simulators .witness-label{margin:0 0 8px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--m-soft)}
+  #view-simulators .witness ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+  #view-simulators .witness li{font-size:14.5px;line-height:1.55;color:var(--m-ink);font-weight:300;padding-left:18px;position:relative}
+  #view-simulators .witness li::before{content:"·";position:absolute;left:4px;color:var(--m-mustard);font-weight:800}
+  #view-simulators .witness .witness-empty{font-size:14.5px;line-height:1.55;color:var(--m-soft);font-weight:300;margin:0}
+  #view-simulators .day-strip{display:flex;gap:5px;margin:2px 0 18px;background:var(--m-recess);border-radius:16px;padding:12px 12px 10px;cursor:default}
+  #view-simulators .day-strip span{flex:1;text-align:center;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--m-soft);padding:7px 1px;border-radius:99px;transition:background .4s,color .4s;white-space:nowrap}
+  #view-simulators .day-strip span.done{background:rgba(122,155,118,.28);color:var(--m-deep)}
+  #view-simulators .day-strip span.now{background:var(--m-mustard);color:#3a2c08}
+  @media(max-width:520px){#view-simulators .day-strip span{font-size:9.5px;letter-spacing:0}}
+  #vtSvg .vt-in,#jwSvg .jw-in{animation:tyIn .8s cubic-bezier(.34,1.2,.44,1)}
+  #vtSvg .bob,#jwSvg .bob{animation:poBob 2.8s ease-in-out infinite}
+  #vtSvg .window-glow,#jwSvg .window-glow{animation:poGlow 3s ease-in-out infinite}
+  #vtSvg .g-flame,#jwSvg .g-flame{animation:poGlow 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+  #jwSvg .jw-dark{transition:opacity 1.6s ease}
+  @media(prefers-reduced-motion:reduce){#vtSvg .vt-in,#jwSvg .jw-in,#vtSvg .bob,#jwSvg .bob,
+    #vtSvg .window-glow,#jwSvg .window-glow,#vtSvg .g-flame,#jwSvg .g-flame{animation:none}
+    #view-simulators .day-strip span,#jwSvg .jw-dark{transition:none}}
+
+</style>
+</head>
+<body data-sky="day">
