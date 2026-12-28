@@ -475,3 +475,21 @@
   .page-main h1{font-size:clamp(40px,7vw,64px);line-height:1.05;margin:0 0 24px;font-weight:500}
   .page-main p{font-size:19px;line-height:1.65;color:var(--ink-soft)}
   .seed-row a{color:inherit;text-decoration:none}
+
+  /* ---------- simulators door on home ---------- */
+  .sim-door{margin-top:clamp(48px,7vh,72px);display:grid;grid-template-columns:auto 1fr auto;gap:clamp(20px,4vw,44px);align-items:center;
+    text-decoration:none;color:var(--cream);background:linear-gradient(135deg,#3d5a40,#223626 70%);
+    border-radius:28px;padding:clamp(26px,4.5vw,44px);box-shadow:0 26px 54px rgba(34,54,38,.28);
+    transition:transform .35s ease,box-shadow .35s ease}
+  .sim-door:hover{transform:translateY(-3px);box-shadow:0 32px 62px rgba(34,54,38,.34)}
+  .sim-door:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+  .sim-door .door-art{width:clamp(74px,14vw,112px);height:auto;flex:none}
+  .sim-door .door-kicker{font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--mustard-bright);margin:0 0 8px}
+  .sim-door h3{margin:0;font-size:clamp(27px,4.4vw,38px);font-weight:500;letter-spacing:-.02em;line-height:1.12}
+  .sim-door h3 .serif{font-style:italic;font-weight:300}
+  .sim-door p.door-sub{margin:10px 0 0;font-size:16.5px;line-height:1.6;color:rgba(251,246,233,.82);max-width:520px}
+  .sim-door .door-cta{display:inline-flex;align-items:center;gap:9px;background:var(--mustard);color:#3a2c08;
+    font-weight:600;font-size:15.5px;padding:14px 24px;border-radius:999px;white-space:nowrap;min-height:50px}
+  @media(max-width:700px){.sim-door{grid-template-columns:1fr;text-align:center;justify-items:center}.sim-door p.door-sub{margin-left:auto;margin-right:auto}}
+  .sim-note{margin:18px 2px 0;font-size:15px;color:var(--ink-soft)}
+  .sim-note a{color:var(--green-deep);font-weight:600;text-underline-offset:3px}

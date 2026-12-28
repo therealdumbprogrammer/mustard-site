@@ -1,0 +1,247 @@
+{
+ "prefix": "hs",
+ "slug": "honest-scales",
+ "beats": [
+  {
+   "hour": "market morning",
+   "kicker": "beat 1 of 7",
+   "title": "Open the stall.",
+   "copy": "Shutters up, sacks untied, the balance beam hung where everyone can see it. Grain, oil, and dried figs — and a village that will weigh your character along with your wheat.",
+   "ref": "Leviticus 19:35",
+   "badge": "",
+   "hint": "Set up for the day.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Untie the grain sacks",
+     "sub": "Good grain, honestly come by",
+     "item": "sacks",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Hang the balance beam",
+     "sub": "Where all can see it",
+     "item": "beam",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "The beam settles level in the morning air. Now comes the decision that will hang over every sale today."
+  },
+  {
+   "hour": "two weights",
+   "kicker": "beat 2 of 7",
+   "title": "One pouch, two weights.",
+   "copy": "In your pouch: a heavy weight for buying grain cheap, a light one for selling it dear. Everyone does it, says the stall beside you. The Law says otherwise: “You shall not have in your bag differing weights, a large and a small.”",
+   "ref": "Deuteronomy 25:13",
+   "badge": "Torah text",
+   "hint": "Choose your weight.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Keep one true weight",
+     "sub": "The same for buying and selling",
+     "item": "",
+     "fx": [
+      "true"
+     ],
+     "off": [],
+     "fb": "The false weight goes back — no, it goes away entirely. One weight, true in both directions. Your prices may be plain, but your sleep will be sound."
+    },
+    {
+     "label": "Keep both weights",
+     "sub": "Everyone does it, after all",
+     "item": "",
+     "fx": [
+      "false"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “differing weights… are an abomination to the LORD your God” (Deut 25:16). Not a shrewdness — an abomination. Put the false one down."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the widow’s grain",
+   "kicker": "beat 3 of 7",
+   "title": "She counts her coins twice.",
+   "copy": "A widow with a small basket and smaller purse. Weigh her grain where she can watch the beam — full measure, level pans, no thumb anywhere near the scale.",
+   "ref": "Leviticus 19:36",
+   "badge": "",
+   "hint": "Tap to weigh her grain fairly.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 34,
+     "y": 58,
+     "label": "Pour the grain",
+     "fx": [
+      "pour"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 44,
+     "label": "Level the beam",
+     "fx": [
+      "level"
+     ]
+    },
+    {
+     "x": 66,
+     "y": 58,
+     "label": "Add the fair measure",
+     "fx": [
+      "measure"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The beam settles true, and she sees it settle. That sight is worth more than the grain: a poor woman, not cheated, in public."
+  },
+  {
+   "hour": "the pressure",
+   "kicker": "beat 4 of 7",
+   "title": "The stall beside you prospers.",
+   "copy": "By midday the cheat next door has a queue and you have principles. A thumb on the pan, a shaved measure — who would know?",
+   "ref": "Proverbs 11:1",
+   "badge": "",
+   "hint": "Choose under pressure.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Stay honest, lose the queue",
+     "sub": "A just weight is his delight",
+     "item": "",
+     "fx": [
+      "stay"
+     ],
+     "off": [],
+     "fb": "“A false balance is an abomination to the LORD, but a just weight is his delight” (Prov 11:1). Delight. You keep the true weight and let the queue go."
+    },
+    {
+     "label": "Shave the measure, just today",
+     "sub": "Only a little, only today",
+     "item": "",
+     "fx": [
+      "shave"
+     ],
+     "off": [],
+     "fb": "A gentle correction: dishonesty is never only today. The beam remembers, the village remembers, and God — who delights in a just weight — sees the thumb. Lift it off."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "full measure",
+   "kicker": "beat 5 of 7",
+   "title": "More than the price.",
+   "copy": "Afternoon light, a labourer buying supper grain, a coin too many in his palm. Send the coin back, heap the measure a little over, and bless the man on his way.",
+   "ref": "Leviticus 19:36",
+   "badge": "",
+   "hint": "Close the day well.",
+   "mode": "all",
+   "sky": "#f2cf9a",
+   "sun": [
+    90,
+    86,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Return the extra coin",
+     "sub": "It was never yours",
+     "item": "coin",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Heap the measure over",
+     "sub": "Good measure, running over",
+     "item": "heap",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "He leaves with supper and a story about your stall. Reputation, in a village, is just honesty remembered."
+  },
+  {
+   "hour": "why this law",
+   "kicker": "beat 6 of 7",
+   "title": "The God of the exodus weighs in.",
+   "copy": "Why does the weight law end with “I am the LORD your God, who brought you out of the land of Egypt”? Because slaves were cheated by masters with rigged measures. Redeemed people do not rig measures.",
+   "ref": "Leviticus 19:36",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#e8a878",
+   "sun": [
+    64,
+    124,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Every honest weighing is a small exodus: nobody is Pharaoh here.",
+   "tapFb": ""
+  },
+  {
+   "hour": "closing the stall",
+   "kicker": "beat 7 of 7",
+   "title": "Level, at day’s end.",
+   "copy": "Beam stilled, sacks tied, one true weight in the pouch. The market empties, and your scales — like your conscience — hang level.",
+   "ref": "Deuteronomy 25:15",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#e8a878",
+   "sun": [
+    64,
+    140,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Small law, enormous God: he is delighted by a just weight in an ordinary market.",
+   "tapFb": ""
+  }
+ ]
+}

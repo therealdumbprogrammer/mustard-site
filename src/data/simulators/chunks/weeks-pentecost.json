@@ -1,0 +1,285 @@
+{
+ "prefix": "wk",
+ "slug": "weeks-pentecost",
+ "beats": [
+  {
+   "hour": "the count",
+   "kicker": "beat 1 of 7",
+   "title": "Seven weeks, counted aloud.",
+   "copy": "From the sheaf, Israel counts — day by day, week by week — until fifty. Counting is its own devotion: time itself is offered, not just grain. Mark the weeks as they pass.",
+   "ref": "Leviticus 23:15–16",
+   "badge": "",
+   "hint": "Tap week one, week four, and week seven.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Week one",
+     "sub": "The sheaf is fresh in memory",
+     "item": "w1",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Week four",
+     "sub": "Halfway; the wheat is turning",
+     "item": "w4",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Week seven — fifty days",
+     "sub": "The count is complete",
+     "item": "w7",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Fifty. Counting turned waiting into worship — every day between promise and harvest was noticed, named, and given."
+  },
+  {
+   "hour": "wheat harvest",
+   "kicker": "beat 2 of 7",
+   "title": "Now the wheat.",
+   "copy": "Barley came first; wheat follows, taller and later. Sickles swing, sheaves stack, threshing floors fill. This is the main harvest, the bread of the year — and the feast is its thanksgiving.",
+   "ref": "Exodus 34:22",
+   "badge": "",
+   "hint": "Tap each harvest task.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Reap the wheat",
+     "sub": "The firstfruits of the wheat harvest",
+     "item": "reap",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Stack the sheaves",
+     "sub": "A field becoming bread",
+     "item": "stack",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Thresh and winnow",
+     "sub": "Grain separated, ready to grind",
+     "item": "thresh",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "The threshing floor is full. Now the strangest part of the feast: what gets baked, and how."
+  },
+  {
+   "hour": "two loaves",
+   "kicker": "beat 3 of 7",
+   "title": "Baked with leaven.",
+   "copy": "Most offerings ban leaven — but these two loaves are baked with it, on purpose. Ordinary, risen, everyday bread, brought as “firstfruits to the LORD”. God receives not only the pure and separate, but the daily loaf itself.",
+   "ref": "Leviticus 23:17",
+   "badge": "",
+   "hint": "Tap flour, leaven, and the two loaves.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Fine flour",
+     "sub": "Two-tenths of an ephah",
+     "item": "flour",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Leaven, deliberately",
+     "sub": "“They shall be baked with leaven”",
+     "item": "leaven",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Two loaves",
+     "sub": "Firstfruits to the LORD",
+     "item": "loaves",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Two risen loaves, warm from the oven. The everyday, offered. Nothing about ordinary bread is beneath gratitude."
+  },
+  {
+   "hour": "the offering",
+   "kicker": "beat 4 of 7",
+   "title": "Carry the loaves up.",
+   "copy": "With the loaves come lambs, a bull, rams, grain and drink offerings — a whole harvest in miniature, presented together. Tap each part as it is brought before the priest.",
+   "ref": "Leviticus 23:18–20",
+   "badge": "",
+   "hint": "Tap the loaves, the priest, and the altar.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 32,
+     "y": 64,
+     "label": "Bring the two loaves",
+     "fx": [
+      "loaves2"
+     ]
+    },
+    {
+     "x": 58,
+     "y": 60,
+     "label": "Present them to the priest",
+     "fx": [
+      "priest"
+     ]
+    },
+    {
+     "x": 83,
+     "y": 78,
+     "label": "Offerings on the altar",
+     "fx": [
+      "altar"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Presented together: bread, flock, field. The feast says the whole of life — not a slice of it — is received from God."
+  },
+  {
+   "hour": "waved and holy",
+   "kicker": "beat 5 of 7",
+   "title": "Waved, and holy.",
+   "copy": "The priest waves the loaves with the lambs, and they are declared holy — set apart, belonging to God, then shared as the priests’ portion. Thanksgiving, in Israel, always ends at a table.",
+   "ref": "Leviticus 23:20",
+   "badge": "",
+   "hint": "Tap the loaves to wave them.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 48,
+     "label": "Wave the loaves before the LORD",
+     "fx": [
+      "wave"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Holy to the LORD — and then eaten in fellowship. What is given to God has a way of feeding people."
+  },
+  {
+   "hour": "the reminder in the middle",
+   "kicker": "beat 6 of 7",
+   "title": "And leave the corners.",
+   "copy": "Right inside the feast instructions, almost as an aside, comes the harvest law again: do not reap to the very edges; leave the gleanings “for the poor and for the sojourner”. Celebration that forgets the poor is not yet celebration.",
+   "ref": "Leviticus 23:22",
+   "badge": "",
+   "hint": "The field edge is in front of you. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Leave the corners standing",
+     "sub": "For the poor and the stranger",
+     "item": "",
+     "fx": [
+      "leave"
+     ],
+     "off": [],
+     "fb": "Yes — the feast itself commands it (Lev 23:22). Your thanksgiving literally feeds your neighbour. There is a whole chunk on this choice, later in the garden."
+    },
+    {
+     "label": "Reap every last stalk",
+     "sub": "It is your harvest, after all",
+     "item": "",
+     "fx": [
+      "reapall"
+     ],
+     "off": [],
+     "fb": "A gentle correction: the command sits inside the feast on purpose. A harvest celebrated while the poor go hungry has missed its own point. Leave the corners."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "rejoice together",
+   "kicker": "beat 7 of 7",
+   "title": "Rejoice — all of you.",
+   "copy": "“You shall rejoice before the LORD your God — you and your son and your daughter, your male servant and your female servant, the Levite… the sojourner, the fatherless, and the widow.” The guest list is the theology.",
+   "ref": "Deuteronomy 16:11",
+   "badge": "",
+   "hint": "Tap to raise the song.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 32,
+     "label": "Rejoice together",
+     "fx": [
+      "sing"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Everyone at the table, nobody outside the joy. Remember this guest list — centuries later, at this same feast, the table gets much, much bigger."
+  }
+ ]
+}

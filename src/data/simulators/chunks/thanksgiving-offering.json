@@ -1,0 +1,268 @@
+{
+ "prefix": "th",
+ "slug": "thanksgiving-offering",
+ "beats": [
+  {
+   "hour": "delivered",
+   "kicker": "beat 1 of 7",
+   "title": "You called. He answered.",
+   "copy": "Psalm 107 tells the todah stories: wanderers in the desert, prisoners in darkness, the sick, sailors in the storm — “then they cried to the LORD in their trouble, and he delivered them”. Your trouble is past. Remember it honestly before you celebrate.",
+   "ref": "Psalm 107:6, 13, 19, 28",
+   "badge": "",
+   "hint": "Tap the storm, then the calm.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 28,
+     "y": 44,
+     "label": "Remember the trouble",
+     "fx": [
+      "storm"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 36,
+     "label": "Remember the deliverance",
+     "fx": [
+      "calm"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Trouble named, deliverance named. Thanksgiving that skips the first half is flattery; the todah tells the whole story."
+  },
+  {
+   "hour": "prepare the offering",
+   "kicker": "beat 2 of 7",
+   "title": "Cakes, wafers, and leavened bread.",
+   "copy": "The todah comes with bread in three forms: unleavened cakes mixed with oil, unleavened wafers smeared with oil — and, remarkably, leavened bread too. Gratitude brings the everyday loaf along with the holy one.",
+   "ref": "Leviticus 7:12–13",
+   "badge": "",
+   "hint": "Tap cakes, wafers, and leavened bread.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Unleavened cakes with oil",
+     "sub": "Fine flour, mixed and baked",
+     "item": "cakes",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Unleavened wafers with oil",
+     "sub": "Thin, smeared, crisp",
+     "item": "wafers",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Leavened bread",
+     "sub": "The everyday loaf, included",
+     "item": "leavened",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "A table already forming. This offering is heading somewhere specific: other people’s plates."
+  },
+  {
+   "hour": "bring it up",
+   "kicker": "beat 3 of 7",
+   "title": "Bring it to the temple.",
+   "copy": "The animal is offered, the priest receives his portion, and the rest returns to you — as a meal. Peace offerings are the only sacrifices the offerer eats. God, priest, and people at one table, in that order.",
+   "ref": "Leviticus 7:14–15",
+   "badge": "",
+   "hint": "Tap the basket, the priest, and the altar.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 33,
+     "y": 78,
+     "label": "Bring the offering",
+     "fx": [
+      "bring"
+     ]
+    },
+    {
+     "x": 58,
+     "y": 60,
+     "label": "The priest’s portion",
+     "fx": [
+      "priest"
+     ]
+    },
+    {
+     "x": 83,
+     "y": 78,
+     "label": "Offered on the altar",
+     "fx": [
+      "altar"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Offered — and now the clock starts. This meat must be eaten today. None of it may wait until morning."
+  },
+  {
+   "hour": "the same-day rule",
+   "kicker": "beat 4 of 7",
+   "title": "Eat it today. All of it.",
+   "copy": "Here is the genius of the todah: the thanksgiving meal cannot be stored. It is too much for one household, deliberately — so gratitude forces hospitality. Who gets invited?",
+   "ref": "Leviticus 7:15",
+   "badge": "",
+   "hint": "Too much food, one day. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Invite neighbours, the poor, everyone",
+     "sub": "Gratitude that needs a crowd",
+     "item": "",
+     "fx": [
+      "invite"
+     ],
+     "off": [],
+     "fb": "Yes — the rule was designed for exactly this. A todah too big to hoard becomes a feast too joyful to keep. Your deliverance feeds the street."
+    },
+    {
+     "label": "Keep it for your household alone",
+     "sub": "You can finish it, probably",
+     "item": "",
+     "fx": [
+      "keep"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “It shall not be left until morning” (Lev 7:15). The offering is sized to overflow. Thanksgiving kept private spoils — literally. Send the invitations."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "tell the story",
+   "kicker": "beat 5 of 7",
+   "title": "Lift the cup. Tell it all.",
+   "copy": "Psalm 116 is a todah song: “I will lift up the cup of salvation and call on the name of the LORD… in the presence of all his people.” At the table, you tell what God did — the trouble and the rescue, out loud.",
+   "ref": "Psalm 116:13–14, 17",
+   "badge": "",
+   "hint": "Tap the cup, then tell the story.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 60,
+     "y": 54,
+     "label": "Lift the cup of salvation",
+     "fx": [
+      "cup"
+     ]
+    },
+    {
+     "x": 47,
+     "y": 36,
+     "label": "Tell what God did",
+     "fx": [
+      "tell"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The story told, the cup lifted, the table listening. Some guests will go home trusting God with their own trouble tonight."
+  },
+  {
+   "hour": "nothing wasted",
+   "kicker": "beat 6 of 7",
+   "title": "Send the rest home with guests.",
+   "copy": "Evening comes and the rule holds: nothing left until morning. So baskets go home with widows, travellers, and the family down the lane. Gratitude, distributed, reaches houses the invitation didn’t.",
+   "ref": "Leviticus 7:15",
+   "badge": "",
+   "hint": "Tap both baskets to send them out.",
+   "mode": "taps",
+   "sky": "#e8a878",
+   "sun": [
+    70,
+    110,
+    0.8
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 43,
+     "y": 88,
+     "label": "A basket for the widow",
+     "fx": [
+      "b1"
+     ]
+    },
+    {
+     "x": 60,
+     "y": 88,
+     "label": "A basket for the travellers",
+     "fx": [
+      "b2"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Empty table, full neighbourhood. The todah has done what it was built to do."
+  },
+  {
+   "hour": "the habit",
+   "kicker": "beat 7 of 7",
+   "title": "Gratitude, same day.",
+   "copy": "The todah trains a reflex: when God delivers, thank him promptly, publicly, and with food. Do not let gratitude wait until it is convenient. It spoils. It is meant to be shared while it is fresh.",
+   "ref": "Psalm 107:22",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“Let them offer sacrifices of thanksgiving, and tell of his deeds in songs of joy!” (Psalm 107:22). Same day. Full table. Whole story.",
+   "tapFb": ""
+  }
+ ]
+}

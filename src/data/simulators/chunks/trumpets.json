@@ -1,0 +1,256 @@
+{
+ "prefix": "tr",
+ "slug": "trumpets",
+ "beats": [
+  {
+   "hour": "first of the seventh month",
+   "kicker": "beat 1 of 7",
+   "title": "A new month, a full stop.",
+   "copy": "The seventh month is the holiest stretch of the year — Trumpets, then Atonement, then Tabernacles. It opens with rest: “You shall not do any ordinary work.” Tools down, before anything else happens.",
+   "ref": "Leviticus 23:24–25",
+   "badge": "",
+   "hint": "The day begins. What happens to the tools?",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Lay the tools down",
+     "sub": "A day of solemn rest",
+     "item": "",
+     "fx": [
+      "rest"
+     ],
+     "off": [],
+     "fb": "Down they go. Before the blast, before the gathering — stillness. God gets the first word of the month, not the market."
+    },
+    {
+     "label": "Finish the job first",
+     "sub": "Rest can start at noon",
+     "item": "",
+     "fx": [
+      "work"
+     ],
+     "off": [],
+     "fb": "A gentle correction: the rest is the doorway into the month, not a reward after it. Lay the tools down; the blast is coming for people who have stopped to listen."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the shofar",
+   "kicker": "beat 2 of 7",
+   "title": "A ram’s horn, prepared.",
+   "copy": "The trumpet of this feast is the shofar — a ram’s horn, hollowed and polished. No valves, no keys: breath, lips, and a sound older than the temple. Prepare it with care.",
+   "ref": "Leviticus 23:24 · Numbers 29:1",
+   "badge": "",
+   "hint": "Tap each step of preparation.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Take up the shofar",
+     "sub": "A ram’s horn, nothing fancy",
+     "item": "horn",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Raise it to your lips",
+     "sub": "The blower stands where all can hear",
+     "item": "raise",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Breathe in, slowly",
+     "sub": "The sound begins as breath",
+     "item": "breath",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Ready. A village holding its breath, and one horn about to speak for all of them."
+  },
+  {
+   "hour": "the blast",
+   "kicker": "beat 3 of 7",
+   "title": "Blow.",
+   "copy": "The blast rolls over rooftops and fields — long, raw, impossible to ignore. It is a memorial: God remembered, God remembering his people. Tap three times and let the rings spread.",
+   "ref": "Leviticus 23:24",
+   "badge": "Traditional · blast patterns",
+   "hint": "Tap three times to sound the shofar.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 42,
+     "y": 34,
+     "label": "Sound the first blast",
+     "fx": [
+      "ring0"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 34,
+     "label": "Sound the second blast",
+     "fx": [
+      "ring1"
+     ]
+    },
+    {
+     "x": 58,
+     "y": 34,
+     "label": "Sound the long final blast",
+     "fx": [
+      "ring2"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The sound fades, but nobody moves yet. (The named patterns of blasts — tekiah, shevarim, teruah — are later tradition, lovingly kept.) A blast like that asks a question of everyone who hears it."
+  },
+  {
+   "hour": "the question",
+   "kicker": "beat 4 of 7",
+   "title": "Wake up. Remember. Return.",
+   "copy": "Later teachers heard the shofar as an alarm clock for the soul: examine your life before the Day of Atonement, ten days from now. The blast has done its work if it turns you around. How will you answer it?",
+   "ref": "Joel 2:12–13",
+   "badge": "",
+   "hint": "The echo is fading. Choose your answer.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Stop and examine your life",
+     "sub": "Ten days to make things right",
+     "item": "",
+     "fx": [
+      "turn"
+     ],
+     "off": [],
+     "fb": "“Return to me with all your heart” (Joel 2:12). The shofar is not entertainment; it is mercy with a deadline — time given to turn before the heaviest day of the year."
+    },
+    {
+     "label": "Shrug and get back to work",
+     "sub": "It is only a horn, after all",
+     "item": "",
+     "fx": [
+      "shrug"
+     ],
+     "off": [],
+     "fb": "A gentle correction: nobody in the village shrugs. The blast is a memorial and a summons — God remembering you, and calling you to remember him. Stand still a moment longer."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "holy convocation",
+   "kicker": "beat 5 of 7",
+   "title": "Gather together.",
+   "copy": "It is “a holy convocation” — the people assemble, offerings are presented, the day is kept together. Nobody hears the shofar alone; repentance, like rejoicing, is a community project.",
+   "ref": "Leviticus 23:24 · Numbers 29:2–6",
+   "badge": "",
+   "hint": "Tap the altar to present the offerings.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 80,
+     "label": "Present the offerings",
+     "fx": [
+      "offer"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Gathered, offerings given, the month opened together. The sound has settled into the bones of the village."
+  },
+  {
+   "hour": "solemn rest",
+   "kicker": "beat 6 of 7",
+   "title": "Rest, with the echo in it.",
+   "copy": "The rest of the day is quiet — but it is a different quiet from the Sabbath. This one has ten days in it. Meals are eaten, children ask about the horn, and everyone knows what is coming on the tenth day.",
+   "ref": "Leviticus 23:25",
+   "badge": "",
+   "hint": "Tap the table to share the meal.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 71,
+     "y": 74,
+     "label": "Share the feast-day meal",
+     "fx": [
+      "meal"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "A quiet table under a loud sky. The feast has done its work: a people awake, and counting toward atonement."
+  },
+  {
+   "hour": "ten days",
+   "kicker": "beat 7 of 7",
+   "title": "Ten days to turn.",
+   "copy": "Trumpets does not end the story; it starts a countdown. On the tenth day comes the Day of Atonement — fasting, confession, a goat sent into the wilderness. The shofar has given everyone time to get ready. That, too, is grace.",
+   "ref": "Leviticus 23:27",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "One blast, ten days, one turning. The next chunk walks into the tenth day itself — slowly, and with reverence.",
+   "tapFb": ""
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "prefix": "cl",
+ "slug": "cloak-by-sunset",
+ "beats": [
+  {
+   "hour": "the loan",
+   "kicker": "beat 1 of 7",
+   "title": "Your neighbour needs help.",
+   "copy": "He is poor — not lazy, not careless, just poor — and he asks to borrow. The Law’s first word is about interest: “You shall not exact interest from him.” Lending to a brother is rescue, not business.",
+   "ref": "Exodus 22:25",
+   "badge": "",
+   "hint": "Tap to lend, without interest.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 62,
+     "y": 66,
+     "label": "Lend to your neighbour",
+     "fx": [
+      "coins"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Lent, freely. No interest ticking while he sleeps. Now he offers what he has as a pledge — and the story turns."
+  },
+  {
+   "hour": "the pledge",
+   "kicker": "beat 2 of 7",
+   "title": "His cloak, in your hands.",
+   "copy": "As security he leaves his cloak — the heavy outer garment that is also his blanket, his bedding, his only covering. It hangs in your house now. It is legally yours until he repays. It is also, tonight, the difference between warmth and cold.",
+   "ref": "Exodus 22:26–27",
+   "badge": "",
+   "hint": "Tap the cloak hanging in your house.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 64,
+     "label": "The cloak in pledge",
+     "fx": [
+      "cloak"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Heavy, worn, smelling of woodsmoke and work. A whole man’s warmth, hanging on your wall."
+  },
+  {
+   "hour": "the day passes",
+   "kicker": "beat 3 of 7",
+   "title": "The sun is leaning.",
+   "copy": "All day the cloak hangs there. You could use it yourself tonight — it is a good cloak, and the debt is real. Or keep it folded, untouched, while the light changes and the question sharpens.",
+   "ref": "Exodus 22:26",
+   "badge": "",
+   "hint": "Afternoon. What happens to the cloak?",
+   "mode": "one",
+   "sky": "#f2d49a",
+   "sun": [
+    120,
+    84,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Keep it folded, ready to return",
+     "sub": "It was never really yours",
+     "item": "",
+     "fx": [
+      "fold"
+     ],
+     "off": [],
+     "fb": "Folded and waiting. You already know how this day ends; the Law told you this morning. Sunset is coming, and so is the walk to his door."
+    },
+    {
+     "label": "Wear it yourself tonight",
+     "sub": "A pledge is a pledge, after all",
+     "item": "",
+     "fx": [
+      "use"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “In what else shall he sleep?” (Exod 22:27). Your security blanket is his only blanket. Take it off, fold it, and watch the sun."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "before sunset",
+   "kicker": "beat 4 of 7",
+   "title": "Return it before the sun goes down.",
+   "copy": "“You shall return it to him before the sun goes down.” Not tomorrow, not when he repays — tonight, every night, for as long as the debt lasts. Walk it back while there is still light.",
+   "ref": "Exodus 22:26 · Deuteronomy 24:13",
+   "badge": "",
+   "hint": "Tap to walk, then to hand it over.",
+   "mode": "taps",
+   "sky": "#e8a878",
+   "sun": [
+    84,
+    116,
+    0.85
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 34,
+     "y": 74,
+     "label": "Walk the cloak back",
+     "fx": [
+      "walk"
+     ]
+    },
+    {
+     "x": 67,
+     "y": 76,
+     "label": "Return it at his door",
+     "fx": [
+      "door"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Back on his shoulders before dark. “And it shall be righteousness for you before the LORD your God” (Deut 24:13) — righteousness, measured in one returned cloak."
+  },
+  {
+   "hour": "warm tonight",
+   "kicker": "beat 5 of 7",
+   "title": "He sleeps warm.",
+   "copy": "Inside his small house: a lamp, a meal, a man wrapped in his own cloak as the night cools. He is still poor. He still owes you. But tonight he sleeps warm, because the Law would not let you keep his covering.",
+   "ref": "Exodus 22:27",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#5d5a6e",
+   "sun": [
+    60,
+    110,
+    0
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Warmth, tonight, because mercy kept an appointment with sunset. Small law, enormous God.",
+   "tapFb": ""
+  },
+  {
+   "hour": "the cry God hears",
+   "kicker": "beat 6 of 7",
+   "title": "“If he cries to me, I will hear.”",
+   "copy": "Why this law? God says it himself: “For I am compassionate.” The cloak law is not economics; it is theology. The God who heard slaves cry in Egypt hears a cold neighbour cry tonight — and he has told you, in advance, whose side he is on.",
+   "ref": "Exodus 22:27",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#33414e",
+   "sun": [
+    60,
+    110,
+    0
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“For I am compassionate.” Four words under a small law — and the whole character of God, keeping watch over a borrowed cloak.",
+   "tapFb": ""
+  },
+  {
+   "hour": "tomorrow",
+   "kicker": "beat 7 of 7",
+   "title": "And tomorrow, again.",
+   "copy": "The debt is not cancelled; the cloak will come back to your house in the morning, and go home again at sunset, day after day. Mercy here is not a grand gesture. It is a daily walk, in fading light, with a folded cloak under your arm.",
+   "ref": "Deuteronomy 24:13",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f2cf9a",
+   "sun": [
+    300,
+    64,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Righteousness, one sunset at a time. The ordinary days were never ordinary — that was the point of every chunk in this garden.",
+   "tapFb": ""
+  }
+ ]
+}

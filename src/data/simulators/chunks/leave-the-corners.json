@@ -1,0 +1,247 @@
+{
+ "prefix": "lc",
+ "slug": "leave-the-corners",
+ "beats": [
+  {
+   "hour": "harvest day",
+   "kicker": "beat 1 of 7",
+   "title": "The field is yours. Mostly.",
+   "copy": "Grain ripe, workers hired, sickles sharp. This field is your livelihood — and the Law has already decided that the edges of it are not yours. Reap the heart of the field first.",
+   "ref": "Leviticus 19:9",
+   "badge": "",
+   "hint": "Tap to reap and stack.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Reap the middle rows",
+     "sub": "Good grain, honestly gathered",
+     "item": "reap1",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Stack the sheaves",
+     "sub": "The harvest coming in",
+     "item": "reap2",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "The middle is gathered. Now you reach the edge — where this law lives."
+  },
+  {
+   "hour": "the edge",
+   "kicker": "beat 2 of 7",
+   "title": "Stop before the corner.",
+   "copy": "The last rows stand thick and golden. Every instinct says finish the job. The command says otherwise: “You shall not reap your field right up to its edge, neither shall you gather the gleanings after your harvest.” What happens to the corner?",
+   "ref": "Leviticus 19:9–10",
+   "badge": "",
+   "hint": "The corner is in front of you. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Leave the corner standing",
+     "sub": "For the poor and the sojourner",
+     "item": "",
+     "fx": [
+      "leave"
+     ],
+     "off": [],
+     "fb": "Yes. The corner stands, and behind you a widow is already gathering with dignity — not begging, gleaning by right. Your field just fed two households."
+    },
+    {
+     "label": "Reap right to the edge",
+     "sub": "Waste is waste, after all",
+     "item": "",
+     "fx": [
+      "take"
+     ],
+     "off": [],
+     "fb": "A gentle correction: the edge was never yours to waste or to take. “You shall leave them for the poor and for the sojourner: I am the LORD your God” (Lev 19:10). Let the corner stand."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the forgotten sheaf",
+   "kicker": "beat 3 of 7",
+   "title": "You forgot a sheaf.",
+   "copy": "Halfway home you remember: a sheaf left lying in the field. Going back is easy. Deuteronomy forbids it: “You shall not go back to get it. It shall be for the sojourner, the fatherless, and the widow.”",
+   "ref": "Deuteronomy 24:19",
+   "badge": "",
+   "hint": "The sheaf is behind you. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Leave it where it fell",
+     "sub": "It belongs to someone else now",
+     "item": "",
+     "fx": [
+      "leave2"
+     ],
+     "off": [],
+     "fb": "You walk on, and an orphan finds supper in your forgetfulness. Even your mistakes, under this Law, become provision."
+    },
+    {
+     "label": "Go back and fetch it",
+     "sub": "It is yours; you grew it",
+     "item": "",
+     "fx": [
+      "back"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “You shall not go back to get it” (Deut 24:19). The forgotten sheaf is the poor person’s portion, protected by law from your second thoughts."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "olives and grapes",
+   "kicker": "beat 4 of 7",
+   "title": "Do not go over it twice.",
+   "copy": "The same mercy covers the olive trees and the vineyard: beat the branches once, pick the vines once — “you shall not strip it afterward” or “go over it again”. The second pass belongs to the stranger, the fatherless, the widow.",
+   "ref": "Deuteronomy 24:20–21",
+   "badge": "",
+   "hint": "Tap olives and grapes left for gleaners.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Leave olives on the branches",
+     "sub": "No second beating of the tree",
+     "item": "olives",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Leave grapes on the vine",
+     "sub": "No second picking of the vineyard",
+     "item": "grapes",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Branches still holding fruit, vines still holding clusters — a pantry left open on purpose."
+  },
+  {
+   "hour": "who gleans",
+   "kicker": "beat 5 of 7",
+   "title": "Widow, orphan, stranger.",
+   "copy": "Watch who comes into your field at the edges: a widow with a basket, a fatherless boy, a foreign family with nothing. The Law names them because God names them. Welcome them by name.",
+   "ref": "Deuteronomy 24:19–21",
+   "badge": "",
+   "hint": "Tap the widow, the orphan, and the stranger.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 18,
+     "y": 80,
+     "label": "Welcome the widow",
+     "fx": [
+      "widow"
+     ]
+    },
+    {
+     "x": 42,
+     "y": 84,
+     "label": "Welcome the fatherless",
+     "fx": [
+      "orphan"
+     ]
+    },
+    {
+     "x": 62,
+     "y": 80,
+     "label": "Welcome the sojourner",
+     "fx": [
+      "stranger"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Three baskets filling at your field’s edge. This is not leftovers ministry; it is the harvest, working as designed."
+  },
+  {
+   "hour": "remember Egypt",
+   "kicker": "beat 6 of 7",
+   "title": "You were slaves. Remember.",
+   "copy": "Why this law? Deuteronomy says it plainly, three times: “You shall remember that you were a slave in the land of Egypt.” People who were fed by grace in the wilderness learn to leave grain for others.",
+   "ref": "Deuteronomy 24:22",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Memory is the root of mercy. A people who remember Egypt do not reap to the edge.",
+   "tapFb": ""
+  },
+  {
+   "hour": "evening",
+   "kicker": "beat 7 of 7",
+   "title": "A field with soft edges.",
+   "copy": "The sun sets on a field that looks unfinished — corners standing, a sheaf forgotten, branches unpicked. To a stranger it looks like waste. To the widow walking home with a full basket, it looks like the kingdom of God.",
+   "ref": "Leviticus 19:10",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#e8a878",
+   "sun": [
+    76,
+    108,
+    0.8
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“I am the LORD your God” — the signature under the law of the corners (Lev 19:10). Generosity with edges left on.",
+   "tapFb": ""
+  }
+ ]
+}

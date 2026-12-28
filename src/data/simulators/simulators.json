@@ -1,0 +1,173 @@
+[
+  {
+    "slug": "one-day-under-torah",
+    "title": "One day under Torah",
+    "category": "collections",
+    "catLabel": "Collection · ordinary days gathered",
+    "description": "You are a farmer near Bethlehem. Eight ordinary mercies thread one day — field, road, market, home — while two quiet meters keep account: what it cost you, and who it sheltered. No score.",
+    "meta": "≈ 8 minutes · dawn → sundown",
+    "type": "collection"
+  },
+  {
+    "slug": "three-times-a-year",
+    "title": "Three times a year",
+    "category": "collections",
+    "catLabel": "Collection · feasts gathered",
+    "description": "One pilgrim year on a wheel: Passover in spring to Tabernacles in autumn, up to Jerusalem with the crowds and the Psalms of Ascent. Flip the layer and see the same calendar in Jesus’ day.",
+    "meta": "≈ 8 minutes · Deuteronomy 16:16",
+    "type": "collection"
+  },
+  {
+    "slug": "passover-night",
+    "title": "Passover night",
+    "category": "feasts",
+    "catLabel": "Feasts · chunk 01",
+    "description": "Choose the lamb, sweep out the leaven, mark the door, eat in haste — and wait through the quietest midnight in Egypt. Eight small beats, from the tenth day to dawn.",
+    "meta": "≈ 3 minutes · Exodus 12",
+    "type": "chunk"
+  },
+  {
+    "slug": "sabbath",
+    "title": "Sabbath",
+    "category": "feasts",
+    "catLabel": "Feasts · chunk 02",
+    "description": "Sunset to sunset: prepare on the sixth day, light the lamps, lay the tools down — and discover rest that covers servant, stranger and donkey too. Eight small beats, ending under the stars.",
+    "meta": "≈ 3 minutes · Exodus 20:8–11",
+    "type": "chunk"
+  },
+  {
+    "slug": "firstfruits",
+    "title": "Firstfruits",
+    "category": "feasts",
+    "catLabel": "Feasts · chunk 03",
+    "description": "One sheaf, waved before the harvest begins — first, not leftover — and the count to fifty starts. Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 23:9–14",
+    "type": "chunk"
+  },
+  {
+    "slug": "weeks-pentecost",
+    "title": "Weeks · Pentecost",
+    "category": "feasts",
+    "catLabel": "Feasts · chunk 04",
+    "description": "Count fifty days, bake two leavened loaves, leave the corners — then wind and fire at the same feast. Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 23:15–22 · Acts 2",
+    "type": "chunk"
+  },
+  {
+    "slug": "trumpets",
+    "title": "Trumpets",
+    "category": "feasts",
+    "catLabel": "Feasts · chunk 05",
+    "description": "A shofar blast over the rooftops, solemn rest, ten days to turn. A scene you hear before you see. Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 23:23–25",
+    "type": "chunk"
+  },
+  {
+    "slug": "day-of-atonement",
+    "title": "Day of Atonement",
+    "category": "feasts",
+    "catLabel": "Feasts · chunk 06",
+    "description": "Fasting outside while the high priest goes in alone, once a year — and a goat carries sins to the wilderness. Seven slow beats.",
+    "meta": "≈ 3 minutes · Leviticus 16",
+    "type": "chunk"
+  },
+  {
+    "slug": "tabernacles",
+    "title": "Tabernacles",
+    "category": "feasts",
+    "catLabel": "Feasts · chunk 07",
+    "description": "Gather branches, build a booth, live in it a week under the stars — water, lamps, and joy. Eight small beats.",
+    "meta": "≈ 3 minutes · Leviticus 23:33–43 · John 7–8",
+    "type": "chunk"
+  },
+  {
+    "slug": "morning-tamid",
+    "title": "Morning tamid",
+    "category": "temple",
+    "catLabel": "Temple · chunk 08",
+    "description": "Lots at dawn, the daily lamb, incense rising, people praying outside — the temple waking up. Seven small beats.",
+    "meta": "≈ 3 minutes · Exodus 29:38–42 · Luke 1",
+    "type": "chunk"
+  },
+  {
+    "slug": "thanksgiving-offering",
+    "title": "Thanksgiving offering",
+    "category": "temple",
+    "catLabel": "Temple · chunk 09",
+    "description": "Bring a todah and share the meal the same day — gratitude too big to keep. Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 7:11–15",
+    "type": "chunk"
+  },
+  {
+    "slug": "leave-the-corners",
+    "title": "Leave the corners",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 10",
+    "description": "Harvest to the edge, or leave the corners standing for the widow, orphan and stranger? Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 19:9–10",
+    "type": "chunk"
+  },
+  {
+    "slug": "cloak-by-sunset",
+    "title": "Cloak by sunset",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 11",
+    "description": "A neighbour’s cloak held as a pledge — and the law that sends it home before dark. Seven small beats.",
+    "meta": "≈ 3 minutes · Exodus 22:26–27",
+    "type": "chunk"
+  },
+  {
+    "slug": "enemys-donkey",
+    "title": "Enemy’s donkey",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 12",
+    "description": "A donkey down under its load, and it belongs to the man who hates you. Walk past, or lift with him? Seven small beats.",
+    "meta": "≈ 3 minutes · Exodus 23:4–5",
+    "type": "chunk"
+  },
+  {
+    "slug": "roof-parapet",
+    "title": "Roof parapet",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 13",
+    "description": "Build the guardrail on your flat roof before the guests arrive — love, measured in stones, before anyone falls. Seven small beats.",
+    "meta": "≈ 3 minutes · Deuteronomy 22:8",
+    "type": "chunk"
+  },
+  {
+    "slug": "honest-scales",
+    "title": "Honest scales",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 14",
+    "description": "Two weights in the pouch, one for buying and one for selling. Choose the true one, and keep choosing it. Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 19:35–36",
+    "type": "chunk"
+  },
+  {
+    "slug": "wages-by-sundown",
+    "title": "Wages by sundown",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 15",
+    "description": "Hire at dawn, pay before the sun sets — because his family eats tonight, or not at all. Seven small beats.",
+    "meta": "≈ 3 minutes · Deuteronomy 24:14–15",
+    "type": "chunk"
+  },
+  {
+    "slug": "birds-nest",
+    "title": "Bird’s nest",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 16",
+    "description": "A mother bird on her eggs, within reach. The Law’s smallest mercy — send her away, and live long. Seven small beats.",
+    "meta": "≈ 3 minutes · Deuteronomy 22:6–7",
+    "type": "chunk"
+  },
+  {
+    "slug": "interest-free-loan",
+    "title": "Interest-free loan",
+    "category": "ordinary",
+    "catLabel": "Ordinary days · chunk 17",
+    "description": "A neighbour in need at your door. Lend with an open hand, expecting nothing back but his recovery. Seven small beats.",
+    "meta": "≈ 3 minutes · Exodus 22:25",
+    "type": "chunk"
+  }
+]

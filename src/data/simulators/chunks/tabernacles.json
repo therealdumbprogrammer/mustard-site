@@ -1,0 +1,304 @@
+{
+ "prefix": "tb",
+ "slug": "tabernacles",
+ "beats": [
+  {
+   "hour": "fifteenth day",
+   "kicker": "beat 1 of 8",
+   "title": "Gather the branches.",
+   "copy": "The feast begins with gathering: “the fruit of splendid trees, branches of palm trees and boughs of leafy trees and willows of the brook”. The building materials are the celebration. Collect them all.",
+   "ref": "Leviticus 23:40",
+   "badge": "",
+   "hint": "Tap palm, leafy boughs, and fruit.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Branches of palm trees",
+     "sub": "Tall, feathery, joyful",
+     "item": "palm",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Boughs of leafy trees and willows",
+     "sub": "From the brook, still green",
+     "item": "leafy",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Fruit of splendid trees",
+     "sub": "Beauty you can hold",
+     "item": "fruit",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Arms full of green. Now the best part: building a house that is deliberately not a house."
+  },
+  {
+   "hour": "build the booth",
+   "kicker": "beat 2 of 8",
+   "title": "Raise the frame.",
+   "copy": "Four posts, crossbeams, a roof of branches. A booth (sukkah) must be sturdy enough to live in and flimsy enough to remember: we were sheltered in the wilderness by something better than walls. Tap each post into place.",
+   "ref": "Leviticus 23:42",
+   "badge": "",
+   "hint": "Tap the two posts, the beams, and the sides.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 24,
+     "y": 68,
+     "label": "Raise the first post",
+     "fx": [
+      "post0"
+     ]
+    },
+    {
+     "x": 76,
+     "y": 68,
+     "label": "Raise the second post",
+     "fx": [
+      "post1"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 42,
+     "label": "Lay the crossbeams",
+     "fx": [
+      "beam"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 74,
+     "label": "Hang the side coverings",
+     "fx": [
+      "walls"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The frame stands — square, simple, temporary on purpose. Now the roof, which is the whole point."
+  },
+  {
+   "hour": "the roof",
+   "kicker": "beat 3 of 8",
+   "title": "A roof you can see stars through.",
+   "copy": "Branches are laid across the top, thick enough for shade, open enough for sky. Tradition would later say: more shade than sun, but the stars still visible. Lay the branches and leave the gaps.",
+   "ref": "Leviticus 23:42–43",
+   "badge": "",
+   "hint": "Tap to lay the branches, then look up.",
+   "mode": "taps",
+   "sky": "#7a7a8a",
+   "sun": [
+    70,
+    60,
+    0.5
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 36,
+     "label": "Lay the branch roof",
+     "fx": [
+      "roof"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 16,
+     "label": "Leave gaps for the stars",
+     "fx": [
+      "stars"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Shade by day, stars by night. A roof that admits it is not the real shelter — God is."
+  },
+  {
+   "hour": "move in",
+   "kicker": "beat 4 of 8",
+   "title": "Move in for seven days.",
+   "copy": "“All native Israelites shall dwell in booths.” Meals move outside; beds move outside; life moves outside. The house stands empty behind you, and nobody minds. Set up your week in the booth.",
+   "ref": "Leviticus 23:42",
+   "badge": "",
+   "hint": "Tap table, sleeping mat, and lamp.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Eat in the booth",
+     "sub": "Every meal under branches",
+     "item": "table",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Sleep in the booth",
+     "sub": "Stars through the roof",
+     "item": "mat",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Light the lamp",
+     "sub": "A small home, glowing",
+     "item": "lamp",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Moved in. It is draughty, leafy, and strangely more like home than the house — because the story lives here."
+  },
+  {
+   "hour": "rejoice",
+   "kicker": "beat 5 of 8",
+   "title": "Rejoice before the LORD.",
+   "copy": "This feast’s command is not solemnity but joy: “You shall rejoice before the LORD your God seven days” — with son and daughter, servant, Levite, sojourner, fatherless and widow. The harvest is in; the year is provided for. How will you celebrate?",
+   "ref": "Leviticus 23:40 · Deuteronomy 16:14",
+   "badge": "",
+   "hint": "The booth is full of food. Choose the guest list.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Invite everyone — especially those with no harvest",
+     "sub": "The feast’s own guest list",
+     "item": "",
+     "fx": [
+      "share"
+     ],
+     "off": [],
+     "fb": "Yes. Joy with empty chairs is unfinished joy. The widow, the orphan and the stranger are not charity cases here; they are commanded guests."
+    },
+    {
+     "label": "Keep it to your own household",
+     "sub": "You earned this harvest",
+     "item": "",
+     "fx": [
+      "alone"
+     ],
+     "off": [],
+     "fb": "A gentle correction: Deuteronomy names the guest list precisely so nobody is left out (16:14). A booth with room only for your own has forgotten the wilderness, where everyone ate manna they did not earn."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "remember",
+   "kicker": "beat 6 of 8",
+   "title": "Tell the children why.",
+   "copy": "A child asks the obvious question: why are we sleeping outside? And the feast gives its answer — so that generations may know: God made Israel dwell in booths when he brought them out of Egypt. Fragile shelter, faithful God.",
+   "ref": "Leviticus 23:43",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#5d5a6e",
+   "sun": [
+    60,
+    90,
+    0
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“We were slaves, and God carried us through a wilderness in booths like this one.” The story is told under branches, and it sticks for life.",
+   "tapFb": ""
+  },
+  {
+   "hour": "water and light",
+   "kicker": "beat 7 of 8",
+   "title": "Water poured, lamps blazing.",
+   "copy": "In later tradition, each morning of the feast a priest drew water from the Pool of Siloam and poured it at the altar, praying for rain — while great lamps lit the temple courts at night. It is against this backdrop that Jesus will speak.",
+   "ref": "John 7:2, 37–38",
+   "badge": "Traditional · water-drawing",
+   "hint": "Tap to pour the water, then light the lamps.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 52,
+     "y": 58,
+     "label": "Pour the water at the altar",
+     "fx": [
+      "pour"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 72,
+     "label": "Light the great lamps",
+     "fx": [
+      "lamps"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Water for rain, light against the dark — prayers you can see. (Labelled Traditional: the Mishnah describes this ceremony; Leviticus does not.)"
+  },
+  {
+   "hour": "the eighth day",
+   "kicker": "beat 8 of 8",
+   "title": "The last, great day.",
+   "copy": "After seven days, an eighth: solemn assembly, rest, the booths coming down tomorrow. But first, one more day inside the story — sheltered, fed, rejoicing. The feast ends the way it began: trusting the God who carried a nation in tents.",
+   "ref": "Leviticus 23:36, 39",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f2cf9a",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Seven days of branches and stars. Tomorrow the house again — but you will never quite trust walls the same way.",
+   "tapFb": ""
+  }
+ ]
+}

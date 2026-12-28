@@ -1,0 +1,243 @@
+{
+ "prefix": "rp",
+ "slug": "roof-parapet",
+ "beats": [
+  {
+   "hour": "the new house",
+   "kicker": "beat 1 of 7",
+   "title": "A roof to live on.",
+   "copy": "Walls up, beams laid, roof flat and wide. Up here you will dry grain, sleep on hot nights, and host neighbours under the stars. First, walk the edge and see what the Law sees.",
+   "ref": "Deuteronomy 22:8",
+   "badge": "",
+   "hint": "Survey the roof.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Walk the roof’s edge",
+     "sub": "A long drop, all round",
+     "item": "edge",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Gather stones and timber",
+     "sub": "For what must be built",
+     "item": "stones",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "The edge is beautiful and dangerous in equal measure. A child chasing a ball, a guest stepping back in the dark — the Law has already imagined them."
+  },
+  {
+   "hour": "the command",
+   "kicker": "beat 2 of 7",
+   "title": "Build the guardrail.",
+   "copy": "“When you build a new house, you shall make a parapet for your roof, that you may not bring the guilt of blood upon your house, if anyone should fall from it.” It will cost stones, timber, and a day’s labour.",
+   "ref": "Deuteronomy 22:8",
+   "badge": "Torah text",
+   "hint": "The roof is waiting. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Build the parapet",
+     "sub": "Before anyone climbs up",
+     "item": "",
+     "fx": [
+      "build"
+     ],
+     "off": [],
+     "fb": "Yes. Love, beforehand. The parapet goes up while the house is still new — because the command ties safety to building, not to the first accident."
+    },
+    {
+     "label": "Leave the roof open",
+     "sub": "Everyone knows to be careful",
+     "item": "",
+     "fx": [
+      "open"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “everyone knows” is how people fall. The Law calls an unguarded roof bloodguilt waiting to happen — your house, your responsibility. Build the rail."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the building",
+   "kicker": "beat 3 of 7",
+   "title": "Stone by stone.",
+   "copy": "Course upon course along the edge, posts at the corners, a rail where hands will reach in the dark. Tap each stretch as it rises.",
+   "ref": "Deuteronomy 22:8",
+   "badge": "",
+   "hint": "Tap the four stretches of parapet to build them.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 24,
+     "y": 44,
+     "label": "Build the first stretch",
+     "fx": [
+      "post1"
+     ]
+    },
+    {
+     "x": 44,
+     "y": 40,
+     "label": "Build the second stretch",
+     "fx": [
+      "post2"
+     ]
+    },
+    {
+     "x": 64,
+     "y": 40,
+     "label": "Build the third stretch",
+     "fx": [
+      "post3"
+     ]
+    },
+    {
+     "x": 82,
+     "y": 44,
+     "label": "Build the last stretch",
+     "fx": [
+      "post4"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The parapet stands all the way round. From the street it looks like a crown on the house. From up here, it feels like peace."
+  },
+  {
+   "hour": "the guests",
+   "kicker": "beat 4 of 7",
+   "title": "Evening on the roof.",
+   "copy": "Neighbours climb the outside stair as the heat lifts. Mats unrolled, bread broken, a lamp lit — and nobody has to watch the edge, because you already did.",
+   "ref": "Deuteronomy 22:8",
+   "badge": "",
+   "hint": "Welcome the evening.",
+   "mode": "all",
+   "sky": "#e8a878",
+   "sun": [
+    70,
+    120,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Spread the mats",
+     "sub": "Room for everyone",
+     "item": "mats",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Light the lamp",
+     "sub": "Against the dark",
+     "item": "lamp",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Laughter up here, stars coming out, children free to be children. The guardrail is doing its quiet work: being forgotten."
+  },
+  {
+   "hour": "the stumble",
+   "kicker": "beat 5 of 7",
+   "title": "A small foot slips.",
+   "copy": "A child lunges for a rolling fig, trips — and meets the parapet instead of the air. A gasp, a laugh, a mother’s hand. This is the moment the Law was written for, and it passes in a heartbeat.",
+   "ref": "Deuteronomy 22:8",
+   "badge": "",
+   "hint": "Tap the rail that held.",
+   "mode": "taps",
+   "sky": "#5d5a6e",
+   "sun": [
+    70,
+    150,
+    0
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 46,
+     "label": "Test the parapet — it holds",
+     "fx": [
+      "held"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "It holds. No bloodguilt on this house, no grief at this table — because love was built in before it was needed."
+  },
+  {
+   "hour": "why this law",
+   "kicker": "beat 6 of 7",
+   "title": "Mercy that prevents.",
+   "copy": "Most laws respond to harm; this one prevents it. God counts the fall that never happens, and lays the duty on the builder — the one with power to make the place safe — not on the guest who might slip.",
+   "ref": "Deuteronomy 22:8",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#33414e",
+   "sun": [
+    70,
+    150,
+    0
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "A fence around the vulnerable, built of stone. The ordinary days were never ordinary.",
+   "tapFb": ""
+  },
+  {
+   "hour": "the quiet roof",
+   "kicker": "beat 7 of 7",
+   "title": "Sleep under the stars.",
+   "copy": "Mats rolled out for the night, the parapet a dark line against the sky. Your household sleeps the sleep of a house that has done its loving in advance.",
+   "ref": "Deuteronomy 22:8",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#33414e",
+   "sun": [
+    70,
+    150,
+    0
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Small law, enormous God: he thought about your guest’s footing in the dark, three thousand years before building codes.",
+   "tapFb": ""
+  }
+ ]
+}

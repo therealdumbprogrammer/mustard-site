@@ -1,0 +1,247 @@
+{
+ "prefix": "il",
+ "slug": "interest-free-loan",
+ "beats": [
+  {
+   "hour": "the knock",
+   "kicker": "beat 1 of 7",
+   "title": "Your neighbour at the door.",
+   "copy": "The harvest failed on his strip of land, and now he stands at your door with an empty jar and lowered eyes. Asking costs him more than the grain will cost you.",
+   "ref": "Exodus 22:25",
+   "badge": "",
+   "hint": "Receive him well.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Listen without shaming him",
+     "sub": "Let him keep his dignity",
+     "item": "listen",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Look at your own store",
+     "sub": "You have more than enough",
+     "item": "store",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Your store is full; his jar is empty. In this Law, that arithmetic has a moral answer."
+  },
+  {
+   "hour": "the terms",
+   "kicker": "beat 2 of 7",
+   "title": "Rescue, not business.",
+   "copy": "You could lend at interest — his need is your opportunity, says the world. The command says: “You shall not be like a moneylender to him, and you shall not exact interest from him.”",
+   "ref": "Exodus 22:25",
+   "badge": "Torah text",
+   "hint": "Name your terms.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Lend without interest",
+     "sub": "That your brother may live beside you",
+     "item": "",
+     "fx": [
+      "free"
+     ],
+     "off": [],
+     "fb": "“Take no interest from him or profit, but fear your God, that your brother may live beside you” (Lev 25:36). Beside you — not beneath you. The loan is a lifeline, not a leash."
+    },
+    {
+     "label": "Charge interest, modestly",
+     "sub": "Money should work, after all",
+     "item": "",
+     "fx": [
+      "charge"
+     ],
+     "off": [],
+     "fb": "A gentle correction: on a poor brother, interest is forbidden outright (Exod 22:25). His hunger is not your investment opportunity. Lend as rescue, not business."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the open hand",
+   "kicker": "beat 3 of 7",
+   "title": "Open your hand.",
+   "copy": "“You shall open your hand to him and lend him sufficient for his need.” Grain for the month, coins for the seed, oil for the lamp — sufficient, not stingy.",
+   "ref": "Deuteronomy 15:8",
+   "badge": "",
+   "hint": "Tap to fill his jar and sacks.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 34,
+     "y": 62,
+     "label": "Give grain for the month",
+     "fx": [
+      "grain"
+     ]
+    },
+    {
+     "x": 54,
+     "y": 50,
+     "label": "Give coins for seed",
+     "fx": [
+      "coins"
+     ]
+    },
+    {
+     "x": 72,
+     "y": 62,
+     "label": "Give oil for the lamp",
+     "fx": [
+      "oil"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "His jar is full and his eyes are wet. An open hand has a way of opening hearts — his, and yours."
+  },
+  {
+   "hour": "the slow repayment",
+   "kicker": "beat 4 of 7",
+   "title": "The year turns hard again.",
+   "copy": "Months pass; repayment is slow, and the year of release is near — when debts are cancelled. A mean thought arrives on schedule: lend no more, press him hard, get yours back first.",
+   "ref": "Deuteronomy 15:9",
+   "badge": "",
+   "hint": "Choose how to wait.",
+   "mode": "one",
+   "sky": "#f2cf9a",
+   "sun": [
+    110,
+    80,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Wait patiently, hand still open",
+     "sub": "Do not harden your heart",
+     "item": "",
+     "fx": [
+      "patient"
+     ],
+     "off": [],
+     "fb": "“Take care lest there be an unworthy thought in your heart… and your eye look grudgingly on your poor brother” (Deut 15:9). You refuse the grudging eye. The hand stays open."
+    },
+    {
+     "label": "Press him hard for repayment",
+     "sub": "A debt is a debt",
+     "item": "",
+     "fx": [
+      "press"
+     ],
+     "off": [],
+     "fb": "A gentle correction: the Law foresaw this exact temptation and named it an unworthy thought (Deut 15:9). He is your brother before he is your debtor. Loosen the grip."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "back on his feet",
+   "kicker": "beat 5 of 7",
+   "title": "He lives beside you.",
+   "copy": "A better harvest. He returns what he can, brings bread from his own oven, and stands at your door this time with his head up. Share the meal; receive the thanks; call him neighbour again.",
+   "ref": "Leviticus 25:36",
+   "badge": "",
+   "hint": "Welcome him back.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Share a meal together",
+     "sub": "Brothers at one table",
+     "item": "meal",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Receive his thanks gladly",
+     "sub": "Dignity restored",
+     "item": "thanks",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "“That your brother may live beside you” — and he does. This is what the loan was for."
+  },
+  {
+   "hour": "why this law",
+   "kicker": "beat 6 of 7",
+   "title": "Remember Egypt.",
+   "copy": "Under every money law runs the same memory: “I am the LORD your God, who brought you out of the land of Egypt” (Lev 25:38). Slaves were squeezed for profit. Redeemed people open their hands.",
+   "ref": "Leviticus 25:38",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Generosity is exodus, practised at the door with a jar of grain.",
+   "tapFb": ""
+  },
+  {
+   "hour": "the open hand",
+   "kicker": "beat 7 of 7",
+   "title": "Expecting nothing.",
+   "copy": "Your store is a little smaller and your house a little larger — there is a brother living beside you who might have been lost. The hand that opens, it turns out, is the hand that receives.",
+   "ref": "Deuteronomy 15:10",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f2cf9a",
+   "sun": [
+    300,
+    64,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“You shall give to him freely, and your heart shall not be grudging when you give to him” (Deut 15:10). Small law, enormous God.",
+   "tapFb": ""
+  }
+ ]
+}

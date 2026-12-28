@@ -1,0 +1,247 @@
+{
+ "prefix": "ed",
+ "slug": "enemys-donkey",
+ "beats": [
+  {
+   "hour": "the road",
+   "kicker": "beat 1 of 7",
+   "title": "Something is down ahead.",
+   "copy": "Morning, and the road to the next village is quiet — until you round the bend. A donkey has gone down under its load, legs folded, sacks pinning it to the dust. It cannot rise alone.",
+   "ref": "Exodus 23:5",
+   "badge": "",
+   "hint": "Look closer.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Notice the fallen donkey",
+     "sub": "Down under its burden",
+     "item": "see",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Recognise whose it is",
+     "sub": "You know that mark on the sacks",
+     "item": "whose",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "You know whose donkey this is. It belongs to the man who has opposed you, spoken against you, wished you ill. Of all the donkeys on all the roads…"
+  },
+  {
+   "hour": "the choice",
+   "kicker": "beat 2 of 7",
+   "title": "His donkey. Your hands.",
+   "copy": "Every instinct rehearses the excuse: he would not stop for you. But the command was written for exactly this bend in the road: “You shall refrain from leaving him with it; you shall rescue it with him.”",
+   "ref": "Exodus 23:5",
+   "badge": "Torah text",
+   "hint": "The donkey is waiting. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Stop and help him lift",
+     "sub": "Rescue it with him",
+     "item": "",
+     "fx": [
+      "lift"
+     ],
+     "off": [],
+     "fb": "You set down your staff and kneel in the dust beside your enemy. The Law did not ask you to feel warmly first. It asked for your hands — and the heart often follows the hands."
+    },
+    {
+     "label": "Walk past on the other side",
+     "sub": "He would not stop for you",
+     "item": "",
+     "fx": [
+      "pass"
+     ],
+     "off": [],
+     "fb": "A gentle correction: the command names this exact case — “the donkey of one who hates you.” Hatred, yours or his, is not an exemption. Turn back; there is lifting to do."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the lifting",
+   "kicker": "beat 3 of 7",
+   "title": "Shoulder to shoulder.",
+   "copy": "He is already there, straining at the load alone. Now there are two of you. Steady the animal, lift the sacks clear, retie what has slipped — together, in an awkward, holy silence.",
+   "ref": "Deuteronomy 22:4",
+   "badge": "",
+   "hint": "Tap to steady, lift, and retie.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 38,
+     "y": 66,
+     "label": "Steady the donkey",
+     "fx": [
+      "steady"
+     ]
+    },
+    {
+     "x": 56,
+     "y": 52,
+     "label": "Lift the sacks clear",
+     "fx": [
+      "load"
+     ]
+    },
+    {
+     "x": 72,
+     "y": 64,
+     "label": "Retie the straps",
+     "fx": [
+      "retie"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The load comes up. Two enemies, breathing hard, saying nothing — and something older than the quarrel has just been obeyed."
+  },
+  {
+   "hour": "the silence",
+   "kicker": "beat 4 of 7",
+   "title": "No thanks yet.",
+   "copy": "He does not thank you. Perhaps he cannot, yet. The donkey stands trembling between you, and the moment hangs there, unfinished.",
+   "ref": "Exodus 23:4–5",
+   "badge": "",
+   "hint": "Choose how to stand in the silence.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Finish the job quietly",
+     "sub": "Help without a price tag",
+     "item": "",
+     "fx": [
+      "quiet"
+     ],
+     "off": [],
+     "fb": "You check the straps once more and step back. Mercy that demands applause is a transaction; this was obedience, and it is complete whether or not he ever says the words."
+    },
+    {
+     "label": "Demand his thanks first",
+     "sub": "Make him say it",
+     "item": "",
+     "fx": [
+      "demand"
+     ],
+     "off": [],
+     "fb": "A gentle correction: the Law never made his gratitude the condition. “You shall rescue it with him” — full stop. Let the help be free, or it stops being the thing commanded."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "standing again",
+   "kicker": "beat 5 of 7",
+   "title": "The donkey rises.",
+   "copy": "Legs tested, load balanced, water shared from your skin. The animal shakes the dust off and stands — and so, in a small way, does something between the two of you.",
+   "ref": "Deuteronomy 22:4",
+   "badge": "",
+   "hint": "See the donkey safely up.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Check its legs",
+     "sub": "No harm done",
+     "item": "legs",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Share your water",
+     "sub": "For the donkey — and him",
+     "item": "water",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "He drinks after the donkey, from your water skin. Neither of you mentions it. Both of you will remember it."
+  },
+  {
+   "hour": "why this law",
+   "kicker": "beat 6 of 7",
+   "title": "Hatred, interrupted.",
+   "copy": "Why command help for an enemy’s animal? Because hatred grows in the space where we do nothing. The Law forces a shared task into that space — your hands under his load — and a feud cannot easily survive being helped.",
+   "ref": "Exodus 23:4–5",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Proverbs would later say it plainly: “If your enemy is hungry, give him bread to eat” (Prov 25:21). It began here, in road dust, with a donkey.",
+   "tapFb": ""
+  },
+  {
+   "hour": "the road home",
+   "kicker": "beat 7 of 7",
+   "title": "Walk on, lighter.",
+   "copy": "You part without speeches. The donkey walks; the man walks beside it; you walk your own road — carrying less than you did this morning, though your pack is the same weight.",
+   "ref": "Exodus 23:5",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f2cf9a",
+   "sun": [
+    300,
+    64,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Small law, enormous God: he cares about a fallen donkey, an enemy’s dignity, and the state of your heart — all on one ordinary road.",
+   "tapFb": ""
+  }
+ ]
+}

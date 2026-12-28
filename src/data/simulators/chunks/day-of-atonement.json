@@ -1,0 +1,259 @@
+{
+ "prefix": "at",
+ "slug": "day-of-atonement",
+ "beats": [
+  {
+   "hour": "the tenth day",
+   "kicker": "beat 1 of 7",
+   "title": "Afflict yourselves.",
+   "copy": "From evening to evening: no work, and fasting — “you shall afflict yourselves”. Not self-punishment, but honesty: a whole people admitting, with their bodies, that things are not right and they cannot fix them.",
+   "ref": "Leviticus 23:27–32",
+   "badge": "",
+   "hint": "The table is set. What does this day ask?",
+   "mode": "one",
+   "sky": "#e9d9b8",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Cover the food; fast until evening",
+     "sub": "Hunger that tells the truth",
+     "item": "",
+     "fx": [
+      "fast"
+     ],
+     "off": [],
+     "fb": "The cloth goes over the bread. Every pang today will preach the same sermon: we need cleansing we cannot give ourselves."
+    },
+    {
+     "label": "Eat well; it is a feast day, after all",
+     "sub": "Surely God wants celebration",
+     "item": "",
+     "fx": [
+      "feast"
+     ],
+     "off": [],
+     "fb": "A gentle correction: this feast is kept by fasting. “You shall afflict yourselves and shall do no work” (Lev 23:28). Joy returns — but it returns through honesty, not around it."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the high priest prepares",
+   "kicker": "beat 2 of 7",
+   "title": "Washed, and dressed in linen.",
+   "copy": "Aaron bathes, and puts on plain white linen — no gold, no jewels, none of the glory of his usual robes. Today he comes not as a prince but as a sinner among sinners, first for himself and his household.",
+   "ref": "Leviticus 16:4, 6",
+   "badge": "",
+   "hint": "Tap washing, linen, and the offering for his house.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Bathe in water",
+     "sub": "“He shall bathe his body in water”",
+     "item": "wash",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Put on holy linen garments",
+     "sub": "Plain white; no gold today",
+     "item": "linen",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Offer for himself and his house",
+     "sub": "The priest needs atonement too",
+     "item": "bull",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Ready — if anyone can be. Even the high priest begins this day needing the very mercy he is about to seek for everyone else."
+  },
+  {
+   "hour": "incense and cloud",
+   "kicker": "beat 3 of 7",
+   "title": "A cloud of incense.",
+   "copy": "He takes a censer of coals and finely ground incense inside the curtain, “that the cloud of the incense may cover the mercy seat… so that he does not die”. Even mercy is approached with trembling.",
+   "ref": "Leviticus 16:12–13",
+   "badge": "",
+   "hint": "Tap the censer, then the cloud.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 38,
+     "y": 78,
+     "label": "Take the censer of coals",
+     "fx": [
+      "censer"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 44,
+     "label": "The incense cloud rises",
+     "fx": [
+      "cloud"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The cloud fills the inner room. What happens next, no one else will see."
+  },
+  {
+   "hour": "alone inside",
+   "kicker": "beat 4 of 7",
+   "title": "Alone, behind the curtain.",
+   "copy": "“No one may be in the tent of meeting from the time he enters to make atonement in the Holy Place until he comes out.” Outside, a nation holds its breath. Inside, blood is sprinkled on the mercy seat — for the priest, for the people, for the place itself, defiled by a year of sin.",
+   "ref": "Leviticus 16:15–17",
+   "badge": "",
+   "hint": "Wait quietly, then continue.",
+   "mode": "none",
+   "sky": "#d9c9a8",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Minutes feel like hours. Everything Israel hopes for is behind that curtain, in hands that tremble.",
+   "tapFb": ""
+  },
+  {
+   "hour": "two goats",
+   "kicker": "beat 5 of 7",
+   "title": "Two goats, and lots cast.",
+   "copy": "Two goats are presented: one lot “for the LORD”, one “for Azazel”. The first is offered as a sin offering for the people. The second stays alive — and what happens to it is the picture this day is remembered by.",
+   "ref": "Leviticus 16:7–10",
+   "badge": "",
+   "hint": "Tap both goats, then the lots.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 30,
+     "y": 76,
+     "label": "The goat for the LORD",
+     "fx": [
+      "goat1"
+     ]
+    },
+    {
+     "x": 71,
+     "y": 76,
+     "label": "The goat for Azazel",
+     "fx": [
+      "goat2"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 90,
+     "label": "Cast the lots",
+     "fx": [
+      "lots"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "The lots fall. One goat for the altar; one goat, alive, for the wilderness. Atonement has two movements: sin dealt with, and sin carried away."
+  },
+  {
+   "hour": "the scapegoat",
+   "kicker": "beat 6 of 7",
+   "title": "Hands laid on. Sins confessed. Sent away.",
+   "copy": "Aaron lays both hands on the live goat’s head and confesses over it “all the iniquities of the people of Israel” — every one, named aloud. Then a man leads it out, beyond the camp, into the wilderness, and lets it go. Watch it disappear.",
+   "ref": "Leviticus 16:20–22",
+   "badge": "",
+   "hint": "Tap to confess, to lead it out, to let it go.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 42,
+     "y": 78,
+     "label": "Lay hands and confess",
+     "fx": [
+      "hands"
+     ]
+    },
+    {
+     "x": 70,
+     "y": 80,
+     "label": "Lead it beyond the camp",
+     "fx": [
+      "lead"
+     ]
+    },
+    {
+     "x": 89,
+     "y": 72,
+     "label": "Let it go into the wilderness",
+     "fx": [
+      "gone"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Smaller, smaller, gone — carrying a year of named sins into a place where no one lives. “The goat shall bear all their iniquities on itself to a remote area.”"
+  },
+  {
+   "hour": "clean",
+   "kicker": "beat 7 of 7",
+   "title": "Clean. At last, clean.",
+   "copy": "“On this day shall atonement be made for you to cleanse you. You shall be clean before the LORD from all your sins.” Evening comes; the fast breaks; a people who could not fix themselves have been made clean. It will be needed again next year — and everyone knows it.",
+   "ref": "Leviticus 16:30",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#e8a878",
+   "sun": [
+    80,
+    120,
+    0.8
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Bread tastes like mercy tonight. Clean — received, not achieved. The closing card tells of the day this yearly trembling pointed toward.",
+   "tapFb": ""
+  }
+ ]
+}

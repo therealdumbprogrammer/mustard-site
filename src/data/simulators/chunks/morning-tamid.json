@@ -1,0 +1,248 @@
+{
+ "prefix": "tm",
+ "slug": "morning-tamid",
+ "beats": [
+  {
+   "hour": "before dawn",
+   "kicker": "beat 1 of 7",
+   "title": "The temple wakes first.",
+   "copy": "Darkness still, and priests are already moving — washing, preparing, casting lots for the day’s duties. The tamid (the “regular” offering) does not wait for an audience. It happens because God commanded it, every day, twice a day.",
+   "ref": "Numbers 28:3 · Luke 1:9",
+   "badge": "",
+   "hint": "Tap to cast the lots for today’s duties.",
+   "mode": "taps",
+   "sky": "#5d6a72",
+   "sun": [
+    326,
+    90,
+    0.25
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 53,
+     "y": 90,
+     "label": "Cast lots for the duties",
+     "fx": [
+      "lots"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Lots cast, duties set — including who will burn incense inside. Nobody knows yet that today, of all days, the lot will matter."
+  },
+  {
+   "hour": "the morning lamb",
+   "kicker": "beat 2 of 7",
+   "title": "A lamb, grain, oil, wine.",
+   "copy": "The tamid is a small, complete world: a year-old lamb without blemish, fine flour mixed with beaten oil, and a drink offering of wine. Morning and twilight, “a regular burnt offering throughout your generations”.",
+   "ref": "Exodus 29:38–41 · Numbers 28:3–8",
+   "badge": "",
+   "hint": "Tap lamb, grain, oil, and wine.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "A lamb a year old",
+     "sub": "Without blemish, every morning",
+     "item": "lamb",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Fine flour with oil",
+     "sub": "A tenth of an ephah, beaten oil",
+     "item": "grain",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Oil, beaten pure",
+     "sub": "For the grain offering",
+     "item": "oil",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Wine, poured out",
+     "sub": "A drink offering in the holy place",
+     "item": "wine",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Everything ready. Nothing spectacular — and that is the point. God is honoured in the regular, not only the remarkable."
+  },
+  {
+   "hour": "the altar fire",
+   "kicker": "beat 3 of 7",
+   "title": "Fire that never goes out.",
+   "copy": "The altar fire is kept burning continually — “it shall not go out”. Wood laid every morning, ashes cleared, yesterday’s devotion becoming today’s. Tend the fire.",
+   "ref": "Leviticus 6:12–13",
+   "badge": "",
+   "hint": "Tap the wood, then kindle the flame.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 70,
+     "label": "Lay fresh wood",
+     "fx": [
+      "wood"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 58,
+     "label": "The fire burns on",
+     "fx": [
+      "fire"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "“Fire shall be kept burning on the altar continually.” A whole theology in one chore: yesterday’s fire, tended, becomes today’s worship."
+  },
+  {
+   "hour": "the incense",
+   "kicker": "beat 4 of 7",
+   "title": "Incense, and a lot that fell to Zechariah.",
+   "copy": "Inside, incense is burned on the golden altar, morning and twilight, “a regular incense offering before the LORD”. The duty falls by lot — and one morning, centuries later, it falls to an old priest named Zechariah. Burn the incense.",
+   "ref": "Exodus 30:7–8 · Luke 1:9",
+   "badge": "",
+   "hint": "Tap the incense, then watch it rise.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 47,
+     "y": 80,
+     "label": "Burn incense on the altar",
+     "fx": [
+      "incense"
+     ]
+    },
+    {
+     "x": 47,
+     "y": 54,
+     "label": "The cloud rises",
+     "fx": [
+      "smoke"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Incense rising like prayer — because, in Scripture’s picture, that is exactly what it is (Psalm 141:2). Outside, the people are praying at this very hour."
+  },
+  {
+   "hour": "the people outside",
+   "kicker": "beat 5 of 7",
+   "title": "And the people pray.",
+   "copy": "“The whole multitude of the people were praying outside at the hour of incense.” Ordinary Israelites, at dawn, heads bowed while the priest is inside. The tamid was never a priests-only affair; the whole nation kept its hours.",
+   "ref": "Luke 1:10",
+   "badge": "",
+   "hint": "Tap to bow with the people.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 72,
+     "label": "Pray with the multitude",
+     "fx": [
+      "bow"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Heads bowed in the early light. Somewhere inside, an old priest is about to hear the most surprising sentence of his life."
+  },
+  {
+   "hour": "twilight again",
+   "kicker": "beat 6 of 7",
+   "title": "And at twilight, again.",
+   "copy": "The second lamb, the second incense, the lamps lit for the night. The day is bookended by offering — work, family, market and rest all lived between two altars. That is what “regular” does to a life.",
+   "ref": "Exodus 29:39, 41",
+   "badge": "",
+   "hint": "Tap the evening lamb, then the lamps.",
+   "mode": "taps",
+   "sky": "#e8a878",
+   "sun": [
+    70,
+    110,
+    0.8
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 38,
+     "y": 76,
+     "label": "The twilight lamb",
+     "fx": [
+      "lamb2"
+     ]
+    },
+    {
+     "x": 77,
+     "y": 80,
+     "label": "Light the lamps",
+     "fx": [
+      "lamps"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Morning and evening, evening and morning. A rhythm sturdy enough to carry a nation — and quiet enough to miss, if you are not watching."
+  },
+  {
+   "hour": "the regular",
+   "kicker": "beat 7 of 7",
+   "title": "God of the regular.",
+   "copy": "Feasts get the songs, but the tamid got the days. Two lambs, twice daily, for centuries — God meeting his people not only in the spectacular but in the scheduled. There is a devotion for ordinary mornings.",
+   "ref": "Exodus 29:42–43",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“There I will meet with the people of Israel, and it shall be sanctified by my glory” (Exod 29:43). Every morning. Every evening. Regular as sunrise.",
+   "tapFb": ""
+  }
+ ]
+}

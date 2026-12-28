@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SimulatorView from '../../components/simulators/SimulatorView.astro';
+import { getCollection } from 'astro:content';
+
+// 17 chunks + 2 collections, each its own route: /simulators/<slug>/.
+export async function getStaticPaths() {
+  const sims = await getCollection('simulators');
+  return sims
+    .filter((s) => s.data.status === 'live')
+    .map((sim) => ({ params: { slug: sim.data.slug }, props: { sim } }));
+}
+const { sim } = Astro.props;
+---
+<BaseLayout title={`${sim.data.title} — mustard. simulators`} description={sim.data.shareDescription}>
+  <SimulatorView slug={sim.data.slug} />
+</BaseLayout>

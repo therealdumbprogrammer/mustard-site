@@ -1,0 +1,226 @@
+{
+ "prefix": "bn",
+ "slug": "birds-nest",
+ "beats": [
+  {
+   "hour": "the roadside tree",
+   "kicker": "beat 1 of 7",
+   "title": "A nest, within reach.",
+   "copy": "Walking the road, you hear it before you see it: a soft stirring in the branches. A nest, low enough to touch — and a mother bird sitting tight on her eggs, watching you.",
+   "ref": "Deuteronomy 22:6",
+   "badge": "",
+   "hint": "Look into the branches.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Notice the nest",
+     "sub": "Low in the roadside tree",
+     "item": "nest",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "See the mother on her eggs",
+     "sub": "She will not leave them",
+     "item": "mother",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "She could fly. She stays — because a mother’s instinct is stronger than fear. The Law noticed that, and wrote a command around it."
+  },
+  {
+   "hour": "the choice",
+   "kicker": "beat 2 of 7",
+   "title": "Mother and eggs, or mercy?",
+   "copy": "Eggs would feed your household tonight. Taking everything is easiest. But the command is precise: “You shall not take the mother with the young. You shall let the mother go.”",
+   "ref": "Deuteronomy 22:6–7",
+   "badge": "Torah text",
+   "hint": "Your hand is raised. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Send the mother away first",
+     "sub": "Let her go free",
+     "item": "",
+     "fx": [
+      "free"
+     ],
+     "off": [],
+     "fb": "You wave her gently off and watch her burst into the sky, alive to nest again. The Law protects the source of life, not just tonight’s supper."
+    },
+    {
+     "label": "Take mother and eggs together",
+     "sub": "Everything, while it is here",
+     "item": "",
+     "fx": [
+      "takeall"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “You shall not take the mother with the young” (Deut 22:6). Greed that takes the mother takes every future nest too. Let her go."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the release",
+   "kicker": "beat 3 of 7",
+   "title": "Open hands.",
+   "copy": "Lift her gently, open your hands to the sky, and watch her go — circling once, calling, already planning the next nest in the next tree.",
+   "ref": "Deuteronomy 22:7",
+   "badge": "",
+   "hint": "Tap to release her.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 40,
+     "y": 52,
+     "label": "Lift her gently",
+     "fx": [
+      "lift"
+     ]
+    },
+    {
+     "x": 56,
+     "y": 40,
+     "label": "Open your hands",
+     "fx": [
+      "hands"
+     ]
+    },
+    {
+     "x": 72,
+     "y": 30,
+     "label": "Watch her fly",
+     "fx": [
+      "fly"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Wings, sky, a small life spared by a small obedience. Heaven keeps accounts of such things."
+  },
+  {
+   "hour": "the promise",
+   "kicker": "beat 4 of 7",
+   "title": "That you may live long.",
+   "copy": "Attached to this tiny command is an enormous promise, the same words given for honouring father and mother: “that it may go well with you, and that you may live long.” God weighs mercies differently than we do.",
+   "ref": "Deuteronomy 22:7",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "The smallest command carries one of the largest promises. Small seeds, indeed.",
+   "tapFb": ""
+  },
+  {
+   "hour": "the widening",
+   "kicker": "beat 5 of 7",
+   "title": "Mercy, practised small.",
+   "copy": "Walk on, and notice how the road looks now: sparrows in the dust, a lizard on the warm stone, life everywhere that cannot repay you. Mercy practised on a bird becomes mercy ready for a neighbour.",
+   "ref": "Deuteronomy 22:7",
+   "badge": "",
+   "hint": "Notice the small lives.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Notice the sparrows",
+     "sub": "Not one forgotten",
+     "item": "sparrows",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Walk on quietly",
+     "sub": "Leaving life undisturbed",
+     "item": "quiet",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Nothing here can thank you, pay you, or vote for you. That is exactly why it is a pure test of the heart."
+  },
+  {
+   "hour": "why this law",
+   "kicker": "beat 6 of 7",
+   "title": "A fence around the smallest.",
+   "copy": "Widow, orphan, stranger, worker, donkey — and now a mother bird. The Law’s fence of protection runs all the way down to the smallest vulnerable life. That is not sentimentality; it is the character of God, legislated.",
+   "ref": "Deuteronomy 22:6–7",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "If God guards a bird’s motherhood, no small life — including yours — is beneath his notice.",
+   "tapFb": ""
+  },
+  {
+   "hour": "the road home",
+   "kicker": "beat 7 of 7",
+   "title": "Long life, small mercy.",
+   "copy": "The tree falls behind you, the nest empty or full, the mother alive in the sky. You carry home a promise attached to the gentlest thing you did all day.",
+   "ref": "Deuteronomy 22:7",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f2cf9a",
+   "sun": [
+    300,
+    64,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Small law, enormous God — and this time, the smallness is the whole point.",
+   "tapFb": ""
+  }
+ ]
+}

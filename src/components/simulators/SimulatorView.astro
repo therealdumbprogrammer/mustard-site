@@ -1,0 +1,51 @@
+---
+// One simulator chunk/collection (or the index), ported faithfully from
+// the combined prototype: view markup lives as data fragments in
+// src/data/simulators/views/, chunk beats as JSON in
+// src/data/simulators/chunks/, engines beside this component.
+import './simulators.css';
+
+interface Props { slug: string; }
+const { slug } = Astro.props;
+
+const views = import.meta.glob('../../data/simulators/views/*.html', {
+  query: '?raw', import: 'default', eager: true,
+}) as Record<string, string>;
+const scripts = import.meta.glob('./*.js', {
+  query: '?raw', import: 'default', eager: true,
+}) as Record<string, string>;
+const chunkData = import.meta.glob('../../data/simulators/chunks/*.json', {
+  import: 'default', eager: true,
+}) as Record<string, { prefix: string; slug: string; beats: unknown[] }>;
+
+const view = views[`../../data/simulators/views/${slug}.html`];
+if (!view) throw new Error(`Unknown simulator view: ${slug}`);
+
+const wrap = (code: string) => `(function(){\n"use strict";\n${code}\n})();`;
+let script = '';
+if (slug === 'index') {
+  script = wrap(scripts['./index-filter.js']);
+} else if (slug === 'passover-night') {
+  script = wrap(scripts['./passover.js']);
+} else if (slug === 'sabbath') {
+  script = wrap(scripts['./sabbath.js']);
+} else if (slug === 'one-day-under-torah') {
+  script = scripts['./one-day.js'];
+} else if (slug === 'three-times-a-year') {
+  script = scripts['./three-times.js'];
+} else {
+  const cfg = chunkData[`../../data/simulators/chunks/${slug}.json`];
+  if (!cfg) throw new Error(`Unknown simulator chunk data: ${slug}`);
+  script = wrap(
+    `${scripts['./chunk-engine.js']}\ninitSim(${JSON.stringify(cfg.prefix)}, ${JSON.stringify(cfg)});`,
+  );
+}
+---
+<div id="view-simulators">
+  <Fragment set:html={view} />
+</div>
+<script is:inline set:html={script}></script>
+<style is:global>
+  /* clear the fixed site topbar; the prototype view had its own chrome */
+  #view-simulators { padding-top: 72px; }
+</style>

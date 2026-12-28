@@ -33,4 +33,23 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { seeds, pages };
+// Simulators: one Markdown file per chunk/collection. The file drives
+// /simulators/<slug>/; view markup and beats live in src/data/simulators/.
+const simulators = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/simulators' }),
+  schema: z.object({
+    title: z.string(),
+    slug: z.string(),
+    type: z.enum(['chunk', 'collection']),
+    category: z.enum(['feasts', 'temple', 'ordinary', 'collections']),
+    catLabel: z.string(),
+    oneLiner: z.string(),
+    meta: z.string(),
+    order: z.number(),
+    status: z.enum(['draft', 'live']),
+    shareTitle: z.string(),
+    shareDescription: z.string(),
+  }),
+});
+
+export const collections = { seeds, pages, simulators };

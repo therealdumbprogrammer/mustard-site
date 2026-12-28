@@ -1,0 +1,255 @@
+{
+ "prefix": "wg",
+ "slug": "wages-by-sundown",
+ "beats": [
+  {
+   "hour": "dawn",
+   "kicker": "beat 1 of 7",
+   "title": "Hire for the day.",
+   "copy": "First light at the village gate, men waiting for work. You need hands for the field; he needs a day’s wage for a day’s bread. Agree it plainly, in the open, before the sun is up.",
+   "ref": "Deuteronomy 24:14",
+   "badge": "",
+   "hint": "Begin the day fairly.",
+   "mode": "all",
+   "sky": "#f2d49a",
+   "sun": [
+    70,
+    96,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Agree the wage plainly",
+     "sub": "Named aloud, before witnesses",
+     "item": "agree",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Show him the field",
+     "sub": "Honest work, honestly described",
+     "item": "field",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "A denarius for the day — the usual wage, fairly named. He takes up the sickle like a man whose family will eat tonight."
+  },
+  {
+   "hour": "midday",
+   "kicker": "beat 2 of 7",
+   "title": "Heat, and a hired back.",
+   "copy": "The sun stands over the field and his shirt is dark with sweat. He is not your slave and not your son — he is your brother, hired. Care for him accordingly.",
+   "ref": "Leviticus 19:13",
+   "badge": "",
+   "hint": "Tap to give water, shade, and bread.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 30,
+     "y": 62,
+     "label": "Give him water",
+     "fx": [
+      "water"
+     ]
+    },
+    {
+     "x": 52,
+     "y": 42,
+     "label": "Rest in the shade",
+     "fx": [
+      "shade"
+     ]
+    },
+    {
+     "x": 74,
+     "y": 62,
+     "label": "Share your bread",
+     "fx": [
+      "bread"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Water, shade, bread. The Law’s wage rules sit inside a larger vision: the worker is a neighbour, not a tool."
+  },
+  {
+   "hour": "afternoon",
+   "kicker": "beat 3 of 7",
+   "title": "The work nears done.",
+   "copy": "Rows finished, sheaves stacked, the light going gold. Your steward murmurs that wages can wait until tomorrow — cash is tight, everyone does it, he will manage.",
+   "ref": "Deuteronomy 24:15",
+   "badge": "",
+   "hint": "The steward is waiting. Choose.",
+   "mode": "one",
+   "sky": "#f2cf9a",
+   "sun": [
+    120,
+    84,
+    1
+   ],
+   "choices": [
+    {
+     "label": "“He is paid today.”",
+     "sub": "Before the sun sets",
+     "item": "",
+     "fx": [
+      "today"
+     ],
+     "off": [],
+     "fb": "“For he is poor and counts on it” (Deut 24:15). Counts on it — his children are counting on it. The wage leaves your hand before the light leaves the field."
+    },
+    {
+     "label": "“Tomorrow will do.”",
+     "sub": "He will manage, surely",
+     "item": "",
+     "fx": [
+      "tomorrow"
+     ],
+     "off": [],
+     "fb": "A gentle correction: he will not manage — that is the point. “Lest he cry against you to the LORD, and you be guilty of sin” (Deut 24:15). A delayed wage is not cash-flow; it is sin with a sunset deadline."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "sundown",
+   "kicker": "beat 4 of 7",
+   "title": "Before the sun sets.",
+   "copy": "The sun touches the hills. This is the hour the Law names — not tomorrow morning, not when convenient. Tonight.",
+   "ref": "Leviticus 19:13",
+   "badge": "Torah text",
+   "hint": "The sun is setting. Choose.",
+   "mode": "one",
+   "sky": "#e8a878",
+   "sun": [
+    56,
+    150,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Pay him now, in full",
+     "sub": "The wages shall not remain overnight",
+     "item": "",
+     "fx": [
+      "pay"
+     ],
+     "off": [],
+     "fb": "Coins into his palm while there is still light to count them by. “The wages of a hired worker shall not remain with you all night until the morning” (Lev 19:13)."
+    },
+    {
+     "label": "Keep it until morning",
+     "sub": "One night makes no difference",
+     "item": "",
+     "fx": [
+      "keep"
+     ],
+     "off": [],
+     "fb": "A gentle correction: one night is the whole difference — it is supper, or no supper. The Law measured mercy in hours. Pay him before dark."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the paying",
+   "kicker": "beat 5 of 7",
+   "title": "Count it into his hand.",
+   "copy": "Count the coins aloud, thank him for the day’s work, and send him home with bread from your own table besides. Wages are justice; the bread is joy.",
+   "ref": "Deuteronomy 24:15",
+   "badge": "",
+   "hint": "Tap to pay, thank, and bless.",
+   "mode": "taps",
+   "sky": "#e8a878",
+   "sun": [
+    56,
+    168,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 42,
+     "y": 60,
+     "label": "Count the coins into his hand",
+     "fx": [
+      "coins"
+     ]
+    },
+    {
+     "x": 58,
+     "y": 48,
+     "label": "Thank him for the day",
+     "fx": [
+      "thanks"
+     ]
+    },
+    {
+     "x": 72,
+     "y": 64,
+     "label": "Add bread for the road",
+     "fx": [
+      "loaf"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "He closes his hand around the wage like a man holding supper, rent, and dignity all at once — because he is."
+  },
+  {
+   "hour": "tonight",
+   "kicker": "beat 6 of 7",
+   "title": "A family eats.",
+   "copy": "Somewhere across the village: a lamp, a pot, children fed because a wage travelled home before dark. You will never see that table. The Law saw it for you.",
+   "ref": "Deuteronomy 24:15",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#33414e",
+   "sun": [
+    56,
+    180,
+    0
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“He counts on it.” Three words that turn payroll into theology.",
+   "tapFb": ""
+  },
+  {
+   "hour": "tomorrow’s dawn",
+   "kicker": "beat 7 of 7",
+   "title": "Hire again, gladly.",
+   "copy": "Morning, and he is at the gate early — because yesterday he was treated as a brother. Fair wages have a way of bringing good workers back, and good sleep to the one who pays them.",
+   "ref": "Leviticus 19:13",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f2d49a",
+   "sun": [
+    70,
+    96,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Small law, enormous God: he set a sunset deadline on your payroll, for the sake of a poor man’s supper.",
+   "tapFb": ""
+  }
+ ]
+}

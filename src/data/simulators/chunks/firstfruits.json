@@ -1,0 +1,272 @@
+{
+ "prefix": "ff",
+ "slug": "firstfruits",
+ "beats": [
+  {
+   "hour": "harvest morning",
+   "kicker": "beat 1 of 7",
+   "title": "The barley is ripe.",
+   "copy": "Winter rains are done, the heads are heavy and gold, and the whole village smells of warm grain. This is the first harvest in the land God promised — and before anyone eats, something must happen first. Walk the field and cut one sheaf.",
+   "ref": "Leviticus 23:10",
+   "badge": "",
+   "hint": "Tap each task to prepare the sheaf.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Walk the field slowly",
+     "sub": "Notice what God has grown before you touch it",
+     "item": "walk",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Cut the first sheaf",
+     "sub": "One sheaf, from the first of the harvest",
+     "item": "cut",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Bind it carefully",
+     "sub": "This one travels to the priest",
+     "item": "bind",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "One sheaf, bound and ready — while a whole field stands behind it, untouched. The order matters: gratitude before appetite."
+  },
+  {
+   "hour": "the choice",
+   "kicker": "beat 2 of 7",
+   "title": "First, or leftover?",
+   "copy": "It would be easy to sell the best grain, feed the family, fill the storehouse — and bring God whatever remains at the end. The feast forbids that instinct. Which sheaf will you carry?",
+   "ref": "Leviticus 23:10 · Proverbs 3:9",
+   "badge": "",
+   "hint": "Choose which sheaf you bring.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "The first sheaf, before anything is eaten",
+     "sub": "Firstfruits means first",
+     "item": "",
+     "fx": [
+      "first"
+     ],
+     "off": [],
+     "fb": "Yes. “The sheaf of the firstfruits” — brought before the harvest is touched. God is not given the spare; he is honoured with the first, in trust that the rest will follow."
+    },
+    {
+     "label": "Whatever is left after market",
+     "sub": "God will understand, surely",
+     "item": "",
+     "fx": [
+      "left"
+     ],
+     "off": [],
+     "fb": "A gentle correction: leftovers are exactly what this feast refuses. Firstfruits is trust made visible — the first sheaf, given while the field is still standing and the outcome still unseen."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the journey",
+   "kicker": "beat 3 of 7",
+   "title": "Carry it to the priest.",
+   "copy": "The sheaf goes up to the place of worship, where the priest receives it. Not a private thank-you in the field — a public one, before the whole community, because the harvest was never yours alone.",
+   "ref": "Leviticus 23:11",
+   "badge": "",
+   "hint": "Tap the sheaf, the priest, and the altar.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 32,
+     "y": 62,
+     "label": "Lift the sheaf",
+     "fx": [
+      "carry"
+     ]
+    },
+    {
+     "x": 60,
+     "y": 58,
+     "label": "Bring it to the priest",
+     "fx": [
+      "priest"
+     ]
+    },
+    {
+     "x": 83,
+     "y": 80,
+     "label": "Set it by the altar",
+     "fx": [
+      "altar"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Received. The first of the field now stands in God’s house — a small sheaf carrying a whole season of trust."
+  },
+  {
+   "hour": "the waving",
+   "kicker": "beat 4 of 7",
+   "title": "Waved before the LORD.",
+   "copy": "“He shall wave the sheaf before the LORD, so that you may be accepted.” Lifted up, presented, acknowledged as gift. The harvest is not luck, and it is not merely labour. It is received.",
+   "ref": "Leviticus 23:11",
+   "badge": "",
+   "hint": "Tap the sheaf to wave it.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 42,
+     "label": "Wave the sheaf before the LORD",
+     "fx": [
+      "wave"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Waved and accepted. Only now does the harvest truly begin — with open hands, not clenched ones."
+  },
+  {
+   "hour": "the waiting table",
+   "kicker": "beat 5 of 7",
+   "title": "Not yet.",
+   "copy": "Until that day, Israel may eat “neither bread nor grain parched or fresh” from the new harvest. The table waits for the offering. It is a small fast with a large lesson: appetite learns to say “thank you” first.",
+   "ref": "Leviticus 23:14",
+   "badge": "",
+   "hint": "The bread is warm. What do you do?",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Wait until the sheaf is offered",
+     "sub": "Gratitude before appetite",
+     "item": "",
+     "fx": [
+      "wait"
+     ],
+     "off": [],
+     "fb": "The cloth stays over the bread a little longer. Hunger is real — and so is the Giver. Waiting, here, is worship."
+    },
+    {
+     "label": "Taste just a little first",
+     "sub": "Nobody would know",
+     "item": "",
+     "fx": [
+      "taste"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “You shall eat neither bread nor grain… until this same day” (Lev 23:14). The feast trains a people to receive before they consume. Cover the bread; the wait is short, the lesson long."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "day one of fifty",
+   "kicker": "beat 6 of 7",
+   "title": "And now — count.",
+   "copy": "From the day of the sheaf, Israel counts seven full weeks toward the next feast. Firstfruits is not an ending; it starts a count of fifty days, sheaf to loaves, promise to fullness. Mark the first day.",
+   "ref": "Leviticus 23:15–16",
+   "badge": "",
+   "hint": "Tap each step to begin the count.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Mark day one",
+     "sub": "The count begins at the sheaf",
+     "item": "mark",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Look toward day fifty",
+     "sub": "Seven weeks to the wheat feast",
+     "item": "count",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Trust for the standing field",
+     "sub": "The first sheaf pledges the rest",
+     "item": "trust",
+     "fx": [],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Day one. Forty-nine to go — and every one of them lived between a sheaf given and a harvest gathered."
+  },
+  {
+   "hour": "the promise",
+   "kicker": "beat 7 of 7",
+   "title": "One sheaf, whole harvest.",
+   "copy": "A single sheaf, waved in spring, says the field will not fail. Hold that picture: something small and first, standing for everything still to come. The closing card tells you where Christians have seen it again.",
+   "ref": "Leviticus 23:11 · 1 Corinthians 15:20",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“He shall wave the sheaf before the LORD, so that you may be accepted.” First given, first accepted — and the harvest follows.",
+   "tapFb": ""
+  }
+ ]
+}
