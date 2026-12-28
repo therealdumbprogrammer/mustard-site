@@ -205,5 +205,14 @@
     "description": "A neighbour in need at your door. Lend with an open hand, expecting nothing back but his recovery. Seven small beats.",
     "meta": "≈ 3 minutes · Exodus 22:25",
     "type": "chunk"
+  },
+  {
+    "slug": "build-the-tabernacle",
+    "title": "Build the tabernacle",
+    "category": "temple",
+    "catLabel": "Temple · chunk 22",
+    "description": "Willing offerings, a linen courtyard, bronze and gold — assemble God’s dwelling in the wilderness piece by piece, learn who may stand where, and stand back when the cloud fills it. Ten beats, from Exodus 35 to the glory of Exodus 40.",
+    "meta": "≈ 5 minutes · Exodus 25–40",
+    "type": "chunk"
   }
 ]
