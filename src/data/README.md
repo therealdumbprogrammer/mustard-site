@@ -6,4 +6,4 @@ Markdown holds words; this folder holds data. Datasets: `is-it-in-the-bible/entr
 `walk-with-them/walks.json` (25 walkers, 28 journeys, extracted faithfully
 from the combined prototype).
 
-Simulators: `simulators/simulators.json` (17 chunks + 2 collections metadata), `simulators/views/*.html` (view markup fragments extracted faithfully from the combined prototype), `simulators/chunks/*.json` (shared-engine chunk beats).
+Simulators: `simulators/simulators.json` (21 chunks + 2 collections metadata), `simulators/views/*.html` (view markup fragments extracted faithfully from the combined prototype), `simulators/chunks/*.json` (shared-engine chunk beats).

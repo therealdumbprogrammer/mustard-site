@@ -1,0 +1,300 @@
+{
+ "prefix": "vw",
+ "slug": "vow-completed",
+ "beats": [
+  {
+   "hour": "make the vow",
+   "kicker": "beat 1 of 7",
+   "title": "Separate yourself, gladly.",
+   "copy": "“When either a man or a woman makes a special vow, the vow of a Nazirite, to separate himself to the LORD…” Nobody is born into this (Samson excepted) and nobody is commanded to it. It is voluntary devotion with a visible shape. How long will you set yourself apart?",
+   "ref": "Numbers 6:2",
+   "badge": "Traditional · thirty-day minimum",
+   "hint": "Choose the length of your vow.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "A short season",
+     "sub": "Weeks of focused devotion",
+     "item": "",
+     "fx": [
+      "shortvow"
+     ],
+     "off": [],
+     "fb": "A defined season, wholly given. Later tradition set thirty days as the minimum — the text itself leaves the length to the vow-maker."
+    },
+    {
+     "label": "A long season",
+     "sub": "Months, until the hair tells the story",
+     "item": "",
+     "fx": [
+      "longvow"
+     ],
+     "off": [],
+     "fb": "Months of it. The longer the vow, the more your own body becomes the calendar of your devotion."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "no grape, in any form",
+   "kicker": "beat 2 of 7",
+   "title": "Nothing from the vine.",
+   "copy": "The first mark: no wine or strong drink, no vinegar, no grape juice, no fresh grapes, no raisins — not even the seeds or skins. The vine is Israel’s picture of joy and settled blessing; the Nazirite lays even good gifts down for a while. Clear your table.",
+   "ref": "Numbers 6:3–4",
+   "badge": "",
+   "hint": "Tap each thing laid down.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "No wine or strong drink",
+     "sub": "The cup stays empty",
+     "item": "",
+     "fx": [
+      "nowine"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "No fresh grapes",
+     "sub": "Not even one from the bunch",
+     "item": "",
+     "fx": [
+      "nograpes"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "No raisins, seeds or skins",
+     "sub": "Nothing from the vine at all",
+     "item": "",
+     "fx": [
+      "noraisins"
+     ],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Total, and deliberately so. Separation you can taste — or rather, refuse to."
+  },
+  {
+   "hour": "the hair grows",
+   "kicker": "beat 3 of 7",
+   "title": "A crown you cannot hide.",
+   "copy": "“No razor shall touch his head… he shall let the locks of hair of his head grow long.” The Hebrew calls it the crown of his God on his head. Everyone who sees you knows: this one is set apart. Let it grow.",
+   "ref": "Numbers 6:5, 7",
+   "badge": "",
+   "hint": "Tap the hair, the razor refused, the months.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 38,
+     "y": 66,
+     "label": "Let the hair grow long",
+     "fx": [
+      "hair1"
+     ]
+    },
+    {
+     "x": 72,
+     "y": 54,
+     "label": "No razor touches it",
+     "fx": [
+      "norazor"
+     ]
+    },
+    {
+     "x": 81,
+     "y": 35,
+     "label": "Month after month",
+     "fx": [
+      "months"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Devotion, worn in public. The vow is not a private feeling — it grows where everyone can see it."
+  },
+  {
+   "hour": "even at a funeral",
+   "kicker": "beat 4 of 7",
+   "title": "The hardest line in the chapter.",
+   "copy": "“He shall not go near a dead body. Not even for his father or for his mother, for brother or sister, if they die, shall he make himself unclean, because his separation to God is on his head.” A death in the family comes during your vow. What do you do?",
+   "ref": "Numbers 6:6–7",
+   "badge": "",
+   "hint": "The vow meets grief. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Go in and mourn with everyone",
+     "sub": "Family first, surely",
+     "item": "",
+     "fx": [
+      "mourners"
+     ],
+     "off": [],
+     "fb": "The ache is real — and the text still says no. If someone dies suddenly beside a Nazirite, the vow is defiled: shave, bring offerings, and begin the days again (Num 6:9–12). The separation is that serious."
+    },
+    {
+     "label": "Keep apart, grieving at a distance",
+     "sub": "The crown stays on your head",
+     "item": "",
+     "fx": [
+      "keepapart"
+     ],
+     "off": [],
+     "fb": "Costly obedience. Not coldness — consecration. Even grief is ordered around the God to whom the season belongs."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the days are complete",
+   "kicker": "beat 5 of 7",
+   "title": "Come to the entrance.",
+   "copy": "When the time is fulfilled, the Nazirite is brought to the entrance of the tent of meeting with a small flock of offerings: a male lamb for a burnt offering, a ewe lamb for a purification offering, a ram for a peace offering, and a basket of unleavened bread. Completion is worship, not just stopping. Bring them up.",
+   "ref": "Numbers 6:13–15",
+   "badge": "",
+   "hint": "Tap each offering you bring.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "A lamb and a ewe lamb",
+     "sub": "Burnt offering and purification offering",
+     "item": "",
+     "fx": [
+      "lambs"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "A ram for peace",
+     "sub": "The shared meal is coming",
+     "item": "",
+     "fx": [
+      "ram"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "A basket of unleavened bread",
+     "sub": "Cakes and wafers, with oil",
+     "item": "",
+     "fx": [
+      "breadbasket"
+     ],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Everything the chapter prescribes, at the doorway. One thing remains: the hair itself."
+  },
+  {
+   "hour": "shave, and burn",
+   "kicker": "beat 6 of 7",
+   "title": "The crown goes into the fire.",
+   "copy": "At the entrance, the Nazirite shaves the head of his separation and puts the hair on the fire under the peace offering. Months of visible devotion, surrendered in a moment — not kept as a trophy. Then the priest waves the ram’s shoulder, and afterwards, the text says simply: the Nazirite may drink wine.",
+   "ref": "Numbers 6:18–20",
+   "badge": "",
+   "hint": "Tap the shaving, the fire, the cup.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 24,
+     "y": 66,
+     "label": "Shave the separated head",
+     "fx": [
+      "shave"
+     ]
+    },
+    {
+     "x": 49,
+     "y": 70,
+     "label": "Put the hair on the fire",
+     "fx": [
+      "hairfire"
+     ]
+    },
+    {
+     "x": 78,
+     "y": 74,
+     "label": "Wine is permitted again",
+     "fx": [
+      "wineagain"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Given, not kept. The sign of the vow becomes part of the offering — and ordinary joy is handed back."
+  },
+  {
+   "hour": "ordinary again",
+   "kicker": "beat 7 of 7",
+   "title": "Set apart, then sent back.",
+   "copy": "The vow ends at a table, not on a pedestal. Hair short, cup filled, grapes welcome — the season of separation was never an escape from ordinary life, but a way of belonging to God inside it. That is the Nazirite: devotion with a beginning, a shape, and an end.",
+   "ref": "Numbers 6:20–21",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f7e9c4",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“After that the Nazirite may drink wine.” The holiest season ends with permission to enjoy — consecration and gladness are not enemies.",
+   "tapFb": ""
+  }
+ ]
+}

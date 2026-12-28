@@ -1,0 +1,296 @@
+{
+ "prefix": "fw",
+ "slug": "freewill-offering",
+ "beats": [
+  {
+   "hour": "not empty-handed",
+   "kicker": "beat 1 of 7",
+   "title": "Three times a year, bring something.",
+   "copy": "“Three times a year all your males shall appear before the LORD your God… They shall not appear before the LORD empty-handed. Every man shall give as he is able, according to the blessing of the LORD your God that he has given you.” The harvest is in. How do you come up to the feast?",
+   "ref": "Deuteronomy 16:16–17",
+   "badge": "",
+   "hint": "How do you come up to the feast?",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Empty-handed",
+     "sub": "The blessing was my own hard work",
+     "item": "",
+     "fx": [
+      "emptyhands"
+     ],
+     "off": [],
+     "fb": "A gentle correction: “as he is able, according to the blessing… that he has given you.” The harvest itself is gift before it is achievement. Bring something."
+    },
+    {
+     "label": "With a full basket",
+     "sub": "As I am able, according to the blessing",
+     "item": "",
+     "fx": [
+      "fullbasket"
+     ],
+     "off": [],
+     "fb": "Yes — not a tax, not a fixed sum. “As he is able.” The measure is the blessing received, and the hand opens accordingly."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "choose the proportion",
+   "kicker": "beat 2 of 7",
+   "title": "No percentage is commanded.",
+   "copy": "Here is what makes this offering freewill: no tithe-rate, no tariff. A coin, a basket of grain, a lamb from the flock — the Law asks for willing proportion, not identical amounts. Choose what you bring, honestly, against what you have.",
+   "ref": "Leviticus 22:18–19 · Deuteronomy 16:17",
+   "badge": "",
+   "hint": "Choose your proportion. You can change your mind.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "A small coin",
+     "sub": "Little in amount — much of what I have",
+     "item": "",
+     "fx": [
+      "smallcoin"
+     ],
+     "off": [],
+     "fb": "Heaven does its arithmetic differently. A small gift that is a large share of a small store is not a small gift."
+    },
+    {
+     "label": "A basket of grain",
+     "sub": "A real share of the harvest",
+     "item": "",
+     "fx": [
+      "grainbasket"
+     ],
+     "off": [],
+     "fb": "A basket that will be missed at home — which is rather the point. Freewill giving costs something you can feel."
+    },
+    {
+     "label": "A lamb from the flock",
+     "sub": "The best of a good year",
+     "item": "",
+     "fx": [
+      "lambgift"
+     ],
+     "off": [],
+     "fb": "A good year, answered largely. “According to the blessing” cuts both ways: much received, much returned."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "willing, and without blemish",
+   "kicker": "beat 3 of 7",
+   "title": "Free does not mean careless.",
+   "copy": "“If any one… presents his offering… it shall be a male without blemish to be accepted.” Even a voluntary gift is examined: God is not honoured with the animal you were about to cull. (One tender exception: an ox or sheep with a limb too long or short could be presented as a freewill offering, though not for a vow — Lev 22:23.) Prepare yours.",
+   "ref": "Leviticus 22:18–23",
+   "badge": "",
+   "hint": "Tap each part of preparing the gift.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Examine it honestly",
+     "sub": "Without blemish, to be accepted",
+     "item": "",
+     "fx": [
+      "inspect"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Set it apart",
+     "sub": "This one is the LORD’s now",
+     "item": "",
+     "fx": [
+      "setapart"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Bring it willingly",
+     "sub": "No one is making you",
+     "item": "",
+     "fx": [
+      "willing"
+     ],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Willing and whole. Freedom in giving is not the freedom to give God leftovers."
+  },
+  {
+   "hour": "bring it up",
+   "kicker": "beat 4 of 7",
+   "title": "Into the priest’s hands.",
+   "copy": "You bring the offering to the entrance, lay your hand on it, and the priest offers it. If it is a peace offering, most of it comes back to you as a meal — God, priest, and giver sharing one gift. Bring yours up.",
+   "ref": "Leviticus 22:18 · 7:16",
+   "badge": "",
+   "hint": "Tap the gift, the priest, the altar.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 33,
+     "y": 79,
+     "label": "Bring the offering",
+     "fx": [
+      "bring"
+     ]
+    },
+    {
+     "x": 65,
+     "y": 72,
+     "label": "Give it to the priest",
+     "fx": [
+      "priest"
+     ]
+    },
+    {
+     "x": 84,
+     "y": 72,
+     "label": "Offered on the altar",
+     "fx": [
+      "altarflame"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Offered — and, as a peace offering, returning to your table. The gift is about to become a feast."
+  },
+  {
+   "hour": "who eats with you?",
+   "kicker": "beat 5 of 7",
+   "title": "Joy is commanded to spread.",
+   "copy": "At the feasts, the rejoicing has a guest list: “you shall rejoice… you and your son and your daughter, your male servant and your female servant, the Levite… the sojourner, the fatherless, and the widow who are among you.” Your freewill meal is on the table. Who is around it?",
+   "ref": "Deuteronomy 16:11, 14",
+   "badge": "",
+   "hint": "Set the guest list.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Just my household",
+     "sub": "We earned this harvest",
+     "item": "",
+     "fx": [
+      "private"
+     ],
+     "off": [],
+     "fb": "The text disagrees, kindly and firmly: the Levite, the sojourner, the fatherless and the widow are named guests at your joy. Open the door."
+    },
+    {
+     "label": "Levite, stranger, widow, orphan",
+     "sub": "Everyone the text names",
+     "item": "",
+     "fx": [
+      "guests"
+     ],
+     "off": [],
+     "fb": "Yes. Freewill giving ends in shared rejoicing — the people with no harvest of their own eat from yours."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the heart of it",
+   "kicker": "beat 6 of 7",
+   "title": "Give freely, not grudgingly.",
+   "copy": "“You shall give to him freely, and your heart shall not be grudging when you give to him.” Same gift, two hearts. One gives and resents; the other gives and rejoices. The Law cares about the difference — it legislates for the heart, not just the hand. Which giver are you today?",
+   "ref": "Deuteronomy 15:10",
+   "badge": "",
+   "hint": "Same gift. Choose the heart.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Give, but grudgingly",
+     "sub": "It hurts, and everyone will know",
+     "item": "",
+     "fx": [
+      "grudging"
+     ],
+     "off": [],
+     "fb": "The gift still feeds someone — but the giver misses the blessing. “Your heart shall not be grudging” is an invitation, not just a rule."
+    },
+    {
+     "label": "Give cheerfully",
+     "sub": "Glad that there is enough to share",
+     "item": "",
+     "fx": [
+      "cheerful"
+     ],
+     "off": [],
+     "fb": "That is the freewill heart. The hand opens because the heart already has."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the open hand",
+   "kicker": "beat 7 of 7",
+   "title": "A habit, not an event.",
+   "copy": "Freewill offering trains a reflex: blessing received becomes blessing released — proportionate, willing, whole-hearted, shared at a table with people who could not repay. No command fixed the amount. That was always the point: love that is only commanded is not yet love.",
+   "ref": "Deuteronomy 16:17",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f7e9c4",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“Every man shall give as he is able, according to the blessing of the LORD your God that he has given you.” As able. According to blessing. Gladly.",
+   "tapFb": ""
+  }
+ ]
+}

@@ -99,10 +99,46 @@
     "type": "chunk"
   },
   {
+    "slug": "purification-visit",
+    "title": "Purification visit",
+    "category": "temple",
+    "catLabel": "Temple · chunk 10",
+    "description": "Forty days of waiting after a birth, a lamb or two small doves, and a priest who declares her clean — dignity, not shame. Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 12 · Luke 2",
+    "type": "chunk"
+  },
+  {
+    "slug": "vow-completed",
+    "title": "A vow completed",
+    "category": "temple",
+    "catLabel": "Temple · chunk 11",
+    "description": "The Nazirite season: nothing from the vine, hair uncut, separation you can see — and the crown laid on the fire at the end. Seven small beats.",
+    "meta": "≈ 3 minutes · Numbers 6",
+    "type": "chunk"
+  },
+  {
+    "slug": "freewill-offering",
+    "title": "Freewill offering",
+    "category": "temple",
+    "catLabel": "Temple · chunk 12",
+    "description": "Not commanded and no percentage fixed — give as you are able, according to the blessing, and share the table. Seven small beats.",
+    "meta": "≈ 3 minutes · Leviticus 22:18–23 · Deuteronomy 16:16–17",
+    "type": "chunk"
+  },
+  {
+    "slug": "city-of-refuge",
+    "title": "City of refuge",
+    "category": "temple",
+    "catLabel": "Temple · chunk 13",
+    "description": "The axe head flies and the avenger is coming. Run the prepared road to a city where mercy and justice hold the same gate. Seven small beats.",
+    "meta": "≈ 3 minutes · Numbers 35 · Deuteronomy 19",
+    "type": "chunk"
+  },
+  {
     "slug": "leave-the-corners",
     "title": "Leave the corners",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 10",
+    "catLabel": "Ordinary days · chunk 14",
     "description": "Harvest to the edge, or leave the corners standing for the widow, orphan and stranger? Seven small beats.",
     "meta": "≈ 3 minutes · Leviticus 19:9–10",
     "type": "chunk"
@@ -111,7 +147,7 @@
     "slug": "cloak-by-sunset",
     "title": "Cloak by sunset",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 11",
+    "catLabel": "Ordinary days · chunk 15",
     "description": "A neighbour’s cloak held as a pledge — and the law that sends it home before dark. Seven small beats.",
     "meta": "≈ 3 minutes · Exodus 22:26–27",
     "type": "chunk"
@@ -120,7 +156,7 @@
     "slug": "enemys-donkey",
     "title": "Enemy’s donkey",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 12",
+    "catLabel": "Ordinary days · chunk 16",
     "description": "A donkey down under its load, and it belongs to the man who hates you. Walk past, or lift with him? Seven small beats.",
     "meta": "≈ 3 minutes · Exodus 23:4–5",
     "type": "chunk"
@@ -129,7 +165,7 @@
     "slug": "roof-parapet",
     "title": "Roof parapet",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 13",
+    "catLabel": "Ordinary days · chunk 17",
     "description": "Build the guardrail on your flat roof before the guests arrive — love, measured in stones, before anyone falls. Seven small beats.",
     "meta": "≈ 3 minutes · Deuteronomy 22:8",
     "type": "chunk"
@@ -138,7 +174,7 @@
     "slug": "honest-scales",
     "title": "Honest scales",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 14",
+    "catLabel": "Ordinary days · chunk 18",
     "description": "Two weights in the pouch, one for buying and one for selling. Choose the true one, and keep choosing it. Seven small beats.",
     "meta": "≈ 3 minutes · Leviticus 19:35–36",
     "type": "chunk"
@@ -147,7 +183,7 @@
     "slug": "wages-by-sundown",
     "title": "Wages by sundown",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 15",
+    "catLabel": "Ordinary days · chunk 19",
     "description": "Hire at dawn, pay before the sun sets — because his family eats tonight, or not at all. Seven small beats.",
     "meta": "≈ 3 minutes · Deuteronomy 24:14–15",
     "type": "chunk"
@@ -156,7 +192,7 @@
     "slug": "birds-nest",
     "title": "Bird’s nest",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 16",
+    "catLabel": "Ordinary days · chunk 20",
     "description": "A mother bird on her eggs, within reach. The Law’s smallest mercy — send her away, and live long. Seven small beats.",
     "meta": "≈ 3 minutes · Deuteronomy 22:6–7",
     "type": "chunk"
@@ -165,7 +201,7 @@
     "slug": "interest-free-loan",
     "title": "Interest-free loan",
     "category": "ordinary",
-    "catLabel": "Ordinary days · chunk 17",
+    "catLabel": "Ordinary days · chunk 21",
     "description": "A neighbour in need at your door. Lend with an open hand, expecting nothing back but his recovery. Seven small beats.",
     "meta": "≈ 3 minutes · Exodus 22:25",
     "type": "chunk"

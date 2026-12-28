@@ -1,0 +1,306 @@
+{
+ "prefix": "pu",
+ "slug": "purification-visit",
+ "beats": [
+  {
+   "hour": "the waiting days",
+   "kicker": "beat 1 of 7",
+   "title": "A baby, and a calendar.",
+   "copy": "A son is born. For seven days his mother is ritually unclean; on the eighth day he is circumcised; then thirty-three more days of purification before she may touch holy things or enter the sanctuary. For a daughter, the waiting is doubled — fourteen, then sixty-six. Slow, protected time. Count it with her.",
+   "ref": "Leviticus 12:2–5",
+   "badge": "",
+   "hint": "Tap each stretch of the waiting.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Seven days of rest",
+     "sub": "Set apart after the birth",
+     "item": "",
+     "fx": [
+      "seven"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "The eighth day",
+     "sub": "Her son is circumcised",
+     "item": "",
+     "fx": [
+      "eighth"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Thirty-three more days",
+     "sub": "Until the waiting is complete",
+     "item": "",
+     "fx": [
+      "thirtythree"
+     ],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Forty days in all for a son. The Law builds recovery and reverence into the calendar — she is not rushed back."
+  },
+  {
+   "hour": "what “unclean” means",
+   "kicker": "beat 2 of 7",
+   "title": "Not shame. A threshold.",
+   "copy": "Here is the thing most readers miss: ritual impurity is not moral guilt. Birth, blood, and death are powerful, God-given realities — and in Israel’s worship, contact with them meant waiting before approaching the holy place, the way you pause at a threshold. She has done nothing wrong. She has brought life into the world.",
+   "ref": "Leviticus 12:4 · 15:31",
+   "badge": "",
+   "hint": "How will you read her waiting?",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "She has sinned and must be forgiven",
+     "sub": "Unclean means guilty",
+     "item": "",
+     "fx": [
+      "shame"
+     ],
+     "off": [],
+     "fb": "A gentle correction: nothing in Leviticus 12 calls childbirth sin. The offering at the end is a purification offering — it restores access to worship. Read it as dignity, not disgrace."
+    },
+    {
+     "label": "She waits at a holy threshold",
+     "sub": "Impurity is about access, not guilt",
+     "item": "",
+     "fx": [
+      "opendoor"
+     ],
+     "off": [],
+     "fb": "Yes. Clean and unclean in Leviticus describe fitness to approach the sanctuary — states that come and go with birth, illness, and death. Waiting is the doorway back in."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "what can you afford?",
+   "kicker": "beat 3 of 7",
+   "title": "A lamb — or two small birds.",
+   "copy": "When the days are complete, she brings a year-old lamb for a burnt offering and a young pigeon or dove for a purification offering. And if she cannot afford a lamb? The Law itself makes room: two turtledoves or two young pigeons. Poverty is written into the provision, not treated as an exception. Choose what your household brings.",
+   "ref": "Leviticus 12:6–8",
+   "badge": "",
+   "hint": "Choose what you bring. You can change your mind.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "A lamb and a dove",
+     "sub": "Your household can afford it",
+     "item": "",
+     "fx": [
+      "lambgift"
+     ],
+     "off": [],
+     "fb": "Brought gladly. The lamb says devotion; the dove says cleansing. The priest offers them, and she is clean."
+    },
+    {
+     "label": "Two doves",
+     "sub": "The poor provision — all you have",
+     "item": "",
+     "fx": [
+      "dovesgift"
+     ],
+     "off": [],
+     "fb": "And it is enough — completely. “If she cannot afford a lamb… the priest shall make atonement for her, and she shall be clean” (Lev 12:8). God priced the doorway so the poorest mother could walk through it."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "come to the entrance",
+   "kicker": "beat 4 of 7",
+   "title": "Bring it to the priest.",
+   "copy": "She comes to the entrance of the tent of meeting — in later generations, the temple courts — and gives her offering to the priest. She does not push into the holy place; she is received at its doorway, exactly as the Law describes. Bring her there.",
+   "ref": "Leviticus 12:6",
+   "badge": "",
+   "hint": "Tap the offering, the priest, then wait.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 32,
+     "y": 78,
+     "label": "Bring the offering",
+     "fx": [
+      "bring"
+     ]
+    },
+    {
+     "x": 63,
+     "y": 72,
+     "label": "Give it to the priest",
+     "fx": [
+      "priest"
+     ]
+    },
+    {
+     "x": 83,
+     "y": 43,
+     "label": "Wait while it is offered",
+     "fx": [
+      "wait"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Received, not turned away. The doorway of God’s house is where her waiting ends."
+  },
+  {
+   "hour": "declared clean",
+   "kicker": "beat 5 of 7",
+   "title": "“She shall be clean.”",
+   "copy": "The priest offers the burnt offering and the purification offering, and makes atonement for her. Then the verdict the whole forty days were walking toward: she is clean from the flow of her blood, restored to worship and to the table. Hear it spoken over her.",
+   "ref": "Leviticus 12:7–8",
+   "badge": "",
+   "hint": "Tap each part of her restoration.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "The burnt offering rises",
+     "sub": "Devotion, wholly given",
+     "item": "",
+     "fx": [
+      "burnt"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "The purification offering",
+     "sub": "Cleansing, provided for her",
+     "item": "",
+     "fx": [
+      "purif"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "The priest declares her clean",
+     "sub": "Welcome back",
+     "item": "",
+     "fx": [
+      "clean"
+     ],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Clean. Not tolerated — restored. The same Law that told her to wait now tells the community to receive her."
+  },
+  {
+   "hour": "other doorways back",
+   "kicker": "beat 6 of 7",
+   "title": "Skin, sickness, and return.",
+   "copy": "Childbirth is one doorway; there are others. A person healed of a serious skin disease is met by the priest outside the camp — birds, cedar, scarlet yarn and hyssop, washing, shaving, seven more days, then offerings scaled to what they can afford. Bodily discharges, too, end with washing and waiting. Again and again: the priest goes out, examines, and brings people back in.",
+   "ref": "Leviticus 14:2–20 · 15:13–15",
+   "badge": "",
+   "hint": "Tap the signs of return.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "The priest comes outside the camp",
+     "sub": "He goes to the excluded one",
+     "item": "",
+     "fx": [
+      "bird"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Washing and waiting",
+     "sub": "Seven days, then washing again",
+     "item": "",
+     "fx": [
+      "water"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Hyssop and cleansing",
+     "sub": "“Purge me with hyssop, and I shall be clean”",
+     "item": "",
+     "fx": [
+      "hyssop"
+     ],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "The system’s heartbeat is return. Exclusion is never the final word — there is always a described road home."
+  },
+  {
+   "hour": "welcome home",
+   "kicker": "beat 7 of 7",
+   "title": "Back at the table.",
+   "copy": "Forty days after the birth, she is home in every sense — worship, table, community. The Law that guarded the holy place also guarded her rest, priced her offering within reach, and ended her waiting with a spoken welcome. That is purification: not shame, but a doorway, held open.",
+   "ref": "Leviticus 12:8",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f7e9c4",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "“And she shall be clean.” Four small words at the end of a long waiting — the sound of a door opening.",
+   "tapFb": ""
+  }
+ ]
+}

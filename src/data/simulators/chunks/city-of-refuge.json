@@ -1,0 +1,300 @@
+{
+ "prefix": "rf",
+ "slug": "city-of-refuge",
+ "beats": [
+  {
+   "hour": "the axe head flies",
+   "kicker": "beat 1 of 7",
+   "title": "It was an accident. Run anyway.",
+   "copy": "You are felling a tree with your neighbour when the axe head slips from the handle and strikes him — and he dies. You did not hate him; there was no quarrel, no ambush. But his nearest kin, the avenger of blood, will come in hot anger, and the Law knows it. What do you do in the first minute?",
+   "ref": "Deuteronomy 19:4–6",
+   "badge": "",
+   "hint": "The first minute decides. Choose.",
+   "mode": "one",
+   "sky": "#e8c9a8",
+   "sun": [
+    70,
+    86,
+    0.9
+   ],
+   "choices": [
+    {
+     "label": "Stay and explain",
+     "sub": "It was clearly an accident",
+     "item": "",
+     "fx": [
+      "stay"
+     ],
+     "off": [],
+     "fb": "True — and possibly fatal. “Lest the avenger of blood in hot anger pursue the manslayer and overtake him… though he did not deserve to die.” Explanation comes later, in safety. Run first."
+    },
+    {
+     "label": "Run for the city of refuge",
+     "sub": "Explain later, alive",
+     "item": "",
+     "fx": [
+      "run"
+     ],
+     "off": [],
+     "fb": "Yes. God appointed cities for exactly this man: “that the manslayer may flee there, who kills his neighbour unintentionally” (Deut 19:4). Mercy has an address. Run."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "the road is prepared",
+   "kicker": "beat 2 of 7",
+   "title": "Signs all the way there.",
+   "copy": "“You shall prepare the roads… so that any manslayer can flee to them.” Six cities, spread across the land so no one is too far. Later Jewish tradition remembers signposts at every crossroads marked “Refuge! Refuge!” — and roads kept wide and smooth for running feet. Follow them.",
+   "ref": "Deuteronomy 19:3 · Numbers 35:13–14",
+   "badge": "Traditional · “Refuge” signposts",
+   "hint": "Tap each signpost as you run.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 22,
+     "y": 60,
+     "label": "Follow the first signpost",
+     "fx": [
+      "sign1"
+     ]
+    },
+    {
+     "x": 54,
+     "y": 52,
+     "label": "Keep to the prepared road",
+     "fx": [
+      "sign2"
+     ]
+    },
+    {
+     "x": 84,
+     "y": 46,
+     "label": "The city is in sight",
+     "fx": [
+      "sign3"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Every crossroads answered before you could panic. A whole nation maintained the road to mercy."
+  },
+  {
+   "hour": "he is behind you",
+   "kicker": "beat 3 of 7",
+   "title": "Do not stop.",
+   "copy": "Dust behind you: the avenger is coming, and the gate is still ahead. Your lungs burn. The city was placed within reach — but reach still requires running. What now?",
+   "ref": "Deuteronomy 19:6",
+   "badge": "",
+   "hint": "He is gaining. Choose.",
+   "mode": "one",
+   "sky": "#e8c9a8",
+   "sun": [
+    70,
+    100,
+    0.85
+   ],
+   "choices": [
+    {
+     "label": "Stop and rest",
+     "sub": "He will surely listen to reason",
+     "item": "",
+     "fx": [
+      "rest"
+     ],
+     "off": [],
+     "fb": "Not in hot anger, says the text. The city exists because reason needs walls and time. Keep running — rest is inside the gate."
+    },
+    {
+     "label": "Keep running",
+     "sub": "The gate is the goal",
+     "item": "",
+     "fx": [
+      "keeprunning"
+     ],
+     "off": [],
+     "fb": "Yes. Every step is the Law working as designed: distance, road, and refuge between anger and the accused."
+    },
+    {
+     "label": "Turn and fight him",
+     "sub": "Settle it here",
+     "item": "",
+     "fx": [
+      "fight"
+     ],
+     "off": [],
+     "fb": "That turns an accident into bloodshed. The city, the elders, and the trial are God’s alternative to the feud. Run."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "at the gate",
+   "kicker": "beat 4 of 7",
+   "title": "State your case to the elders.",
+   "copy": "“He shall flee to one of these cities and shall stand at the entrance of the gate of the city and explain his case to the elders of that city. Then they shall take him into the city and give him a place, and he shall dwell among them.” You are at the gate, breathless. Speak.",
+   "ref": "Joshua 20:4",
+   "badge": "",
+   "hint": "Tap the gate, the elders, the welcome.",
+   "mode": "taps",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [
+    {
+     "x": 50,
+     "y": 57,
+     "label": "Stand at the entrance of the gate",
+     "fx": [
+      "standgate"
+     ]
+    },
+    {
+     "x": 28,
+     "y": 74,
+     "label": "Explain your case to the elders",
+     "fx": [
+      "elders"
+     ]
+    },
+    {
+     "x": 50,
+     "y": 37,
+     "label": "They take you in and give you a place",
+     "fx": [
+      "takenin"
+     ]
+    }
+   ],
+   "fb": "",
+   "tapFb": "Taken in. “They shall not give up the manslayer into his hand, because he struck his neighbour unknowingly” (Josh 20:5)."
+  },
+  {
+   "hour": "the trial",
+   "kicker": "beat 5 of 7",
+   "title": "Mercy is not the end of justice.",
+   "copy": "Refuge is not escape from judgment — it is judgment without vengeance. “The congregation shall judge between the manslayer and the avenger of blood.” If you lay in wait, hated him, struck in enmity — you are a murderer, and the city must hand you over. If it was accident, you are rescued. Tell it as it was.",
+   "ref": "Numbers 35:20–25",
+   "badge": "",
+   "hint": "Before the congregation. Choose.",
+   "mode": "one",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Tell the whole truth",
+     "sub": "The axe, the handle, no hatred",
+     "item": "",
+     "fx": [
+      "truth"
+     ],
+     "off": [],
+     "fb": "“The congregation shall rescue the manslayer from the hand of the avenger of blood” (Num 35:25). Truth, examined calmly, is what the city was built to protect."
+    },
+    {
+     "label": "Embellish the story",
+     "sub": "Make it sound even more accidental",
+     "item": "",
+     "fx": [
+      "embellish"
+     ],
+     "off": [],
+     "fb": "The city protects the truthful, not the theatrical. Witnesses are examined; a murderer found out is handed over (Num 35:30–31). Tell it plainly."
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": ""
+  },
+  {
+   "hour": "live inside the walls",
+   "kicker": "beat 6 of 7",
+   "title": "Safe — and not free to leave.",
+   "copy": "You dwell in the city, work, make a life — inside its boundary. “He must remain in his city of refuge until the death of the high priest.” Step outside early and the avenger may kill you without guilt. Refuge is real, and it costs years of exile from home. Settle in.",
+   "ref": "Numbers 35:25–28",
+   "badge": "",
+   "hint": "Tap each part of the waiting life.",
+   "mode": "all",
+   "sky": "#f3dfae",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [
+    {
+     "label": "Dwell in the city",
+     "sub": "A house, a place among them",
+     "item": "",
+     "fx": [
+      "dwell"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Work and live",
+     "sub": "Years, not days",
+     "item": "",
+     "fx": [
+      "work"
+     ],
+     "off": [],
+     "fb": ""
+    },
+    {
+     "label": "Wait for the high priest’s death",
+     "sub": "Only then may you go home",
+     "item": "",
+     "fx": [
+      "waitpriest"
+     ],
+     "off": [],
+     "fb": ""
+    }
+   ],
+   "taps": [],
+   "fb": "",
+   "tapFb": "Mercy with a boundary. The manslayer lives — and the dead man’s family sees that a life taken, even by accident, is never treated lightly."
+  },
+  {
+   "hour": "go home",
+   "kicker": "beat 7 of 7",
+   "title": "The high priest has died.",
+   "copy": "“After the death of the high priest the manslayer may return to the land of his possession.” The gate opens. You walk the prepared road the other way — home to your fields, your family, your name. Justice was done, vengeance was refused, and a man who killed by accident was given back his life. That is refuge.",
+   "ref": "Numbers 35:28",
+   "badge": "",
+   "hint": "",
+   "mode": "none",
+   "sky": "#f7e9c4",
+   "sun": [
+    326,
+    52,
+    1
+   ],
+   "choices": [],
+   "taps": [],
+   "fb": "Six cities, prepared roads, patient elders — a whole system built so that anger would not have the last word. Mercy and justice, holding the same gate.",
+   "tapFb": ""
+  }
+ ]
+}
