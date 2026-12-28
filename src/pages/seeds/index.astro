@@ -20,7 +20,7 @@ const seeds = (await getCollection('seeds'))
                 <span class="name">{seed.data.status === 'live' ? <a href={`/seeds/${seed.id}/`}>{seed.data.title}</a> : seed.data.title}</span>
                 <div class="desc">{seed.data.oneLiner}</div>
               </span>
-              <span class="tag">{seed.data.status === 'live' ? 'open' : 'coming'}</span>
+              <span class={seed.data.status === 'live' ? 'tag live' : 'tag'}>{seed.data.status === 'live' ? 'live' : 'coming'}</span>
             </div>
           ))}
         </div>

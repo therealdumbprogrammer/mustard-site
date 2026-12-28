@@ -1,0 +1,1363 @@
+---
+import walks from '../../data/walk-with-them/walks.json';
+const walkerNames = walks.walkers.map((w) => w.name).join(', ');
+---
+<!-- Seed 02 — Walk with them, slowly. Ported from the combined mustard.
+     prototype; data in src/data/walk-with-them/walks.json (25 walkers,
+     28 journeys). Stateless: deep links live in the URL hash. -->
+<div id="view-walk">
+<main class="wrap">
+  <section class="intro">
+    <div class="kicker">Twenty-five walks through Scripture</div>
+    <h1>Walk with <em>them</em>, slowly.</h1>
+    <p class="seed-lede">Abraham leaves Ur with a promise; Jacob grasps, wrestles, and limps home as Israel; Joseph is sold into Egypt and forgives his brothers; Moses leads a people he will not settle, and Joshua leads them in — “choose this day”; Ruth clings to Naomi — “where you go I will go”; Elijah outruns a chariot then asks to die, and Elisha picks up his mantle; Jonah sails the wrong way; Jeremiah carries a word nobody wanted; Daniel outlasts two empires in one city; Ezra carries the Law home and Nehemiah rebuilds the wall in fifty-two days; Stephen barely leaves one city. Choose a walker, press play and let the road draw itself, or step stop by stop — tap any place on the map to jump there. Biblical names first; modern names underneath.</p>
+  </section>
+
+  <section class="picker-wrap" id="choose-walker" aria-label="Choose who to walk with">
+    <div class="picker-head">
+      <h2 class="picker-title">Choose who to walk with</h2>
+      <p class="walker-count" id="walkerCount" aria-live="polite">25 walks</p>
+    </div>
+    <div class="walker-filter">
+      <div class="filter-row">
+        <div class="segmented" role="group" aria-label="Filter walkers by testament">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="ot" aria-pressed="false">Old Testament</button>
+          <button type="button" data-filter="nt" aria-pressed="false">New Testament</button>
+        </div>
+        <div class="walker-search">
+          <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
+          <input id="walkerSearch" type="search" placeholder="Search a name — Paul, Ruth…" aria-label="Search walkers by name" autocomplete="off" enterkeyhint="search">
+          <button type="button" class="search-clear" id="walkerSearchClear" aria-label="Clear search" hidden>×</button>
+        </div>
+      </div>
+      <div class="rail-wrap">
+        <div class="walker-rail" id="walkerPicker" role="group" aria-label="Choose a walker"></div>
+        <p class="walker-empty" id="walkerEmpty" hidden>No walker by that name yet.<button type="button" id="walkerEmptyClear">Clear search</button></p>
+      </div>
+    </div>
+    <div class="chapter-block" id="chapterBlock">
+      <div class="picker-head">
+        <h3 class="picker-title" id="chapterTitle">Paul’s four journeys, one road</h3>
+        <p class="picker-sub" id="chapterSub">Choose a chapter and walk it slowly. Each journey keeps its own map, stops and cost tally.</p>
+      </div>
+      <div class="picker" id="picker" role="group" aria-label="Choose a journey"></div>
+    </div>
+  </section>
+
+  <section class="walk-intro" aria-label="About this walk">
+    <h2 id="walkerTitle">Walk with <em>Paul</em> — Journey 1 · Cyprus &amp; Galatia</h2>
+    <p class="lede" id="lede">Not a pin on an atlas — a walk. Follow Paul and Barnabas on their first journey, stop by stop, and notice not just where they went, but why they came, what happened, and what it cost.</p>
+    <p class="facts" id="facts">First journey · Acts 13–14 · c. AD 46–48 · approximate · 15 stops · 10 places, some revisited · ≈1,990 km · straight-line legs</p>
+  </section>
+
+  <section class="journey" aria-label="Journey explorer">
+    <div class="panel map-panel">
+      <div class="map-head">
+        <h2 id="mapTitle">The road, as Acts tells it</h2>
+        <p id="mapSub">Schematic map — positions approximate, never an exact ancient path.</p>
+      </div>
+      <svg class="map" id="map" viewBox="70 10 780 520" role="img" aria-label="Stylised map of Paul's first missionary journey: from Antioch in Syria to Cyprus, inland through Pisidian Antioch, Iconium, Lystra and Derbe, then back through the same cities to Attalia and home."></svg>
+      <div class="legend">
+        <span><span class="sw"></span>Scripture names this leg in sequence</span>
+        <span><span class="sw dash"></span>Route reconstructed — exact path unknown</span>
+        <span><span class="sw ret"></span><span id="legendRet">The way back, strengthening the churches</span></span>
+      </div>
+    </div>
+
+    <div class="side">
+      <div class="panel controls">
+        <div class="progress-row">
+          <span class="where" id="whereLabel">Antioch</span>
+          <span class="count" id="countLabel">Stop 1 of 15</span>
+        </div>
+        <div class="bar" aria-hidden="true"><i id="progressBar"></i></div>
+        <div class="btn-row">
+          <button class="nav" id="prevBtn" type="button">← Back</button>
+          <button class="primary" id="playBtn" type="button" aria-pressed="false">▶&nbsp; Walk it</button>
+          <button class="nav" id="nextBtn" type="button">Next →</button>
+        </div>
+        <p class="hint">Arrow keys work too.</p>
+      </div>
+
+      <div class="panel cost" aria-live="polite">
+        <h3 id="costTitle">What it cost, so far</h3>
+        <p class="note" id="costNote">A running tally from Acts itself — the kind of list Paul later summed up in 2&nbsp;Corinthians&nbsp;11, in his own words: “once I was stoned.”</p>
+        <div class="cost-grid">
+          <div class="cell"><div class="big" id="costKm">0</div><div class="lbl" id="kmLabel">km travelled*</div></div>
+          <div class="cell"><div class="big" id="costChurches">0</div><div class="lbl" id="churchLabel">churches planted</div></div>
+          <div class="cell"><div class="big" id="costHard">0</div><div class="lbl" id="hardLabel">hardships named</div></div>
+        </div>
+        <p class="cost-line" id="costLine">It begins with a sending, not a suffering.</p>
+      </div>
+
+      <article class="panel stop-card" id="stopCard" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <section class="timeline" id="walk-stops">
+    <h2>Every stop, in order</h2>
+    <p id="timelineText">The return journey matters as much as the going: they walked back through the same cities to strengthen the new believers and appoint elders (Acts 14:21–23).</p>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section class="panel end" id="endPanel"></section>
+
+  <section class="honesty">
+    <div class="panel">
+      <h3>How to read the badges</h3>
+      <p><strong style="color:var(--ink)">Explicit in Scripture</strong> — the text names the place and the sequence. <strong style="color:var(--ink)">Probable identification</strong> — the modern site is the best-supported match, not a certainty (Lystra and Derbe, or Ziklag). <strong style="color:var(--ink)">Reconstructed route</strong> — we know the endpoints; the exact road or sea lane between them is inferred, so the line is dashed. Most Old Testament legs are dashed for exactly this reason. <strong style="color:var(--ink)">Unknown</strong> — Scripture names a station whose site is lost, like Marah, Rephidim or Elijah’s Kerith ravine, so we do not invent a pin. <strong style="color:var(--ink)">Traditional</strong> — held by long tradition rather than settled evidence, like Ur in southern Iraq or Sinai at Jebel Musa, and labelled as such. <strong style="color:var(--ink)">Inferred</strong> — the text implies a place without naming it, for example Apollos with Paul when 1 Corinthians 16:12 was written. <strong style="color:var(--ink)">Debated</strong> — scholars genuinely differ, over the Exodus date, the mountain of Moriah, psalm ascriptions, the date and genre of Jonah, the authorship and date of Daniel, the date of Ruth, which Artaxerxes sent Ezra, Joseph's date and Egyptian setting, Jacob's chronology, the archaeology of Jericho and Ai and how the conquest happened, Lamentations' authorship, or whether Luke wrote Luke–Acts; both readings are shown, neither asserted flatly.</p>
+      <p>Dates and distances are approximate throughout. Distances are straight-line between stops; real mountain roads and real sailing lanes were longer, and legs to unknown places are not counted at all.</p>
+    </div>
+    <div class="panel" id="letterPanel"></div>
+  </section>
+  <p style="text-align:center;padding:4px 0 26px;margin:0">
+    <a class="seed-cross" href="/seeds/is-it-in-the-bible/">seed 01 · Is it actually in the Bible? →</a>
+    <a class="seed-cross" href="/seeds/">← all seeds</a>
+  </p>
+<p class="walk-foot"><span id="footerJourney"></span></p>
+</main>
+<noscript><p class="walk-noscript">Twenty-five walks through Scripture: {walkerNames}. This seed needs JavaScript to draw the road — please enable it to walk stop by stop.</p></noscript>
+</div>
+<style is:global>
+#view-walk{
+    color-scheme: light dark;
+    --bg:#faf6ec; --bg2:#f3ecd9; --card:#fffdf6; --ink:#2e2a20; --muted:#6d6650;
+    --meadow:#5a7d4f; --meadow-deep:#3f5c36; --mustard:#c9931a; --mustard-soft:#f0d488;
+    --sea:#dce8dd; --sea-deep:#b9d2c2; --land:#f1e7cd; --land-edge:#d8c69a;
+    --line:#e3d9bd; --chip:#f6efdb; --shadow:0 18px 45px rgba(90,74,30,.13);
+    --route:#b57f12; --route-return:#5a7d4f;
+  }
+  @media (prefers-color-scheme: dark){
+    #view-walk{
+      --bg:#161a13; --bg2:#1c2117; --card:#20261b; --ink:#f0ead6; --muted:#b3ab90;
+      --meadow:#93b884; --meadow-deep:#b7d3a8; --mustard:#e3b33e; --mustard-soft:#6b5518;
+      --sea:#1e2e28; --sea-deep:#274036; --land:#2b2f20; --land-edge:#4d5238;
+      --line:#39402e; --chip:#262c1e; --shadow:0 18px 45px rgba(0,0,0,.4);
+      --route:#e3b33e; --route-return:#93b884;
+    }
+  }
+  #view-walk, #view-walk *{box-sizing:border-box}
+  #view-walk{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ #view-walk{scroll-behavior:auto} #view-walk, #view-walk *{transition:none!important;animation:none!important} }
+  #view-walk{
+    margin:0; background:
+      radial-gradient(900px 480px at 85% -80px, var(--bg2), transparent 65%),
+      radial-gradient(700px 420px at -120px 30%, var(--bg2), transparent 60%),
+      var(--bg);
+    color:var(--ink); font-family:"Outfit",system-ui,sans-serif; line-height:1.55;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  #view-walk a{color:var(--meadow-deep)}
+  #view-walk .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  /* top bar */
+  #view-walk .topbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
+    background:color-mix(in srgb, var(--bg) 86%, transparent);border-bottom:1px solid var(--line)}
+  #view-walk .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
+  #view-walk .wordmark{font-family:"Newsreader",serif;font-size:1.45rem;font-weight:600;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  #view-walk .wordmark span{color:var(--mustard)}
+  #view-walk .topnav{display:flex;gap:6px;font-size:.92rem}
+  #view-walk .topnav a{text-decoration:none;color:var(--muted);padding:10px 10px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+  #view-walk .topnav a:hover{color:var(--ink);background:var(--chip)}
+  /* intro */
+  #view-walk .intro{padding:24px 0 2px;max-width:760px}
+  #view-walk .kicker{font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--meadow)}
+  #view-walk h1{font-family:"Newsreader",serif;font-weight:500;font-size:clamp(2.2rem,5.4vw,3.4rem);line-height:1.05;margin:.14em 0 .24em;letter-spacing:-.015em}
+  #view-walk h1 em{font-style:italic;color:var(--meadow-deep)}
+  #view-walk .seed-lede{font-family:"Newsreader",serif;font-size:clamp(1.05rem,2.4vw,1.22rem);line-height:1.5;color:var(--ink);margin:0;max-width:680px}
+  /* the one walker heading: compact, directly above the map it introduces */
+  #view-walk .walk-intro{padding:20px 0 2px;max-width:760px;scroll-margin-top:68px}
+  #view-walk .walk-intro h2{font-family:"Newsreader",serif;font-weight:500;font-size:clamp(1.55rem,4vw,2.15rem);line-height:1.12;margin:0 0 .28em;letter-spacing:-.015em}
+  #view-walk .walk-intro h2 em{font-style:italic;color:var(--meadow-deep)}
+  #view-walk .lede{font-family:"Newsreader",serif;font-size:clamp(1.05rem,2.4vw,1.18rem);line-height:1.5;color:var(--ink);margin:0 0 8px;max-width:680px}
+  #view-walk .facts{color:var(--muted);font-size:.86rem;line-height:1.55;margin:0}
+  @media(max-width:640px){
+    #view-walk .topbar .wrap{min-height:48px}
+    #view-walk .intro{padding:12px 0 0} #view-walk h1{font-size:1.95rem} #view-walk .seed-lede{font-size:1rem;line-height:1.45}
+    #view-walk .picker-note{display:none}
+    #view-walk .walk-intro{padding:11px 0 0} #view-walk .walk-intro h2{font-size:1.42rem}
+    #view-walk .lede{font-size:1rem;line-height:1.45} #view-walk .facts{font-size:.82rem}
+    #view-walk .journey{padding-top:9px} #view-walk .map-head{padding-top:11px}
+  }
+  /* layout */
+  #view-walk .journey{display:grid;grid-template-columns:1fr;gap:20px;padding:14px 0 10px;align-items:start;scroll-margin-top:68px}
+  @media(min-width:960px){ #view-walk .journey{grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr)} #view-walk .map-panel{position:sticky;top:76px} }
+  #view-walk .panel{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+  #view-walk .map-panel{overflow:hidden}
+  #view-walk .map-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;padding:16px 20px 4px}
+  #view-walk .map-head h2{font-family:"Newsreader",serif;font-weight:600;font-size:1.25rem;margin:0}
+  #view-walk .map-head p{margin:0;font-size:.85rem;color:var(--muted)}
+  #view-walk svg.map{display:block;width:100%;height:auto}
+  #view-walk .legend{display:flex;flex-wrap:wrap;gap:8px 20px;padding:10px 20px 16px;font-size:.83rem;color:var(--muted);border-top:1px dashed var(--line)}
+  #view-walk .legend .sw{display:inline-block;width:30px;vertical-align:middle;margin-right:7px;border-top:3px solid var(--route);border-radius:2px}
+  #view-walk .legend .sw.dash{border-top-style:dashed}
+  #view-walk .legend .sw.ret{border-top-color:var(--route-return)}
+  /* svg pieces */
+  #view-walk .sea{fill:var(--sea)} #view-walk .land{fill:var(--land);stroke:var(--land-edge);stroke-width:2}
+  #view-walk .hill{fill:none;stroke:var(--land-edge);stroke-width:2;stroke-linecap:round;opacity:.75}
+  #view-walk .region{font-family:"Outfit",sans-serif;font-size:17px;letter-spacing:.32em;fill:var(--muted);opacity:.8;font-weight:600}
+  #view-walk .sea-label{font-family:"Newsreader",serif;font-style:italic;font-size:21px;fill:var(--meadow);opacity:.75}
+  #view-walk .place-name{font-family:"Newsreader",serif;font-size:25px;font-weight:600;fill:var(--ink)}
+  #view-walk .place-modern{font-family:"Outfit",sans-serif;font-size:15.5px;fill:var(--muted)}
+  #view-walk .marker{cursor:pointer}
+  #view-walk .marker .hit{fill:transparent}
+  #view-walk .marker .dot{fill:var(--card);stroke:var(--meadow);stroke-width:3;transition:r .25s}
+  #view-walk .marker .num{font-family:"Outfit",sans-serif;font-size:15px;font-weight:700;fill:var(--meadow-deep);text-anchor:middle;pointer-events:none}
+  #view-walk .marker.visited .dot{fill:var(--meadow);stroke:var(--meadow)}
+  #view-walk .marker.visited .num{fill:#fff}
+  #view-walk .marker.current .dot{fill:var(--mustard);stroke:var(--ink);stroke-width:2.5}
+  #view-walk .marker.current .num{fill:#fff}
+  #view-walk .pulse{fill:none;stroke:var(--mustard);stroke-width:2.5;opacity:.85;animation:walkPulse 2.2s ease-out infinite;pointer-events:none}
+  @keyframes walkPulse{0%{r:14;opacity:.85}70%{r:34;opacity:0}100%{r:34;opacity:0}}
+  #view-walk .seg{fill:none;stroke:var(--route);stroke-width:4;stroke-linecap:round}
+  #view-walk .seg.ret{stroke:var(--route-return)}
+  #view-walk .seg.faint{opacity:.16}
+  #view-walk .traveler{fill:var(--mustard);stroke:var(--card);stroke-width:3;pointer-events:none}
+  #view-walk svg.map.compact .place-name{font-size:20px}
+  #view-walk svg.map.compact .place-modern{font-size:13px}
+  #view-walk svg.map.compact .region{font-size:13px;letter-spacing:.22em}
+  #view-walk svg.map.compact .sea-label{font-size:18px}
+  #view-walk svg.map.compact .marker .num{font-size:13px}
+  /* controls + cost */
+  #view-walk .side{display:flex;flex-direction:column;gap:20px}
+  #view-walk .controls{padding:18px 20px}
+  #view-walk .progress-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+  #view-walk .progress-row .where{font-family:"Newsreader",serif;font-size:1.08rem;font-weight:600}
+  #view-walk .progress-row .count{font-size:.86rem;color:var(--muted);white-space:nowrap}
+  #view-walk .bar{height:7px;border-radius:99px;background:var(--chip);overflow:hidden;margin-bottom:16px}
+  #view-walk .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--meadow),var(--mustard));border-radius:99px;transition:width .6s ease}
+  #view-walk .btn-row{display:flex;gap:10px}
+  #view-walk button{font-family:inherit;cursor:pointer;border-radius:999px;border:1px solid var(--line);
+    background:var(--chip);color:var(--ink);font-size:.95rem;font-weight:600;min-height:48px;padding:10px 18px;
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s,background .15s}
+  #view-walk button:hover{background:var(--bg2)}
+  #view-walk button:active{transform:scale(.98)}
+  #view-walk button:disabled{opacity:.42;cursor:default;transform:none}
+  #view-walk button.primary{background:var(--meadow);border-color:var(--meadow);color:#fff;flex:1.2}
+  #view-walk button.primary:hover{background:var(--meadow-deep)}
+  @media(prefers-color-scheme:dark){#view-walk button.primary{color:#161a13}}
+  #view-walk .btn-row .nav{flex:1}
+  #view-walk .hint{font-size:.83rem;color:var(--muted);margin:12px 2px 0;text-align:center}
+  #view-walk .cost{padding:18px 20px}
+  #view-walk .cost h3{margin:0 0 2px;font-family:"Newsreader",serif;font-size:1.12rem;font-weight:600}
+  #view-walk .cost .note{font-size:.82rem;color:var(--muted);margin:0 0 14px}
+  #view-walk .cost-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+  #view-walk .cost-grid .cell{background:var(--chip);border:1px solid var(--line);border-radius:16px;padding:12px 6px}
+  #view-walk .cost-grid .big{font-family:"Newsreader",serif;font-size:1.55rem;font-weight:600;line-height:1.1}
+  #view-walk .cost-grid .lbl{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  #view-walk .cost-line{font-family:"Newsreader",serif;font-style:italic;font-size:1.02rem;margin:14px 2px 0;color:var(--ink)}
+  /* stop card */
+  #view-walk .stop-card{padding:24px 24px 20px}
+  #view-walk .stop-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+  #view-walk .badge{font-size:.76rem;font-weight:600;letter-spacing:.04em;border-radius:999px;padding:5px 11px;border:1px solid var(--line);background:var(--chip);color:var(--muted)}
+  #view-walk .badge.explicit{color:var(--meadow-deep);border-color:var(--meadow)}
+  #view-walk .badge.probable{color:var(--mustard);border-color:var(--mustard)}
+  #view-walk .badge.reconstructed{color:var(--muted);border-style:dashed}
+  #view-walk .stop-card h2{font-family:"Newsreader",serif;font-weight:600;font-size:clamp(1.9rem,5vw,2.5rem);line-height:1.08;margin:0}
+  #view-walk .modern{color:var(--muted);margin:4px 0 0;font-size:.98rem}
+  #view-walk .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0 4px;padding:13px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);font-size:.9rem}
+  #view-walk .meta div span{display:block;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+  #view-walk .meta div strong{font-weight:600}
+  #view-walk .qa{margin-top:16px}
+  #view-walk .qa h4{margin:0 0 4px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--meadow)}
+  #view-walk .qa p{margin:0;font-size:1.02rem}
+  #view-walk .qa.wrote p{font-family:"Newsreader",serif;font-style:italic;font-size:1.08rem}
+  #view-walk .context{margin-top:18px;background:var(--chip);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:.94rem;color:var(--muted)}
+  #view-walk .context strong{color:var(--ink)}
+  #view-walk .card-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+  #view-walk .card-nav button{flex:1}
+  /* timeline */
+  #view-walk .timeline{padding:8px 0 4px}
+  #view-walk .timeline h2{font-family:"Newsreader",serif;font-weight:600;font-size:1.35rem;margin:10px 0 4px}
+  #view-walk .timeline p{color:var(--muted);margin:0 0 14px;font-size:.94rem}
+  #view-walk .chips{display:flex;flex-wrap:wrap;gap:8px}
+  #view-walk .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px 8px 9px;
+    display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:500;min-height:42px;color:var(--ink)}
+  #view-walk .chip .n{width:23px;height:23px;border-radius:50%;background:var(--chip);border:1px solid var(--line);
+    display:inline-flex;align-items:center;justify-content:center;font-size:.76rem;font-weight:700;color:var(--muted);flex:none}
+  #view-walk .chip.visited .n{background:var(--meadow);color:#fff;border-color:var(--meadow)}
+  #view-walk .chip.current{border-color:var(--mustard);background:var(--chip);font-weight:700}
+  #view-walk .chip.current .n{background:var(--mustard);color:#fff;border-color:var(--mustard)}
+  #view-walk .chip .again{font-size:.72rem;color:var(--muted);font-weight:500}
+  /* honesty + end */
+  #view-walk .honesty{display:grid;grid-template-columns:1fr;gap:20px;padding:26px 0}
+  @media(min-width:860px){#view-walk .honesty{grid-template-columns:1fr 1fr}}
+  #view-walk .honesty .panel{padding:22px 24px}
+  #view-walk .honesty h3{font-family:"Newsreader",serif;font-size:1.25rem;font-weight:600;margin:0 0 8px}
+  #view-walk .honesty p{margin:0 0 10px;color:var(--muted);font-size:.96rem}
+  #view-walk .honesty p:last-child{margin-bottom:0}
+  #view-walk .end{padding:30px 26px;text-align:center;margin:6px 0 10px;display:none}
+  #view-walk .end.show{display:block}
+  #view-walk .end .seed{font-size:2rem;line-height:1}
+  #view-walk .end h2{font-family:"Newsreader",serif;font-weight:600;font-size:clamp(1.8rem,5vw,2.4rem);margin:10px 0 6px}
+  #view-walk .end p{color:var(--muted);max-width:620px;margin:0 auto 14px}
+  #view-walk .end .stats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0}
+  #view-walk .end .stats .cell{background:var(--chip);border:1px solid var(--line);border-radius:16px;padding:12px 20px;min-width:128px}
+  #view-walk .end .stats .big{font-family:"Newsreader",serif;font-size:1.5rem;font-weight:600}
+  #view-walk .end .stats .lbl{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  #view-walk .end .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+  #view-walk .share-line{font-family:"Newsreader",serif;font-style:italic;background:var(--chip);border:1px dashed var(--line);
+    border-radius:16px;padding:14px 18px;max-width:620px;margin:18px auto 0;font-size:1.02rem}
+  #view-walk .copied{font-size:.86rem;color:var(--meadow-deep);min-height:1.3em;margin-top:8px}
+  #view-walk footer{border-top:1px solid var(--line);margin-top:26px;padding:26px 0 40px;color:var(--muted);font-size:.92rem}
+  #view-walk footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  #view-walk footer .tag{font-family:"Newsreader",serif;font-style:italic}
+
+  /* walker + chapter pickers, at the top under the title */
+  #view-walk .picker-wrap{padding:14px 0 2px;scroll-margin-top:68px}
+  #view-walk .picker-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+  #view-walk .picker-title{font-family:"Newsreader",serif;font-weight:600;font-size:1.3rem;margin:0}
+  #view-walk .picker-note{color:var(--muted);font-size:.88rem;margin:0}
+  #view-walk .picker-sub{color:var(--muted);margin:0;font-size:.9rem}
+  #view-walk .chapter-block{border-top:1px dashed var(--line);padding-top:12px;margin-top:2px}
+  #view-walk .chapter-block.hidden{display:none}
+  #view-walk .chapter-block .picker-title{font-size:1.08rem}
+  #view-walk .picker{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+  #view-walk .jcard{flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;
+    border-radius:18px;padding:13px 16px;gap:2px;min-height:88px;background:var(--card)}
+  #view-walk .jcard .jnum{font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--meadow)}
+  #view-walk .jcard .jtitle{font-family:"Newsreader",serif;font-size:1.22rem;font-weight:600;line-height:1.15}
+  #view-walk .jcard .jmeta{font-size:.82rem;font-weight:500;color:var(--muted);line-height:1.4}
+  #view-walk .jcard[aria-pressed="true"]{border-color:var(--mustard);background:var(--chip);
+    box-shadow:inset 0 0 0 1px var(--mustard)}
+  #view-walk .jcard[aria-pressed="true"] .jnum{color:var(--mustard)}
+  /* walker filter: segmented testament control + search + one scrollable rail */
+  #view-walk .picker-head{justify-content:space-between}
+  #view-walk .walker-count{color:var(--muted);font-size:.9rem;font-weight:600;margin:0;white-space:nowrap}
+  #view-walk .walker-filter{margin-top:12px}
+  #view-walk .filter-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  #view-walk .segmented{display:inline-flex;gap:2px;background:var(--chip);border:1px solid var(--line);
+    border-radius:999px;padding:4px}
+  #view-walk .segmented button{border:0;background:transparent;color:var(--muted);min-height:42px;
+    padding:8px 18px;font-size:.94rem;font-weight:600;border-radius:999px;white-space:nowrap}
+  #view-walk .segmented button:hover{background:var(--bg2);color:var(--ink)}
+  #view-walk .segmented button[aria-pressed="true"]{background:var(--mustard);color:#fff}
+  #view-walk .segmented button:focus-visible{outline:3px solid var(--mustard);outline-offset:2px}
+  @media(prefers-color-scheme:dark){#view-walk .segmented button[aria-pressed="true"]{color:#161a13}}
+  #view-walk .walker-search{position:relative;flex:1 1 210px;max-width:330px;margin-left:auto}
+  #view-walk .walker-search .search-icon{position:absolute;left:15px;top:50%;transform:translateY(-50%);
+    color:var(--muted);display:flex;pointer-events:none}
+  #view-walk .walker-search input{width:100%;min-height:50px;border:1px solid var(--line);border-radius:999px;
+    background:var(--card);color:var(--ink);font-family:inherit;font-size:16px;padding:11px 44px 11px 42px;
+    appearance:none;-webkit-appearance:none}
+  #view-walk .walker-search input::placeholder{color:var(--muted)}
+  #view-walk .walker-search input:focus{outline:3px solid var(--mustard);outline-offset:1px;border-color:var(--mustard)}
+  #view-walk .walker-search input::-webkit-search-cancel-button{display:none}
+  #view-walk .search-clear{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:36px;height:36px;
+    min-height:36px;padding:0;border:0;border-radius:50%;background:var(--chip);color:var(--muted);
+    font-size:1.15rem;line-height:1}
+  #view-walk .search-clear:hover{background:var(--bg2);color:var(--ink)}
+  #view-walk .search-clear[hidden]{display:none}
+  #view-walk .rail-wrap{position:relative;margin:6px -20px 0}
+  #view-walk .walker-rail{position:relative;display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;
+    padding:8px 20px 14px;scroll-snap-type:x proximity;scroll-padding-inline:20px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 26px,#000 calc(100% - 26px),transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 26px,#000 calc(100% - 26px),transparent)}
+  #view-walk .walker-rail::-webkit-scrollbar{display:none}
+  #view-walk .wcard{flex:0 0 126px;scroll-snap-align:start;flex-direction:column;align-items:center;
+    justify-content:flex-start;text-align:center;gap:2px;padding:14px 10px 12px;min-height:122px;
+    border-radius:20px;background:var(--card);position:relative;
+    transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease}
+  #view-walk .wcard:hover{transform:translateY(-2px);background:var(--card);border-color:var(--meadow)}
+  #view-walk .wcard:focus-visible{outline:3px solid var(--mustard);outline-offset:2px}
+  #view-walk .wcard .mono{width:45px;height:45px;flex:none;border-radius:50% 50% 50% 14px;margin-bottom:5px;
+    display:flex;align-items:center;justify-content:center;background:var(--mono,#6b8f5e);color:#fff;
+    font-family:"Newsreader",serif;font-size:1.3rem;font-weight:600;line-height:1;
+    box-shadow:inset 0 -6px 12px rgba(0,0,0,.16)}
+  #view-walk .wcard .mono.multi{font-size:.92rem;letter-spacing:.02em}
+  #view-walk .wcard .wname{font-family:"Newsreader",serif;font-size:1.09rem;font-weight:600;line-height:1.14}
+  #view-walk .wcard .wrole{font-size:.74rem;font-weight:500;color:var(--muted);line-height:1.32}
+  #view-walk .wcard .wcheck{position:absolute;top:8px;right:8px;width:21px;height:21px;border-radius:50%;
+    background:var(--mustard);color:#fff;font-size:.74rem;font-weight:700;line-height:1;
+    display:none;align-items:center;justify-content:center}
+  @media(prefers-color-scheme:dark){#view-walk .wcard .wcheck{color:#161a13}}
+  #view-walk .wcard[aria-pressed="true"]{border-color:var(--mustard);background:var(--chip);
+    box-shadow:inset 0 0 0 1.5px var(--mustard),0 12px 26px rgba(90,74,30,.16)}
+  #view-walk .wcard[aria-pressed="true"] .wcheck{display:flex}
+  #view-walk .wcard.hide{display:none}
+  @keyframes walkerPop{from{opacity:.3;transform:translateY(5px) scale(.98)}to{opacity:1;transform:none}}
+  #view-walk .wcard.pop{animation:walkerPop .38s ease both}
+  #view-walk .era-tick{flex:0 0 auto;align-self:stretch;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;gap:9px;padding:2px 3px}
+  #view-walk .era-tick i{width:8px;height:8px;flex:none;border-radius:50% 50% 50% 3px;
+    background:var(--mustard);transform:rotate(45deg);opacity:.85}
+  #view-walk .era-tick span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;
+    font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--meadow)}
+  #view-walk .era-tick.hide{display:none}
+  #view-walk .walker-empty{margin:0;padding:20px 20px 26px;text-align:center;color:var(--muted);
+    font-family:"Newsreader",serif;font-style:italic;font-size:1.12rem}
+  #view-walk .walker-empty[hidden]{display:none}
+  #view-walk .walker-empty button{margin-left:10px;min-height:42px;padding:8px 16px;font-size:.88rem;
+    font-style:normal;font-family:"Outfit",sans-serif}
+  @media(max-width:640px){
+    #view-walk .picker-wrap{padding-top:9px}
+    #view-walk .picker-title{font-size:1.22rem}
+    #view-walk .walker-filter{margin-top:10px}
+    #view-walk .filter-row{flex-direction:column;align-items:stretch;gap:8px}
+    #view-walk .segmented{display:flex}
+    #view-walk .segmented button{flex:1;padding:8px 6px;font-size:.9rem;min-height:44px}
+    #view-walk .walker-search{flex:none;max-width:none;margin-left:0}
+    #view-walk .walker-search input{min-height:48px}
+    #view-walk .wcard{flex-basis:116px;min-height:114px;padding:11px 8px 9px}
+    #view-walk .wcard .mono{width:40px;height:40px;font-size:1.18rem;margin-bottom:4px}
+    #view-walk .wcard .mono.multi{font-size:.85rem}
+    #view-walk .wcard .wname{font-size:1.02rem}
+    #view-walk .wcard .wrole{font-size:.72rem}
+    #view-walk .chapter-block{padding-top:8px}
+    #view-walk .chapter-block .picker-sub{display:none}
+    #view-walk .picker{gap:6px;margin-top:7px}
+    #view-walk .picker .jcard{align-items:center;justify-content:center;text-align:center;
+      border-radius:14px;padding:6px 5px;min-height:52px;gap:1px}
+    #view-walk .picker .jnum{font-size:.62rem;letter-spacing:.08em}
+    #view-walk .picker .jtitle{font-size:.84rem;line-height:1.18}
+    #view-walk .picker .jmeta{display:none}
+  }
+  #view-walk .badge.debated{color:var(--mustard);border-color:var(--mustard);border-style:dashed}
+  #view-walk .badge.unknown{color:var(--muted);border-style:dashed}
+  #view-walk .badge.traditional{color:var(--mustard);border-color:var(--mustard);border-style:dashed}
+  #view-walk .badge.inferred{color:var(--mustard);border-color:var(--mustard);border-style:dashed}
+  #view-walk .marker.unknown .dot{fill:transparent;stroke:var(--muted);stroke-dasharray:4 4}
+  #view-walk .marker.unknown.current .dot{fill:var(--mustard-soft);stroke:var(--ink)}
+  #view-walk .marker.unknown .num{fill:var(--muted)}
+  #view-walk .picker.hidden{display:none}
+
+  /* ---------- seed view: Walk with them, slowly ---------- */
+    #view-walk{background:var(--bg);color:var(--ink);min-height:100svh;font-family:"Outfit",system-ui,sans-serif;line-height:1.55}
+  #view-walk .topbar .wordmark{font-family:"Newsreader",Georgia,serif}
+  #view-walk .seed-cross{display:inline-flex;align-items:center;gap:8px;margin-top:14px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--meadow-deep);border:1px solid var(--line);background:var(--card);border-radius:999px;padding:11px 18px;min-height:46px}
+  #view-walk .seed-cross:hover{background:var(--chip)}
+  /* keep home's unscoped chrome rules out of the walk view */
+  #view-walk .topbar{display:block;padding:0;inset:auto;align-items:initial;justify-content:initial}
+  #view-walk main{background:transparent;position:static;z-index:auto}
+  #view-walk footer{background:transparent;text-align:left;overflow:visible}
+  #view-walk .wordmark{gap:0}
+
+
+#view-walk .walk-foot{text-align:center;padding:4px 20px 30px;margin:0;font-size:.9rem;color:var(--muted)}
+#view-walk .walk-noscript{max-width:760px;margin:24px auto;padding:0 20px;line-height:1.7}
+</style>
+<script>
+import walks from '../../data/walk-with-them/walks.json';
+(function(){
+  "use strict";
+  var JOURNEYS = walks.journeys;
+  var WALKERS = walks.walkers;
+  var WALKER_ROLES = walks.roles;
+  var WALKER_ERAS = walks.eras;
+  var MONO_COLOURS = walks.monoColours;
+var svg = document.getElementById("map");
+  var NS = "http://www.w3.org/2000/svg";
+  function el(name, attrs, parent){
+    var n = document.createElementNS(NS, name);
+    for(var k in attrs) n.setAttribute(k, attrs[k]);
+    if(parent) parent.appendChild(n);
+    return n;
+  }
+  function label(x,y,text,cls,anchor){
+    var t = el("text",{x:x,y:y,class:cls,"text-anchor":anchor||"middle"},svg);
+    t.textContent = text; return t;
+  }
+  function hills(list){
+    list.forEach(function(h){
+      el("path",{class:"hill",d:"M"+(h[0]-16)+","+(h[1]+8)+" Q"+h[0]+","+(h[1]-14)+" "+(h[0]+16)+","+(h[1]+8)},svg);
+    });
+  }
+  function drawLand(kind){
+    if(kind==="j1"){
+      el("rect",{x:70,y:10,width:780,height:520,class:"sea"},svg);
+      el("path",{class:"land",d:"M70,10 L850,10 L850,530 L812,530 L798,440 L762,348 L706,332 L618,302 L505,290 L392,274 L292,294 L222,302 L158,278 L108,246 L70,238 Z"},svg);
+      el("path",{class:"land",d:"M362,438 Q380,408 440,398 Q520,362 578,360 Q606,362 600,386 Q560,408 486,432 Q420,458 384,456 Q356,452 362,438 Z"},svg);
+      hills([[300,190],[350,205],[420,180],[480,160],[300,150],[540,240],[600,265],[250,205]]);
+      label(430,80,"GALATIA","region");
+      label(405,340,"PAMPHYLIA","region");
+      label(786,428,"SYRIA","region");
+      label(486,486,"CYPRUS","region");
+      label(300,470,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M812,58 L820,34 L828,58 L820,50 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(820,76,"N","place-modern");
+    } else if(kind==="aegean"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Balkans & Greece
+      el("path",{class:"land",d:"M0,0 L360,0 L330,55 L272,72 L232,58 L205,92 L196,150 L205,205 L172,268 L140,300 L112,262 L96,205 L72,150 L34,118 L0,112 Z"},svg);
+      // Asia Minor
+      el("path",{class:"land",d:"M330,92 L900,20 L900,292 L838,322 L762,300 L668,282 L566,264 L470,250 L398,232 L352,196 L330,140 Z"},svg);
+      // Levant
+      el("path",{class:"land",d:"M742,292 L900,282 L900,520 L762,520 L738,438 L742,356 Z"},svg);
+      // Cyprus & Crete & Aegean islands
+      el("path",{class:"land",d:"M585,352 Q640,326 705,330 Q728,338 706,356 Q645,376 596,368 Q578,362 585,352 Z"},svg);
+      el("path",{class:"land",d:"M232,338 Q320,318 420,326 Q438,336 414,348 Q315,360 244,352 Q226,346 232,338 Z"},svg);
+      [[288,84],[348,142],[282,202],[314,242]].forEach(function(p){
+        el("ellipse",{class:"land",cx:p[0],cy:p[1],rx:20,ry:12},svg);
+      });
+      hills([[520,150],[600,170],[680,150],[470,200],[760,190],[120,60]]);
+      label(66,28,"MACEDONIA","region");
+      label(62,342,"GREECE","region");
+      label(610,86,"ASIA MINOR","region");
+      label(856,358,"SYRIA","region");
+      label(585,400,"CYPRUS","region");
+      label(326,386,"CRETE","region");
+      label(268,314,"the Aegean Sea","sea-label");
+      label(500,452,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="levant"||kind==="levant-crop"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Levant coast: land to the east, Mediterranean to the west
+      el("path",{class:"land",d:"M900,0 L900,520 L300,520 L318,452 L340,392 L352,332 L366,272 L382,214 L398,168 L430,128 L520,96 L640,66 L760,40 L900,18 Z"},svg);
+      // Cyprus hint, top-left sea
+      if(kind==="levant") el("path",{class:"land",d:"M96,66 Q150,44 208,50 Q224,58 204,72 Q146,88 106,80 Q90,74 96,66 Z"},svg);
+      hills([[560,150],[620,210],[560,280],[640,330],[700,180],[480,120]]);
+      if(kind==="levant-crop"){
+        label(694,252,"SAMARIA","region");
+        label(684,438,"JUDEA","region");
+        label(252,300,"the Mediterranean Sea","sea-label");
+        el("path",{d:"M728,118 L736,94 L744,118 L736,110 Z",fill:"var(--muted)",opacity:.8},svg);
+        label(736,136,"N","place-modern");
+      } else {
+        label(700,120,"SYRIA","region");
+        label(716,252,"SAMARIA","region");
+        label(772,368,"JUDEA","region");
+        label(152,52,"CYPRUS","region");
+        label(178,300,"the Mediterranean Sea","sea-label");
+        el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+        label(870,70,"N","place-modern");
+      }
+    } else if(kind==="barnabas"){
+      el("rect",{x:90,y:20,width:800,height:520,class:"sea"},svg);
+      // Asia Minor into Syria & Judea
+      el("path",{class:"land",d:"M90,20 L890,20 L890,540 L688,540 L704,456 L720,380 L736,322 L692,300 L602,282 L502,268 L392,258 L292,282 L216,292 L152,262 L112,212 L90,182 Z"},svg);
+      // Cyprus
+      el("path",{class:"land",d:"M362,424 Q378,372 448,352 Q528,326 580,348 Q604,360 584,384 Q540,414 462,430 Q398,444 374,438 Q356,436 362,424 Z"},svg);
+      hills([[300,190],[420,180],[540,200],[640,150],[790,180],[800,400]]);
+      label(430,72,"GALATIA","region");
+      label(816,368,"SYRIA","region");
+      label(816,532,"JUDEA","region");
+      label(624,468,"CYPRUS","region");
+      label(300,502,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M850,62 L858,38 L866,62 L858,54 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(858,80,"N","place-modern");
+    } else if(kind==="john"){
+      el("rect",{x:40,y:40,width:820,height:430,class:"sea"},svg);
+      // Asia Minor across to Syria & Judea
+      el("path",{class:"land",d:"M182,40 L860,40 L860,470 L642,470 L656,392 L676,316 L692,262 L612,242 L502,226 L382,216 L276,202 L206,186 L176,126 Z"},svg);
+      // Patmos & Aegean islands
+      el("ellipse",{class:"land",cx:150,cy:278,rx:30,ry:15},svg);
+      [[108,196],[118,352],[238,300]].forEach(function(p){
+        el("ellipse",{class:"land",cx:p[0],cy:p[1],rx:18,ry:10},svg);
+      });
+      hills([[420,130],[560,150],[760,120],[780,300]]);
+      label(440,96,"ASIA MINOR","region");
+      label(782,96,"SYRIA","region");
+      label(776,438,"JUDEA","region");
+      label(116,112,"the Aegean Sea","sea-label");
+      label(430,398,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M822,80 L830,56 L838,80 L830,72 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(830,98,"N","place-modern");
+    } else if(kind==="couple"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Italy
+      el("path",{class:"land",d:"M60,0 L330,0 L300,52 L262,118 L252,196 L272,252 L238,268 L206,196 L168,128 L118,84 L72,40 Z"},svg);
+      // Sicily
+      el("path",{class:"land",d:"M150,300 L262,288 L272,324 L212,344 L158,332 Z"},svg);
+      // Greece
+      el("path",{class:"land",d:"M392,120 L540,104 L526,196 L500,286 L468,352 L442,300 L420,216 L396,164 Z"},svg);
+      // Crete
+      el("path",{class:"land",d:"M452,402 Q540,384 628,394 Q642,404 620,414 Q532,424 464,416 Q446,410 452,402 Z"},svg);
+      // Asia Minor
+      el("path",{class:"land",d:"M600,110 L900,70 L900,360 L812,386 L700,344 L626,282 L600,196 Z"},svg);
+      hills([[180,70],[470,170],[760,170],[820,240]]);
+      label(196,34,"ITALY","region");
+      label(196,368,"SICILY","region");
+      label(452,92,"GREECE","region");
+      label(540,448,"CRETE","region");
+      label(782,128,"ASIA MINOR","region");
+      label(360,462,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="apollos"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Greece
+      el("path",{class:"land",d:"M120,0 L420,0 L398,72 L362,150 L338,240 L306,300 L278,238 L252,150 L206,72 L150,28 Z"},svg);
+      // Asia Minor
+      el("path",{class:"land",d:"M470,30 L900,0 L900,250 L800,278 L672,238 L548,196 L486,122 Z"},svg);
+      // Crete & Cyprus
+      el("path",{class:"land",d:"M330,332 Q430,314 532,324 Q546,334 524,344 Q426,354 342,346 Q324,340 330,332 Z"},svg);
+      el("path",{class:"land",d:"M640,300 Q700,282 756,288 Q770,296 750,308 Q692,320 652,314 Q636,308 640,300 Z"},svg);
+      // Egypt
+      el("path",{class:"land",d:"M430,520 L470,452 L560,428 L900,420 L900,520 Z"},svg);
+      hills([[260,90],[700,90],[800,150]]);
+      label(238,34,"GREECE","region");
+      label(720,58,"ASIA MINOR","region");
+      label(430,378,"CRETE","region");
+      label(700,340,"CYPRUS","region");
+      label(820,478,"EGYPT","region");
+      label(190,420,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="luke"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Italy
+      el("path",{class:"land",d:"M28,0 L300,0 L272,44 L228,104 L222,168 L232,214 L198,232 L172,182 L138,128 L96,100 L54,58 L28,34 Z"},svg);
+      // Sicily
+      el("path",{class:"land",d:"M84,238 L196,226 L206,262 L150,282 L92,272 Z"},svg);
+      // Malta
+      el("ellipse",{class:"land",cx:140,cy:320,rx:26,ry:13},svg);
+      // Greece
+      el("path",{class:"land",d:"M372,0 L584,0 L556,84 L522,176 L496,238 L468,196 L438,108 L404,52 Z"},svg);
+      // Crete
+      el("path",{class:"land",d:"M420,344 Q502,326 586,336 Q600,346 578,356 Q492,366 432,358 Q414,352 420,344 Z"},svg);
+      // Asia Minor
+      el("path",{class:"land",d:"M584,96 L900,60 L900,318 L826,344 L716,306 L626,262 L588,182 Z"},svg);
+      // Levant
+      el("path",{class:"land",d:"M806,318 L900,306 L900,520 L820,520 L802,428 Z"},svg);
+      // Cyprus
+      el("path",{class:"land",d:"M648,352 Q700,332 756,338 Q772,346 752,360 Q694,374 658,366 Q642,360 648,352 Z"},svg);
+      hills([[720,170],[790,150],[470,90],[150,60]]);
+      label(248,30,"ITALY","region");
+      label(108,258,"SICILY","region");
+      label(428,34,"GREECE","region");
+      label(402,400,"CRETE","region");
+      label(782,92,"ASIA MINOR","region");
+      label(700,392,"CYPRUS","region");
+      label(420,452,"the Mediterranean Sea","sea-label");
+      label(300,180,"the Aegean Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="stephen"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // ground outside the walls, east: Kidron valley and the hill beyond
+      el("path",{class:"land",d:"M724,0 L900,0 L900,520 L724,520 Q700,400 716,300 Q700,180 724,0 Z"},svg);
+      // the city inside its wall
+      el("path",{class:"land",d:"M96,120 Q110,64 220,58 L560,52 Q690,58 712,150 Q726,250 706,356 Q690,452 570,466 L240,472 Q118,466 100,380 Q82,250 96,120 Z"},svg);
+      // temple mount platform, east side of the city
+      el("rect",{x:512,y:150,width:168,height:196,class:"land"},svg);
+      el("rect",{x:548,y:196,width:96,height:64,class:"land"},svg);
+      // streets, as quiet hill strokes
+      hills([[200,210],[300,150],[360,320],[460,400],[240,420],[800,150],[820,420]]);
+      el("path",{class:"hill",d:"M130,300 Q300,270 470,300 Q600,322 706,300"},svg);
+      el("path",{class:"hill",d:"M250,90 Q280,240 250,440"},svg);
+      el("path",{class:"hill",d:"M405,80 Q430,230 405,450"},svg);
+      // Kidron valley: a wavy line between wall and outside
+      el("path",{class:"hill",d:"M742,60 Q722,160 742,260 Q762,360 742,470"},svg);
+      // gate in the east wall
+      el("path",{d:"M700,286 L724,300 L700,314",fill:"none",stroke:"var(--muted)","stroke-width":3,"stroke-linecap":"round"},svg);
+      label(300,104,"JERUSALEM","region");
+      label(596,138,"TEMPLE MOUNT","region");
+      label(806,96,"OUTSIDE","region");
+      label(806,122,"THE CITY","region");
+      label(806,472,"KIDRON VALLEY","region");
+      label(150,486,"a few hundred metres, schematically","sea-label");
+      el("path",{d:"M852,52 L860,28 L868,52 L860,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(860,70,"N","place-modern");
+    } else if(kind==="abraham"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Canaan coast, Mesopotamia to the east, Egypt to the south-west
+      el("path",{class:"land",d:"M185,0 L900,0 L900,520 L0,520 L0,438 Q110,412 195,362 Q252,300 268,208 Q282,112 238,48 Q214,14 185,0 Z"},svg);
+      // rivers: Nile, and the Tigris–Euphrates hint
+      el("path",{class:"hill",d:"M52,520 Q82,468 104,432 Q122,402 118,368"},svg);
+      el("path",{class:"hill",d:"M520,20 Q600,110 700,220 Q780,310 812,420"},svg);
+      el("path",{class:"hill",d:"M640,10 Q720,110 800,230 Q852,320 858,430"},svg);
+      hills([[420,150],[470,260],[400,380],[620,300],[720,140]]);
+      label(742,52,"MESOPOTAMIA","region");
+      label(528,214,"CANAAN","region");
+      label(210,492,"EGYPT","region");
+      label(96,250,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="moses"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Egypt, Sinai and Arabia as one landmass, cut by the two gulfs
+      el("path",{class:"land",d:"M0,96 L250,72 L380,112 L540,84 L900,36 L900,520 L0,520 Z"},svg);
+      el("path",{d:"M292,168 Q330,300 408,486",fill:"none",stroke:"var(--sea)","stroke-width":36,"stroke-linecap":"round"},svg);
+      el("path",{d:"M516,196 Q548,330 598,500",fill:"none",stroke:"var(--sea)","stroke-width":30,"stroke-linecap":"round"},svg);
+      // the Nile
+      el("path",{class:"hill",d:"M118,520 Q132,380 140,240 Q144,170 128,110"},svg);
+      hills([[430,180],[660,420],[760,300],[220,330],[800,120]]);
+      label(120,52,"EGYPT","region");
+      label(452,140,"WILDERNESS","region");
+      label(742,468,"MIDIAN · ARABIA","region");
+      label(806,96,"MOAB","region");
+      label(196,300,"the Red Sea","sea-label");
+      label(120,452,"the Nile","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="david"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Judah: sea to the west, Dead Sea to the east
+      el("path",{class:"land",d:"M150,0 L900,0 L900,520 L120,520 Q132,400 140,280 Q146,140 150,0 Z"},svg);
+      el("ellipse",{class:"sea",cx:772,cy:300,rx:66,ry:138},svg);
+      el("path",{class:"hill",d:"M700,0 Q706,70 716,150"},svg);
+      hills([[380,120],[560,240],[420,300],[600,420],[300,440],[560,60]]);
+      label(322,44,"JUDAH","region");
+      label(238,120,"PHILISTIA","region");
+      label(772,300,"DEAD","region");
+      label(772,326,"SEA","region");
+      label(70,270,"the Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="elijah"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Phoenician coast, Israel and Judah, Gilead east of Jordan, Sinai to the south-west
+      el("path",{class:"land",d:"M262,0 L900,0 L900,520 L120,520 Q150,470 196,448 Q252,420 282,372 Q306,322 306,262 Q306,196 288,128 Q276,64 262,0 Z"},svg);
+      // Dead Sea and the Jordan
+      el("ellipse",{class:"sea",cx:528,cy:398,rx:34,ry:66},svg);
+      el("path",{class:"hill",d:"M512,120 Q500,200 516,272 Q524,312 528,338"},svg);
+      hills([[420,120],[640,300],[420,330],[700,140],[760,380],[380,452]]);
+      label(486,52,"PHOENICIA","region");
+      label(700,96,"GILEAD","region");
+      label(430,292,"ISRAEL","region");
+      label(470,452,"JUDAH","region");
+      label(120,512,"the wilderness","sea-label");
+      label(528,404,"DEAD","region");
+      label(528,426,"SEA","region");
+      label(110,240,"the Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="jonah"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Levant coast curving east across Syria to Assyria and the Tigris
+      el("path",{class:"land",d:"M356,0 L900,0 L900,520 L300,520 Q316,448 330,392 Q344,330 366,272 Q392,204 420,140 Q436,84 440,0 Z"},svg);
+      // Cyprus hint
+      el("path",{class:"land",d:"M196,84 Q248,62 308,68 Q326,76 304,90 Q248,104 210,96 Q192,92 196,84 Z"},svg);
+      // the Tigris by Nineveh
+      el("path",{class:"hill",d:"M700,0 Q716,80 712,160 Q708,250 728,340"},svg);
+      hills([[520,140],[580,300],[520,420],[640,420],[820,320]]);
+      label(252,52,"CYPRUS","region");
+      label(540,84,"SYRIA","region");
+      label(826,84,"ASSYRIA","region");
+      label(500,340,"ISRAEL","region");
+      label(664,300,"the Tigris","sea-label");
+      label(140,420,"the Mediterranean Sea","sea-label");
+      label(24,150,"toward Tarshish ←","sea-label","start");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="daniel"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Levant in the west, the desert, Mesopotamia in the east
+      el("path",{class:"land",d:"M120,0 L900,0 L900,520 L70,520 Q86,430 92,340 Q98,220 108,110 Q114,50 120,0 Z"},svg);
+      // Babylon's walls, schematically, around the city stops
+      el("path",{class:"land",d:"M520,140 Q560,104 660,100 L800,116 Q856,140 852,230 Q856,340 800,420 Q720,470 620,458 Q540,448 516,380 Q500,260 520,140 Z"},svg);
+      // Euphrates through the city, Tigris to the east
+      el("path",{class:"hill",d:"M612,96 Q596,200 606,300 Q614,380 600,462"},svg);
+      el("path",{class:"hill",d:"M806,60 Q792,150 800,240 Q806,330 824,430"},svg);
+      hills([[240,140],[360,420],[240,440],[420,180],[150,120]]);
+      label(150,84,"JUDAH","region");
+      label(370,300,"the desert road","sea-label");
+      label(688,84,"BABYLON","region");
+      label(560,492,"the Euphrates","sea-label");
+      label(852,330,"the Tigris","sea-label");
+      label(42,300,"the Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="ruth"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Judah in the west, Moab plateau in the east
+      el("path",{class:"land",d:"M150,0 L900,0 L900,520 L110,520 Q124,400 132,280 Q140,140 150,0 Z"},svg);
+      // Dead Sea and the Jordan above it
+      el("ellipse",{class:"sea",cx:485,cy:215,rx:42,ry:110},svg);
+      el("path",{class:"hill",d:"M485,0 Q480,50 485,105"},svg);
+      hills([[300,90],[620,120],[760,220],[640,450],[300,470]]);
+      label(300,52,"JUDAH","region");
+      label(730,110,"MOAB","region");
+      label(485,212,"DEAD","region");
+      label(485,238,"SEA","region");
+      label(66,300,"the Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="ezra"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Judah in the west, desert, Babylonia in the east
+      el("path",{class:"land",d:"M120,0 L900,0 L900,520 L70,520 Q86,430 92,340 Q98,220 108,110 Q114,50 120,0 Z"},svg);
+      // Babylon's walls, schematically
+      el("path",{class:"land",d:"M712,300 Q740,262 812,264 Q864,272 866,340 Q868,420 812,452 Q748,466 718,424 Q700,360 712,300 Z"},svg);
+      // Euphrates
+      el("path",{class:"hill",d:"M700,60 Q660,160 690,260 Q706,330 700,430"},svg);
+      hills([[240,140],[400,300],[300,470],[520,420],[180,90]]);
+      label(170,84,"JUDAH","region");
+      label(430,300,"the desert road","sea-label");
+      label(790,236,"BABYLONIA","region");
+      label(42,300,"the Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="nehemiah"){
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Judah in the west, desert, Persia in the east
+      el("path",{class:"land",d:"M120,0 L900,0 L900,520 L70,520 Q86,430 92,340 Q98,220 108,110 Q114,50 120,0 Z"},svg);
+      // Jerusalem's wall, schematically, around the city stops
+      el("rect",{x:70,y:90,width:300,height:400,rx:42,class:"land"},svg);
+      el("path",{class:"hill",d:"M70,240 L370,240"},svg);
+      // rivers of Mesopotamia
+      el("path",{class:"hill",d:"M640,40 Q620,160 650,300 Q664,390 650,490"},svg);
+      el("path",{class:"hill",d:"M800,40 Q786,140 798,240 Q806,340 826,450"},svg);
+      hills([[480,320],[520,440],[220,140],[240,340]]);
+      label(220,66,"JERUSALEM WALLS","region");
+      label(500,400,"the desert road","sea-label");
+      label(790,110,"PERSIA","region");
+      label(42,300,"the Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    } else if(kind==="joseph"){
+    el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+    // Canaan in the north-east, Egypt to the south-west, sea along the west
+    el("path",{class:"land",d:"M300,0 L900,0 L900,520 L60,520 Q90,430 120,350 Q160,250 210,170 Q250,90 300,0 Z"},svg);
+    // the Nile through Egypt
+    el("path",{class:"hill",d:"M300,520 Q320,440 300,370 Q285,300 320,230 Q345,180 330,130"},svg);
+    el("path",{class:"hill",d:"M330,130 Q280,90 230,70"},svg);
+    hills([[760,330],[820,160],[640,120],[180,470],[760,450]]);
+    label(800,380,"CANAAN","region");
+    label(145,300,"EGYPT","region");
+    label(560,180,"GOSHEN","region");
+    label(250,470,"the Nile","sea-label");
+    label(70,250,"the Sea","sea-label");
+    el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+    label(870,70,"N","place-modern");
+  } else if(kind==="elisha"){
+    el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+    // Israel and Judah, Aram to the north-east, sea to the west
+    el("path",{class:"land",d:"M240,0 L900,0 L900,520 L140,520 Q170,450 205,390 Q240,320 245,240 Q248,150 240,0 Z"},svg);
+    // Dead Sea and the Jordan
+    el("ellipse",{class:"sea",cx:600,cy:470,rx:30,ry:52},svg);
+    el("path",{class:"hill",d:"M560,60 Q590,160 600,260 Q605,350 600,420"},svg);
+    hills([[360,90],[760,220],[340,470],[780,380],[300,300]]);
+    label(300,60,"ISRAEL","region");
+    label(800,170,"ARAM","region");
+    label(380,500,"JUDAH","region");
+    label(655,330,"the Jordan","sea-label");
+    label(110,260,"the Sea","sea-label");
+    el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+    label(870,70,"N","place-modern");
+  } else if(kind==="jeremiah"){
+    el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+    // Judah in the north-east, Egypt to the south-west, sea along the west
+    el("path",{class:"land",d:"M320,0 L900,0 L900,520 L40,520 Q70,420 110,330 Q160,220 230,130 Q280,60 320,0 Z"},svg);
+    // Jerusalem's walls, schematically, around the city stops
+    el("rect",{x:255,y:150,width:410,height:340,rx:42,class:"land"},svg);
+    // the Nile delta hint by Tahpanhes
+    el("path",{class:"hill",d:"M90,520 Q110,470 105,430 Q120,390 90,350"},svg);
+    hills([[780,300],[820,120],[200,180],[760,450]]);
+    label(460,132,"JERUSALEM","region");
+    label(800,60,"JUDAH","region");
+    label(120,300,"EGYPT","region");
+    label(60,180,"the Sea","sea-label");
+    el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+    label(870,70,"N","place-modern");
+  } else if(kind==="jacob"){
+    el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+    // Canaan centre, Aram to the north-east, Egypt to the south-west, sea west
+    el("path",{class:"land",d:"M300,0 L900,0 L900,520 L60,520 Q95,435 130,350 Q175,245 225,160 Q260,80 300,0 Z"},svg);
+    // the Jordan and the Jabbok
+    el("path",{class:"hill",d:"M555,120 Q575,200 580,290 Q582,350 565,405"},svg);
+    el("path",{class:"hill",d:"M700,215 Q650,240 600,255"},svg);
+    // the Nile hint by Goshen
+    el("path",{class:"hill",d:"M95,520 Q115,470 105,425 Q120,385 95,345"},svg);
+    hills([[380,140],[700,360],[330,470],[800,300],[300,260]]);
+    label(800,150,"ARAM","region");
+    label(360,210,"CANAAN","region");
+    label(120,300,"EGYPT","region");
+    label(610,380,"the Jordan","sea-label");
+    label(62,200,"the Sea","sea-label");
+    el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+    label(870,70,"N","place-modern");
+  } else if(kind==="joshua"){
+    el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+    // Canaan north, wilderness south, Moab east of the Jordan, sea west
+    el("path",{class:"land",d:"M255,0 L900,0 L900,520 L110,520 Q150,440 195,365 Q240,280 248,190 Q252,95 255,0 Z"},svg);
+    // Dead Sea and the Jordan
+    el("ellipse",{class:"sea",cx:600,cy:385,rx:28,ry:62},svg);
+    el("path",{class:"hill",d:"M560,60 Q585,150 592,240 Q596,300 600,325"},svg);
+    hills([[360,120],[780,200],[330,455],[790,420],[300,300]]);
+    label(350,60,"CANAAN","region");
+    label(790,300,"MOAB","region");
+    label(430,500,"the wilderness","sea-label");
+    label(648,180,"the Jordan","sea-label");
+    label(105,240,"the Sea","sea-label");
+    el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+    label(870,70,"N","place-modern");
+  } else { // rome
+      el("rect",{x:0,y:0,width:900,height:520,class:"sea"},svg);
+      // Italy
+      el("path",{class:"land",d:"M28,0 L300,0 L272,44 L228,104 L222,168 L232,214 L198,232 L172,182 L138,128 L96,100 L54,58 L28,34 Z"},svg);
+      // Sicily
+      el("path",{class:"land",d:"M84,238 L196,226 L206,262 L150,282 L92,272 Z"},svg);
+      // Malta
+      el("ellipse",{class:"land",cx:140,cy:320,rx:26,ry:13},svg);
+      // Greece
+      el("path",{class:"land",d:"M372,0 L584,0 L556,84 L522,176 L496,238 L468,196 L438,108 L404,52 Z"},svg);
+      // Crete
+      el("path",{class:"land",d:"M420,344 Q502,326 586,336 Q600,346 578,356 Q492,366 432,358 Q414,352 420,344 Z"},svg);
+      // Asia Minor
+      el("path",{class:"land",d:"M584,96 L900,60 L900,318 L826,344 L716,306 L626,262 L588,182 Z"},svg);
+      // Levant
+      el("path",{class:"land",d:"M806,318 L900,306 L900,520 L820,520 L802,428 Z"},svg);
+      // Cyprus
+      el("path",{class:"land",d:"M648,352 Q700,332 756,338 Q772,346 752,360 Q694,374 658,366 Q642,360 648,352 Z"},svg);
+      hills([[720,170],[790,150],[660,210],[470,90],[150,60]]);
+      label(248,30,"ITALY","region");
+      label(108,258,"SICILY","region");
+      label(478,60,"GREECE","region");
+      label(402,400,"CRETE","region");
+      label(742,110,"ASIA MINOR","region");
+      label(850,408,"JUDEA","region");
+      label(420,452,"the Mediterranean Sea","sea-label");
+      el("path",{d:"M862,52 L870,28 L878,52 L870,44 Z",fill:"var(--muted)",opacity:.8},svg);
+      label(870,70,"N","place-modern");
+    }
+  }
+
+  // ---- state ----
+  var journey = JOURNEYS[0], PLACES = journey.places, STOPS = journey.stops;
+  var current = 0, playing=false, timer=null, animFrame=null;
+  var segments=[], markers={}, chipEls=[], traveler=null, pulse=null;
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var card=document.getElementById("stopCard"),
+      whereLabel=document.getElementById("whereLabel"),
+      countLabel=document.getElementById("countLabel"),
+      bar=document.getElementById("progressBar"),
+      prevBtn=document.getElementById("prevBtn"),
+      nextBtn=document.getElementById("nextBtn"),
+      playBtn=document.getElementById("playBtn"),
+      endPanel=document.getElementById("endPanel"),
+      chipsEl=document.getElementById("chips");
+
+  function totalKm(){ var t=0; STOPS.forEach(function(s){t+=s.dist;}); return t; }
+  function cumulativeKm(idx){ var t=0; for(var j=1;j<=idx;j++) t+=STOPS[j].dist; return t; }
+  function fmtKm(n){ return "≈"+n.toLocaleString("en-GB")+" km"; }
+
+  // ---- picker: walker first, then chapter if there are several ----
+  var pickerEl=document.getElementById("picker");
+  var chapterBlockEl=document.getElementById("chapterBlock");
+  var walkerEl=document.getElementById("walkerPicker");
+  var walkerBtns=[];
+  var eraTicks=[];
+  function eraOf(slug){
+    var currentEra=WALKER_ERAS[0].era;
+    for(var i=0;i<WALKERS.length;i++){
+      for(var j=0;j<WALKER_ERAS.length;j++){
+        if(WALKER_ERAS[j].first===WALKERS[i].slug) currentEra=WALKER_ERAS[j].era;
+      }
+      if(WALKERS[i].slug===slug) return currentEra;
+    }
+    return currentEra;
+  }
+  WALKERS.forEach(function(w,wi){
+    WALKER_ERAS.forEach(function(e){
+      if(e.first!==w.slug) return;
+      var tick=document.createElement("div");
+      tick.className="era-tick"; tick.setAttribute("aria-hidden","true");
+      tick.innerHTML="<i></i><span>"+e.label+"</span>";
+      walkerEl.appendChild(tick);
+      eraTicks.push({era:e.era, el:tick});
+    });
+    var role=WALKER_ROLES[w.slug]||"";
+    var initials=w.name.indexOf("&")>-1
+      ? w.name.split("&").map(function(part){ return part.trim().charAt(0); }).join("\u00b7")
+      : w.name.charAt(0);
+    var b=document.createElement("button");
+    b.type="button"; b.className="wcard"; b.setAttribute("aria-pressed","false");
+    b.setAttribute("aria-label","Walk with "+w.name+" \u2014 "+w.meta);
+    b.title="Walk with "+w.name+" \u2014 "+w.meta;
+    b.style.setProperty("--mono", MONO_COLOURS[wi%MONO_COLOURS.length]);
+    b.innerHTML='<span class="wcheck" aria-hidden="true">\u2713</span>'+
+      '<span class="mono'+(initials.length>1?" multi":"")+'" aria-hidden="true">'+initials+'</span>'+
+      '<span class="wname">'+w.name+'</span>'+
+      '<span class="wrole">'+role+'</span>';
+    b.addEventListener("click",function(){
+      if(journey.walkerSlug!==w.slug){
+        for(var i=0;i<JOURNEYS.length;i++){
+          if(JOURNEYS[i].walkerSlug===w.slug){ selectJourney(i,0,true); break; }
+        }
+      }
+    });
+    walkerEl.appendChild(b);
+    walkerBtns.push({slug:w.slug, name:w.name, group:w.group, role:role, era:eraOf(w.slug), btn:b});
+  });
+
+  /* ---- walker filter: All / Old / New Testament + name search ---- */
+  var activeFilter="all", searchQuery="";
+  var countEl=document.getElementById("walkerCount");
+  var emptyEl=document.getElementById("walkerEmpty");
+  var searchEl=document.getElementById("walkerSearch");
+  var clearEl=document.getElementById("walkerSearchClear");
+  var segmentBtns=Array.prototype.slice.call(
+    document.querySelectorAll("#view-walk .segmented button"));
+  function scrollSelectedIntoRail(smooth){
+    var sel=null;
+    walkerBtns.forEach(function(wb){
+      if(wb.btn.getAttribute("aria-pressed")==="true") sel=wb;
+    });
+    if(!sel || sel.btn.classList.contains("hide") || !walkerEl.clientWidth) return;
+    var left=sel.btn.offsetLeft-(walkerEl.clientWidth-sel.btn.offsetWidth)/2;
+    walkerEl.scrollTo({left:Math.max(0,left), behavior:(smooth&&!reduced)?"smooth":"auto"});
+  }
+  function applyWalkerFilter(animate){
+    var q=searchQuery.trim().toLowerCase(), shown=0, eraShown={};
+    walkerBtns.forEach(function(wb){
+      var match=(activeFilter==="all"||wb.group===activeFilter) &&
+        (!q || wb.name.toLowerCase().indexOf(q)>-1 || wb.role.toLowerCase().indexOf(q)>-1);
+      wb.btn.classList.toggle("hide",!match);
+      if(match){
+        shown++; eraShown[wb.era]=true;
+        wb.btn.classList.remove("pop");
+        if(animate){
+          void wb.btn.offsetWidth;
+          wb.btn.style.animationDelay=Math.min(shown*18,160)+"ms";
+          wb.btn.classList.add("pop");
+        }
+      }
+    });
+    eraTicks.forEach(function(t){ t.el.classList.toggle("hide",!eraShown[t.era]); });
+    countEl.textContent=shown===1 ? "1 walk" : shown+" walks";
+    emptyEl.hidden=shown!==0;
+    clearEl.hidden=!q;
+  }
+  segmentBtns.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      activeFilter=btn.getAttribute("data-filter");
+      segmentBtns.forEach(function(b){
+        b.setAttribute("aria-pressed", b===btn?"true":"false");
+      });
+      applyWalkerFilter(true);
+      if(activeFilter==="all") scrollSelectedIntoRail(true);
+      else walkerEl.scrollTo({left:0, behavior:reduced?"auto":"smooth"});
+    });
+  });
+  searchEl.addEventListener("input",function(){
+    searchQuery=searchEl.value;
+    applyWalkerFilter(true);
+    walkerEl.scrollTo({left:0, behavior:"auto"});
+  });
+  function clearWalkerSearch(refocus){
+    searchEl.value=""; searchQuery="";
+    applyWalkerFilter(true);
+    if(refocus) searchEl.focus();
+  }
+  clearEl.addEventListener("click",function(){ clearWalkerSearch(true); });
+  document.getElementById("walkerEmptyClear").addEventListener("click",function(){
+    clearWalkerSearch(true);
+  });
+  applyWalkerFilter();
+  /* bring the selected walker into view the first time the rail is seen
+     (the walk view starts hidden behind the home view) */
+  if(window.IntersectionObserver){
+    var railObserver=new IntersectionObserver(function(entries){
+      if(entries[0].isIntersecting){
+        scrollSelectedIntoRail(false);
+        railObserver.disconnect();
+      }
+    },{threshold:.35});
+    railObserver.observe(walkerEl);
+  }
+  function buildChapterPicker(){
+    pickerEl.innerHTML="";
+    var chapters=JOURNEYS.filter(function(j){ return j.walkerSlug===journey.walkerSlug; });
+    pickerEl.classList.toggle("hidden", chapters.length<2);
+    chapterBlockEl.classList.toggle("hidden", chapters.length<2);
+    chapters.forEach(function(j){
+      var idx=JOURNEYS.indexOf(j);
+      var b=document.createElement("button");
+      b.type="button"; b.className="jcard";
+      b.setAttribute("aria-pressed", j.id===journey.id?"true":"false");
+      b.innerHTML='<span class="jnum">'+j.tab+'</span><span class="jtitle">'+j.tabTitle+'</span>'+
+        '<span class="jmeta">'+j.tabMeta+' · '+j.stops.length+' stops</span>';
+      b.addEventListener("click",function(){
+        if(journey.id!==j.id) selectJourney(idx,0,true);
+      });
+      pickerEl.appendChild(b);
+    });
+  }
+
+  function buildMap(){
+    while(svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.setAttribute("viewBox", journey.viewBox);
+    svg.setAttribute("class","map"+(journey.id!==1?" compact":""));
+    svg.setAttribute("aria-label", journey.aria);
+    drawLand(journey.land);
+    var segGroup = el("g",{},svg);
+    segments=[];
+    for(var i=1;i<STOPS.length;i++){
+      if(STOPS[i].noLine) continue;
+      var a=PLACES[STOPS[i-1].place], b=PLACES[STOPS[i].place];
+      var mx=(a.x+b.x)/2, my=(a.y+b.y)/2;
+      var dx=b.x-a.x, dy=b.y-a.y, len=Math.sqrt(dx*dx+dy*dy)||1;
+      var bend = STOPS[i].again ? -26 : 22;
+      if(len>260) bend = STOPS[i].again ? -44 : 40;
+      if(len<70) bend = STOPS[i].again ? -12 : 10;
+      var cx=mx+(-dy/len)*bend, cy=my+(dx/len)*bend;
+      var p=el("path",{class:"seg"+(STOPS[i].again?" ret":""),
+        d:"M"+a.x+","+a.y+" Q"+cx.toFixed(1)+","+cy.toFixed(1)+" "+b.x+","+b.y},segGroup);
+      segments.push({path:p, stopIdx:i, dashed:STOPS[i].leg==="dash", ret:!!STOPS[i].again});
+    }
+    var first=PLACES[STOPS[0].place];
+    traveler=el("circle",{class:"traveler",r:9,cx:first.x,cy:first.y,style:"display:none"},svg);
+    pulse=el("circle",{class:"pulse",r:14,cx:first.x,cy:first.y},svg);
+    var markerGroup=el("g",{},svg);
+    var firstStopOf={};
+    STOPS.forEach(function(s,idx){ if(!(s.place in firstStopOf)) firstStopOf[s.place]=idx; });
+    markers={};
+    Object.keys(PLACES).forEach(function(key){
+      var pl=PLACES[key];
+      var g=el("g",{class:"marker"+(pl.unknown?" unknown":""),tabindex:"0",role:"button","aria-label":"Go to "+pl.name},markerGroup);
+      el("circle",{class:"hit",r:(journey.id!==1?26:36),cx:pl.x,cy:pl.y},g);
+      el("circle",{class:"dot",r:14,cx:pl.x,cy:pl.y},g);
+      var num=el("text",{class:"num",x:pl.x,y:pl.y+5},g);
+      num.textContent=pl.unknown?"?":String(firstStopOf[key]+1);
+      var nm=el("text",{class:"place-name",x:pl.x+pl.lx,y:pl.y+pl.ly,"text-anchor":pl.anchor},g);
+      nm.textContent=pl.name;
+      var md=el("text",{class:"place-modern",x:pl.x+pl.lx,y:pl.y+pl.ly+19,"text-anchor":pl.anchor},g);
+      md.textContent=pl.modern;
+      function jump(){
+        var target=firstStopOf[key];
+        for(var j=current+1;j<STOPS.length;j++){ if(STOPS[j].place===key){ target=j; break; } }
+        stopPlaying(); goTo(target, target===current+1);
+      }
+      g.addEventListener("click",jump);
+      g.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); jump(); } });
+      markers[key]=g;
+    });
+  }
+
+  function buildChips(){
+    chipsEl.innerHTML="";
+    chipEls=STOPS.map(function(s,idx){
+      var b=document.createElement("button");
+      b.type="button"; b.className="chip";
+      b.innerHTML='<span class="n">'+(idx+1)+'</span>'+s.title.replace(", again","")+((s.again&&/, again/.test(s.title))?' <span class="again">again</span>':"");
+      b.addEventListener("click",function(){ stopPlaying(); goTo(idx, idx===current+1); });
+      chipsEl.appendChild(b);
+      return b;
+    });
+  }
+
+  function buildEnd(){
+    var stats=journey.endStats.map(function(st){
+      var big=st[0]==="{km}"?(journey.distUnit==="m"?"≈"+totalKm().toLocaleString("en-GB")+" m":fmtKm(totalKm())):st[0];
+      return '<div class="cell"><div class="big">'+big+'</div><div class="lbl">'+st[1]+'</div></div>';
+    }).join("");
+    endPanel.innerHTML=
+      '<div class="seed" aria-hidden="true">🌱</div>'+
+      '<h2>'+journey.endTitle+'</h2><p>'+journey.endBody+'</p>'+
+      '<div class="stats">'+stats+'</div>'+
+      '<div class="actions">'+
+        '<button class="primary" id="restartBtn" type="button" style="flex:none">↺&nbsp; Walk it again</button>'+
+        '<button id="copyBtn" type="button">Copy a share line</button>'+
+      '</div>'+
+      '<p class="share-line" id="shareLine">'+journey.share+'</p>'+
+      '<p class="copied" id="copiedMsg" role="status"></p>';
+  }
+
+  function renderCard(s, idx){
+    var from = idx===0 ? "Journey begins" :
+      (s.distLabel || ("≈"+s.dist+(journey.distUnit==="m"?" m from ":" km from ")+STOPS[idx-1].title.replace(", again","")+(journey.distUnit==="m"?" · schematic":" · straight-line")));
+    card.innerHTML =
+      '<div class="stop-top"><span class="badge '+s.badge[0]+'">'+s.badge[1]+'</span></div>'+
+      '<h2>'+s.title+'</h2>'+
+      '<p class="modern">'+s.sub+'</p>'+
+      '<div class="meta">'+
+        '<div><span>Scripture</span><strong>'+s.ref+'</strong></div>'+
+        '<div><span>When</span><strong>'+s.date+'</strong></div>'+
+        '<div><span>Distance</span><strong>'+from+'</strong></div>'+
+      '</div>'+
+      '<div class="qa"><h4>'+(journey.whyLabel||"Why he came here")+'</h4><p>'+s.why+'</p></div>'+
+      '<div class="qa"><h4>What happened</h4><p>'+s.what+'</p></div>'+
+      '<div class="qa wrote"><h4>'+(journey.wroteLabel||"What he wrote")+'</h4><p>'+s.wrote+'</p></div>'+
+      '<div class="context"><strong>The place itself.</strong> '+s.context+'</div>'+
+      '<div class="card-nav">'+
+        '<button type="button" id="cardPrev" '+(idx===0?"disabled":"")+'>← Previous stop</button>'+
+        '<button type="button" id="cardNext" '+(idx===STOPS.length-1?"disabled":"")+'>'+
+          (idx===STOPS.length-2 ? journey.finalStep : "Next stop →")+'</button>'+
+      '</div>';
+    var cp=document.getElementById("cardPrev"), cn=document.getElementById("cardNext");
+    if(cp) cp.addEventListener("click",function(){ stopPlaying(); goTo(current-1,false); });
+    if(cn) cn.addEventListener("click",function(){ stopPlaying(); goTo(current+1,true); });
+  }
+
+  function paintSegments(animateIdx){
+    segments.forEach(function(seg){
+      var stopIdx=seg.stopIdx, p=seg.path;
+      p.style.transition="none";
+      if(stopIdx<=current){
+        p.classList.remove("faint"); p.style.opacity="1";
+        if(animateIdx===stopIdx && !reduced){
+          var L=p.getTotalLength();
+          p.style.strokeDasharray=L; p.style.strokeDashoffset=L;
+          void p.getBoundingClientRect();
+          p.style.transition="stroke-dashoffset 1.15s ease";
+          p.style.strokeDashoffset="0";
+          (function(pp,dd){ setTimeout(function(){ pp.style.transition="none"; pp.style.strokeDasharray=dd?"8 8":"none"; pp.style.strokeDashoffset="0"; },1200); })(p,seg.dashed);
+          animateTraveler(p);
+        } else {
+          p.style.strokeDasharray=seg.dashed?"8 8":"none";
+          p.style.strokeDashoffset="0";
+        }
+      } else {
+        p.classList.add("faint"); p.style.opacity="";
+        p.style.strokeDasharray=seg.dashed?"8 8":"none";
+        p.style.strokeDashoffset="0";
+      }
+    });
+  }
+  function animateTraveler(path){
+    if(reduced || !traveler) return;
+    if(animFrame) cancelAnimationFrame(animFrame);
+    var L=path.getTotalLength(), start=null, dur=1150;
+    traveler.style.display="";
+    function step(ts){
+      if(!start) start=ts;
+      var t=Math.min(1,(ts-start)/dur);
+      var pt=path.getPointAtLength(L*t);
+      traveler.setAttribute("cx",pt.x); traveler.setAttribute("cy",pt.y);
+      if(t<1) animFrame=requestAnimationFrame(step);
+      else traveler.style.display="none";
+    }
+    animFrame=requestAnimationFrame(step);
+  }
+
+  function goTo(idx, animate){
+    idx=Math.max(0,Math.min(STOPS.length-1,idx));
+    current=idx;
+    var s=STOPS[idx], pl=PLACES[s.place];
+    whereLabel.textContent=s.title;
+    countLabel.textContent="Stop "+(idx+1)+" of "+STOPS.length;
+    bar.style.width=(idx/(STOPS.length-1)*100)+"%";
+    prevBtn.disabled = idx===0;
+    nextBtn.disabled = idx===STOPS.length-1;
+    nextBtn.textContent = idx===STOPS.length-2 ? journey.finalStep : "Next →";
+    document.getElementById("costKm").textContent = cumulativeKm(idx).toLocaleString("en-GB");
+    document.getElementById("costChurches").textContent = s.churches;
+    document.getElementById("costHard").textContent = s.hard;
+    document.getElementById("costLine").textContent = s.cost;
+    if(pulse){ pulse.setAttribute("cx",pl.x); pulse.setAttribute("cy",pl.y); }
+    Object.keys(markers).forEach(function(key){
+      var visited=false;
+      for(var j=0;j<=idx;j++) if(STOPS[j].place===key) visited=true;
+      markers[key].classList.toggle("visited", visited && s.place!==key);
+      markers[key].classList.toggle("current", s.place===key);
+    });
+    chipEls.forEach(function(c,j){
+      c.classList.toggle("visited", j<idx);
+      c.classList.toggle("current", j===idx);
+    });
+    paintSegments(animate?idx:-1);
+    renderCard(s, idx);
+    endPanel.classList.toggle("show", idx===STOPS.length-1);
+    try{ history.replaceState(null,"","#"+journey.walkerSlug+"-j"+journey.id+"-stop-"+(idx+1)+"-"+s.place); }catch(e){}
+    if(idx===STOPS.length-1) stopPlaying();
+  }
+
+  function selectJourney(idx, stopIdx, scroll){
+    stopPlaying();
+    journey=JOURNEYS[idx]; PLACES=journey.places; STOPS=journey.stops;
+    walkerBtns.forEach(function(wb){
+      wb.btn.setAttribute("aria-pressed", wb.slug===journey.walkerSlug?"true":"false");
+    });
+    scrollSelectedIntoRail(true);
+    buildChapterPicker();
+    document.getElementById("walkerTitle").innerHTML=
+      "Walk with <em>"+journey.walker+"</em> — "+
+      (journey.walkerSlug==="paul" ? journey.tab+" · "+journey.tabTitle : journey.tabTitle);
+    document.getElementById("chapterTitle").textContent=
+      journey.chapterTitle || "Paul’s four journeys, one road";
+    document.getElementById("chapterSub").textContent=
+      journey.chapterTitle
+        ? "One chapter, walked slowly. Its map, stops and cost tally are below."
+        : "Choose a chapter and walk it slowly. Each journey keeps its own map, stops and cost tally.";
+    document.getElementById("lede").textContent=journey.lede;
+    document.getElementById("facts").textContent=journey.facts.map(function(f){
+      return f[0]+f[1];
+    }).join(" · ");
+    document.getElementById("mapTitle").textContent=journey.mapTitle;
+    document.getElementById("mapSub").textContent=journey.mapSub;
+    document.getElementById("legendRet").textContent=journey.legendRet;
+    document.getElementById("timelineText").textContent=journey.timelineText;
+    document.getElementById("costNote").textContent=journey.costNote;
+    document.getElementById("churchLabel").textContent=journey.churchLabel;
+    document.getElementById("hardLabel").textContent=journey.hardLabel||"hardships named";
+    document.getElementById("costTitle").textContent=journey.costTitle||"What it cost, so far";
+    document.getElementById("kmLabel").textContent=journey.kmLabel||"km travelled*";
+    document.getElementById("footerJourney").textContent=
+      "mustard. · walk with "+journey.walker+" — "+journey.tabTitle.toLowerCase()+(journey.distUnit==="m"?" · *schematic metres, approximate":" · *straight-line, approximate");
+    var lp=document.getElementById("letterPanel");
+    lp.innerHTML="<h3>"+journey.letterTitle+"</h3>"+
+      journey.letterParas.map(function(p){ return "<p>"+p+"</p>"; }).join("");
+    buildMap();
+    buildChips();
+    buildEnd();
+    goTo(stopIdx||0,false);
+    if(scroll){
+      document.querySelector("#view-walk .walk-intro").scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+    }
+  }
+
+  function stopPlaying(){
+    playing=false;
+    if(timer){ clearInterval(timer); timer=null; }
+    playBtn.innerHTML="▶&nbsp; Walk it";
+    playBtn.setAttribute("aria-pressed","false");
+  }
+  function startPlaying(){
+    if(current>=STOPS.length-1) goTo(0,false);
+    playing=true;
+    playBtn.innerHTML="❚❚&nbsp; Pause";
+    playBtn.setAttribute("aria-pressed","true");
+    timer=setInterval(function(){
+      if(current>=STOPS.length-1){ stopPlaying(); return; }
+      goTo(current+1,true);
+    }, 4600);
+  }
+  playBtn.addEventListener("click",function(){ playing?stopPlaying():startPlaying(); });
+  prevBtn.addEventListener("click",function(){ stopPlaying(); goTo(current-1,false); });
+  nextBtn.addEventListener("click",function(){ stopPlaying(); goTo(current+1,true); });
+  document.addEventListener("keydown",function(e){
+    if(document.getElementById("view-walk").hidden) return;
+    var t=e.target;
+    if(t && (t.tagName==="INPUT" || t.tagName==="TEXTAREA" || t.isContentEditable)) return;
+    if(e.key==="ArrowRight"){ stopPlaying(); goTo(current+1,true); }
+    if(e.key==="ArrowLeft"){ stopPlaying(); goTo(current-1,false); }
+  });
+  endPanel.addEventListener("click",function(e){
+    var t=e.target;
+    if(t.id==="restartBtn"){
+      goTo(0,false);
+      document.querySelector("#view-walk .journey").scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+    } else if(t.id==="copyBtn"){
+      var text=document.getElementById("shareLine").textContent.trim();
+      var msg=document.getElementById("copiedMsg");
+      function done(){ msg.textContent="Copied — share the walk with someone."; }
+      function fallback(){
+        var ta=document.createElement("textarea");
+        ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand("copy"); done(); }
+        catch(err){ msg.textContent="Copy the line above to share it."; }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done,fallback);
+      } else fallback();
+    }
+  });
+
+  // initial journey/stop from hash, e.g. #j2-stop-9-philippi (legacy #stop-8-lystra = journey 1)
+  var startJourney=0, startStop=0, hash=location.hash||"";
+  var mw=hash.match(/^#(?:\/seeds\/walk-with-them\/)?([a-z][a-z-]*)-j(\d+)-stop-(\d+)-/);
+  var m=hash.match(/^#j(\d)-stop-(\d+)-/);
+  if(mw){
+    var jid=parseInt(mw[2],10), sn2=parseInt(mw[3],10)-1;
+    for(var wi=0;wi<JOURNEYS.length;wi++){
+      if(JOURNEYS[wi].id===jid && JOURNEYS[wi].walkerSlug===mw[1]){
+        startJourney=wi;
+        if(sn2>=0&&sn2<JOURNEYS[wi].stops.length) startStop=sn2;
+      }
+    }
+  } else if(m){
+    var jn=parseInt(m[1],10)-1, sn=parseInt(m[2],10)-1;
+    if(jn>=0&&jn<JOURNEYS.length){ startJourney=jn;
+      if(sn>=0&&sn<JOURNEYS[jn].stops.length) startStop=sn; }
+  } else {
+    var m2=hash.match(/^#stop-(\d+)-/);
+    if(m2){ var n=parseInt(m2[1],10)-1; if(n>=0&&n<JOURNEYS[0].stops.length) startStop=n; }
+  }
+  selectJourney(startJourney,startStop,false);
+})();
+</script>

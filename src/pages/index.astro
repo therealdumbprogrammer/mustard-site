@@ -6,7 +6,9 @@ const home = await getEntry('pages', 'home');
 const seeds = (await getCollection('seeds'))
   .filter((s) => s.data.status !== 'draft')
   .sort((a, b) => a.data.order - b.data.order);
-const featured = seeds.find((s) => s.data.featured) ?? seeds[0];
+const featured = seeds.filter((s) => s.data.featured && s.data.status === 'live');
+const seed01 = featured.find((s) => s.id === 'is-it-in-the-bible') ?? featured[0];
+const seed02 = featured.find((s) => s.id === 'walk-with-them');
 ---
 <BaseLayout title="mustard. — planted in His Word, grown for His glory" description={home.data.description}>
 <!-- ============ HERO ============ -->
@@ -135,46 +137,85 @@ const featured = seeds.find((s) => s.data.featured) ?? seeds[0];
     <div class="wrap">
       <p class="eyebrow reveal">the garden</p>
       <h2 class="reveal">come and see <span class="serif">what&rsquo;s growing here.</span></h2>
-      <p class="lede reveal">Welcome in. Take your time — this little garden is being prepared for you, one seed at a time.</p>
+      <p class="lede reveal">Welcome in. Take your time — two seeds are growing here now: one to guess and check, one to walk slowly. Explore Scripture, one small seed at a time.</p>
 
-      <div class="featured">
-        <a class="packet reveal" href={`/seeds/${featured.id}/`} aria-label={`${featured.data.title} — start guessing`}>
-          <span class="packet-inner">
-            <span class="p-brand">mustard.</span>
-            <svg viewBox="0 0 120 110" aria-hidden="true">
-              <circle cx="60" cy="34" r="26" fill="#5d8260"/>
-              <circle cx="40" cy="46" r="17" fill="#6f9a6a"/>
-              <circle cx="81" cy="45" r="18" fill="#6f9a6a"/>
-              <g fill="#fbf6e9"><circle cx="48" cy="28" r="3.4"/><circle cx="68" cy="22" r="3.8"/><circle cx="76" cy="42" r="3.2"/><circle cx="56" cy="46" r="3"/></g>
-              <path d="M60 92 C 58 76, 62 64, 60 52" fill="none" stroke="#4a380e" stroke-width="5" stroke-linecap="round"/>
-              <ellipse cx="60" cy="97" rx="34" ry="8" fill="#4a380e" opacity=".28"/>
-            </svg>
-            <span class="p-title">is it actually in the Bible?</span>
-            <span class="p-sub">45 familiar claims</span>
-            <span class="p-foot">guess · check · grow</span>
-          </span>
-        </a>
-
-        <div class="featured-copy reveal">
-          <h3>Is it actually <span class="serif">in the Bible?</span></h3>
-          <p>{featured.data.oneLiner}</p>
-          <span class="status-pill"><i aria-hidden="true"></i>now growing</span>
-          <p class="packet-note"><a class="start-guessing" href={`/seeds/${featured.id}/`}>Start guessing →</a></p>
+      <div class="featured two">
+        <div class="seed-feature">
+          <a class="packet reveal" href={`/seeds/${seed01.id}/`} aria-label="Seed 01 — Is it actually in the Bible? Start guessing.">
+            <span class="packet-inner">
+              <span class="p-brand">mustard. · seed 01</span>
+              <svg viewBox="0 0 120 110" aria-hidden="true">
+                <circle cx="60" cy="34" r="26" fill="#5d8260"/>
+                <circle cx="40" cy="46" r="17" fill="#6f9a6a"/>
+                <circle cx="81" cy="45" r="18" fill="#6f9a6a"/>
+                <g fill="#fbf6e9"><circle cx="48" cy="28" r="3.4"/><circle cx="68" cy="22" r="3.8"/><circle cx="76" cy="42" r="3.2"/><circle cx="56" cy="46" r="3"/></g>
+                <path d="M60 92 C 58 76, 62 64, 60 52" fill="none" stroke="#4a380e" stroke-width="5" stroke-linecap="round"/>
+                <ellipse cx="60" cy="97" rx="34" ry="8" fill="#4a380e" opacity=".28"/>
+              </svg>
+              <span class="p-title long">is it actually<br />in the Bible?</span>
+              <span class="p-sub">45 familiar claims</span>
+              <span class="p-foot">guess · reveal · check</span>
+            </span>
+          </a>
+          <div class="featured-copy reveal">
+            <h3>Is it actually <span class="serif">in the Bible?</span></h3>
+            <p>Guess whether a familiar claim is really in the Bible — then see what Scripture actually says. Forty-five claims, one small seed at a time.</p>
+            <span class="status-pill"><i aria-hidden="true"></i>seed 01 · now growing</span>
+            <div><a class="seed-cta" href={`/seeds/${seed01.id}/`}>Start guessing <span aria-hidden="true">→</span></a></div>
+          </div>
         </div>
+
+        {seed02 && (
+        <div class="seed-feature">
+          <a class="packet green reveal" href={`/seeds/${seed02.id}/`} aria-label="Seed 02 — Walk with them, slowly. Twenty-five walks through Scripture. Start walking.">
+            <span class="packet-inner">
+              <span class="p-brand">mustard. · seed 02</span>
+              <svg viewBox="0 0 120 110" aria-hidden="true">
+                <path d="M16 88 C 34 62, 30 44, 52 40 C 74 36, 78 58, 96 30" fill="none" stroke="#e8b94e" stroke-width="3.4" stroke-dasharray="1 8" stroke-linecap="round"/>
+                <g fill="#fbf6e9" stroke="#223626" stroke-width="2.4">
+                  <circle cx="16" cy="88" r="7"/><circle cx="52" cy="40" r="7"/><circle cx="96" cy="30" r="7"/>
+                </g>
+                <g fill="#223626" font-family="Outfit,sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">
+                  <text x="16" y="91">1</text><text x="52" y="43">2</text><text x="96" y="33">3</text>
+                </g>
+                <ellipse cx="60" cy="100" rx="36" ry="6" fill="#f4ecd7" opacity=".18"/>
+              </svg>
+              <span class="p-title long">walk with them,<br />slowly</span>
+              <span class="p-sub">twenty-five walks through Scripture</span>
+              <span class="p-foot">choose · walk · notice</span>
+            </span>
+          </a>
+          <div class="featured-copy reveal">
+            <h3>Walk with them, <span class="serif">slowly</span></h3>
+            <p>Abraham leaves Ur with a promise; Jacob wrestles until daybreak and limps home renamed; Joseph is sold by his brothers and learns to forgive; Joshua crosses the Jordan and says “choose this day”; Ruth clings to Naomi and gleans her way home; Elisha heals water and feeds an enemy army; Jeremiah weeps over a city that will not listen; Daniel stays put while empires change; Stephen barely leaves one city. Choose who to walk with — twenty-five walks through Scripture, stop by stop, at walking pace.</p>
+            <span class="status-pill"><i aria-hidden="true"></i>seed 02 · now growing</span>
+            <div><a class="seed-cta" href={`/seeds/${seed02.id}/`}>Start walking <span aria-hidden="true">→</span></a></div>
+          </div>
+        </div>
+        )}
       </div>
 
       <div class="all-seeds reveal">
-        <h3>all seeds</h3>
+        <h3>the seeds so far</h3>
         <p class="list-note">The garden will grow slowly, in its season.</p>
         <div>
-          {seeds.map((seed) => (
+          {seeds.map((seed) => seed.data.status === 'live' ? (
+            <a class="seed-row" href={`/seeds/${seed.id}/`}>
+              <span class="num">seed {String(seed.data.order).padStart(2, '0')}</span>
+              <span class="body">
+                <span class="name">{seed.data.title}</span>
+                <div class="desc">{seed.data.oneLiner}</div>
+              </span>
+              <span class="tag live">live</span>
+            </a>
+          ) : (
             <div class="seed-row">
               <span class="num">seed {String(seed.data.order).padStart(2, '0')}</span>
               <span class="body">
-                <span class="name">{seed.data.status === 'live' ? <a href={`/seeds/${seed.id}/`}>{seed.data.title}</a> : seed.data.title}</span>
+                <span class="name">{seed.data.title}</span>
                 <div class="desc">{seed.data.oneLiner}</div>
               </span>
-              <span class="tag">{seed.data.status === 'live' ? 'open' : 'coming'}</span>
+              <span class="tag">coming</span>
             </div>
           ))}
         </div>

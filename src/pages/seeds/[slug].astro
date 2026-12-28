@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import IsItInTheBible from '../../components/seeds/IsItInTheBible.astro';
+import WalkWithThem from '../../components/seeds/WalkWithThem.astro';
 import { getCollection, render } from 'astro:content';
 
 // Only live seeds get a page. Growing placeholders are listed as
@@ -14,30 +15,50 @@ export async function getStaticPaths() {
 const { seed } = Astro.props;
 const { Content } = await render(seed);
 const isBibleSeed = seed.id === 'is-it-in-the-bible';
+// Seed 02 carries its own title/intro/filter/map layout (ported from the
+// prototype), so it renders full-width instead of inside the narrow
+// editorial column — no duplicated heading.
+const isWalkSeed = seed.id === 'walk-with-them';
 ---
 <BaseLayout title={`${seed.data.title} — mustard.`} description={seed.data.shareDescription}>
-  <main class="page-main">
-    <div class="wrap">
-      <nav class="seed-nav" aria-label="Back">
-        <a href="/">← home</a>
-        <span aria-hidden="true">·</span>
-        <a href="/seeds/">all seeds</a>
-      </nav>
-      <p class="eyebrow">{seed.data.verb}</p>
-      <h1>{seed.data.title}</h1>
-      <p>{seed.data.oneLiner}</p>
-      <Content />
-      {seed.data.scripture.length > 0 && (
-        <div class="refs" aria-label="Scripture references">
-          {seed.data.scripture.map((ref) => <span>{ref}</span>)}
-        </div>
-      )}
-      {isBibleSeed && <IsItInTheBible />}
-    </div>
-  </main>
+  {isWalkSeed ? (
+    <main class="walk-main">
+      <div class="wrap">
+        <nav class="seed-nav" aria-label="Back">
+          <a href="/">← home</a>
+          <span aria-hidden="true">·</span>
+          <a href="/seeds/">all seeds</a>
+        </nav>
+      </div>
+      <WalkWithThem />
+    </main>
+  ) : (
+    <main class="page-main">
+      <div class="wrap">
+        <nav class="seed-nav" aria-label="Back">
+          <a href="/">← home</a>
+          <span aria-hidden="true">·</span>
+          <a href="/seeds/">all seeds</a>
+        </nav>
+        <p class="eyebrow">{seed.data.verb}</p>
+        <h1>{seed.data.title}</h1>
+        <p>{seed.data.oneLiner}</p>
+        <Content />
+        {seed.data.scripture.length > 0 && (
+          <div class="refs" aria-label="Scripture references">
+            {seed.data.scripture.map((ref) => <span>{ref}</span>)}
+          </div>
+        )}
+        {isBibleSeed && <IsItInTheBible />}
+      </div>
+    </main>
+  )}
 </BaseLayout>
 <style>
   .seed-nav{display:flex;gap:10px;align-items:center;margin-bottom:28px;font-size:15px;font-weight:500;color:var(--ink-soft)}
   .seed-nav a{color:var(--green-deep);text-decoration:none;padding:8px 4px;min-height:44px;display:inline-flex;align-items:center}
   .seed-nav a:hover{text-decoration:underline}
+  .walk-main{padding-top:clamp(96px,14vh,132px)}
+  .walk-main .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .walk-main .seed-nav{margin-bottom:8px}
 </style>
