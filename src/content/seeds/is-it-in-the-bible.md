@@ -1,7 +1,7 @@
 ---
 title: "Is it actually in the Bible?"
 verb: "Guess"
-oneLiner: "45 familiar claims — guess whether each one is in the Bible, then see what Scripture actually says."
+oneLiner: "Guess if a familiar claim is really Scripture, then check."
 status: "live"
 featured: true
 order: 1

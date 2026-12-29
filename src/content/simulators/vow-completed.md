@@ -3,7 +3,7 @@ title: "A vow completed"
 slug: vow-completed
 type: chunk
 category: temple
-catLabel: "Temple · chunk 11"
+catLabel: "Temple · scene 11"
 oneLiner: "The Nazirite season: nothing from the vine, hair uncut, separation you can see — and the crown laid on the fire at the end. Seven small beats."
 meta: "≈ 3 minutes · Numbers 6"
 order: 13

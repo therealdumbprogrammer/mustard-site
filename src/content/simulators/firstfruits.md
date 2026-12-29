@@ -3,7 +3,7 @@ title: "Firstfruits"
 slug: firstfruits
 type: chunk
 category: feasts
-catLabel: "Feasts · chunk 03"
+catLabel: "Feasts · scene 03"
 oneLiner: "One sheaf, waved before the harvest begins — first, not leftover — and the count to fifty starts. Seven small beats."
 meta: "≈ 3 minutes · Leviticus 23:9–14"
 order: 5

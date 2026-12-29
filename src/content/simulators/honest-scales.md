@@ -3,7 +3,7 @@ title: "Honest scales"
 slug: honest-scales
 type: chunk
 category: ordinary
-catLabel: "Ordinary days · chunk 18"
+catLabel: "Ordinary days · scene 18"
 oneLiner: "Two weights in the pouch, one for buying and one for selling. Choose the true one, and keep choosing it. Seven small beats."
 meta: "≈ 3 minutes · Leviticus 19:35–36"
 order: 20

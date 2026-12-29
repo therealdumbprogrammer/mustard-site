@@ -16,8 +16,8 @@ const threadNames = promiseData.threads.map((t) => t.name).join(', ');
     </nav>
   </div>
   <p class="p-kicker">seed 03 · follow the promise</p>
-  <h1>forty-two threads,<br><em>kept across centuries.</em></h1>
-  <p class="p-lede">Choose a thread and traverse it from the day it was spoken to its fulfilment — stop by stop, every verse opening right here. No leaving the page, no hunting references. Where Christians read a stop differently, the card says so plainly and forces no finale. The first thread begins in Genesis 3 and the last ends in Revelation 22: the whole Bible, bookended.</p>
+  <h1>one promise,<br><em>kept across centuries.</em></h1>
+  <p class="p-lede">Choose a promise and follow it from the day it was spoken, stop by stop, with every verse opening as you go. Some threads end in fulfilment; some are still awaited; where readings differ, you will see that too. The first begins in Genesis 3, and the last ends in Revelation 22.</p>
   <svg class="p-hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 110 C 240 40, 480 130, 760 84 C 1020 42, 1240 116, 1440 70 L1440 190 L0 190 Z" fill="rgba(251,246,233,.35)"/>
     <path d="M0 150 C 260 92, 520 168, 820 128 C 1080 94, 1280 156, 1440 124 L1440 190 L0 190 Z" fill="#fbf6e9"/>
@@ -26,8 +26,8 @@ const threadNames = promiseData.threads.map((t) => t.name).join(', ');
 
 <main>
   <section class="p-card" id="pPicker" aria-label="Choose a promise thread">
-    <h2>Choose a thread · forty-two open</h2>
-    <p>Promise, prophecy, Messiah, presence, awaited hope — filter by kind or search by name, then tap a thread to follow it below. Seed of the woman opens the list and New creation closes it, bookending the other forty — the full catalogue, complete. Every thread is complete: spoken, echoed, fulfilled, interpreted or awaited, badged honestly at each stop.</p>
+    <h2>Choose a thread</h2>
+    <p>Filter by kind or search by name, then tap a thread to begin. A badge at each stop shows how the promise stands there — spoken, echoed, fulfilled, interpreted, or still awaited.</p>
     <div class="filter-row" id="pFilters" role="group" aria-label="Filter threads by kind">
       <div class="thread-search">
         <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
@@ -42,7 +42,7 @@ const threadNames = promiseData.threads.map((t) => t.name).join(', ');
 
   <section class="p-card" id="pStage" aria-label="Promise thread">
     <h2 id="pThreadHead">Thread 2 of 42 · seed of Abraham · promise</h2>
-    <p id="pThreadIntro">One old man, no child, and a sky full of stars. Follow what God does with that promise across roughly two thousand years — and beyond.</p>
+    <div id="pThreadIntro">One old man, no child, and a sky full of stars. Follow what God does with that promise across roughly two thousand years — and beyond.</div>
 
     <div class="scene" style="margin-top:20px">
       <svg viewBox="0 0 720 260" aria-hidden="true">
@@ -304,11 +304,11 @@ const threadNames = promiseData.threads.map((t) => t.name).join(', ');
   <section class="p-card end" id="pEnd" hidden aria-label="End of the thread">
     <span class="badge awaited" id="pEndBadge">Awaited · the line stays open</span>
     <p class="big" id="pEndBig">From one man under the stars<br>to a multitude no one can count.</p>
-    <p id="pSummary"></p>
+    <div id="pSummary"></div>
     <div class="trail" id="pTrail" aria-label="Stops you traversed"></div>
     <p class="share-line" id="pShare"></p>
     <div class="end-actions">
-      <button type="button" class="primary" id="pCopy">Copy the share line</button>
+      <button type="button" class="primary" id="pCopy">Copy a line to share</button>
       <button type="button" id="pRestart">Walk the thread again</button>
       <button type="button" id="pChoose">Choose another thread</button>
       <a href="/">Back home</a>
@@ -319,7 +319,9 @@ const threadNames = promiseData.threads.map((t) => t.name).join(', ');
   <section class="p-card">
     <h2>How to follow a thread</h2>
     <p class="p-verse">“Look toward heaven, and number the stars, if you are able to number them… So shall your offspring be.”</p>
-    <p>Each thread is one line through Scripture. Tap a seed on the line, or walk it with Next and Previous. Every stop opens its verse here, with who spoke, roughly when, and why this stop matters. The badge on each card is a flat readout — it tells you what kind of stop you are standing on, honestly:</p>
+    <p>Each thread is one line through Scripture. Tap a seed on the line, or walk it with Next and Previous.</p>
+    <p>Every stop opens its verse, with who spoke, roughly when, and why this stop matters.</p>
+    <p>The badge tells you what kind of stop you are standing on:</p>
     <div class="legend" aria-label="Badge meanings">
       <span class="badge spoken">Spoken</span>
       <span class="badge echoed">Echoed</span>
@@ -328,7 +330,14 @@ const threadNames = promiseData.threads.map((t) => t.name).join(', ');
       <span class="badge awaited">Awaited</span>
       <span class="badge historical">Historical note</span>
     </div>
-    <p style="margin-top:14px"><strong>Spoken</strong> — the promise is given. <strong>Echoed</strong> — later Scripture remembers and repeats it. <strong>Fulfilled in text</strong> — the text itself names the fulfilment. <strong>Interpreted</strong> — a reading Christians hold, where the wording allows more than one faithful reading; the card names them. <strong>Awaited</strong> — still open; the thread ends looking forward, not manufactured shut. <strong>Historical note</strong> — an event outside the biblical text that a thread honestly needs, labelled as history, not Scripture.</p>
+    <ul class="badge-list">
+      <li><strong>Spoken</strong><span>The promise is given.</span></li>
+      <li><strong>Echoed</strong><span>Later Scripture remembers and repeats it.</span></li>
+      <li><strong>Fulfilled in text</strong><span>The text itself names the fulfilment.</span></li>
+      <li><strong>Interpreted</strong><span>A reading Christians hold, where the wording allows more than one faithful reading; you will see them side by side.</span></li>
+      <li><strong>Awaited</strong><span>Still open; the thread ends looking forward.</span></li>
+      <li><strong>Historical note</strong><span>An event from history rather than Scripture, marked so you can tell the difference.</span></li>
+    </ul>
   </section>
 
   </main>
@@ -559,7 +568,7 @@ import promiseData from '../../data/follow-the-promise/threads.json';
   function buildStage(){
     var t=T(), stops=STOPS();
     $('pThreadHead').textContent='Thread '+(threadIdx+1)+' of '+THREADS.length+' · '+t.name.toLowerCase()+' · '+t.cat.toLowerCase();
-    $('pThreadIntro').textContent=t.intro;
+    $('pThreadIntro').innerHTML=window.mustardExplain(t.intro);
     erasEl.innerHTML='';eraEls={};
     stops.forEach(function(st){
       if(eraEls[st.era])return;
@@ -634,8 +643,8 @@ import promiseData from '../../data/follow-the-promise/threads.json';
       +'<p class="stop-title">'+st.title+'</p>'
       +'<div class="stop-meta"><span class="meta-chip">'+st.who+'</span><span class="meta-chip">'+st.era+'</span><span class="meta-chip">'+st.date+'</span></div>'
       +'<blockquote>'+st.verse+'<footer>'+st.ref+'</footer></blockquote>'
-      +'<h4 class="why-h">Why this stop</h4><p class="why">'+st.why+'</p>'
-      +(st.note?'<div class="note"><b>Readings &amp; honesty note</b><p>'+st.note+'</p></div>':'')
+      +'<h4 class="why-h">Why this stop</h4><div class="why">'+window.mustardExplain(st.why)+'</div>'
+      +(st.note?'<div class="note"><b>Worth knowing</b>'+window.mustardExplain(st.note)+'</div>':'')
       +'</div>';
     $('pPrev').disabled=cur===0;
     $('pNext').textContent=cur===stops.length-1?'See the whole thread →':'Next stop →';
@@ -654,8 +663,8 @@ import promiseData from '../../data/follow-the-promise/threads.json';
     $('pEndBadge').className='badge '+stops[stops.length-1].badge;
     $('pEndBadge').textContent=t.endBadge;
     $('pEndBig').innerHTML=t.endBig;
-    $('pSummary').textContent='You traversed '+seen+' of '+stops.length+' stops on the '+t.name+' thread: '
-      +parts.join(', ')+'. '+t.endLine;
+    $('pSummary').innerHTML=window.mustardExplain('You traversed '+seen+' of '+stops.length+' stops on the '+t.name+' thread: '
+    +parts.join(', ')+'. '+t.endLine);
     $('pTrail').innerHTML=stops.map(function(st,i){
       return '<span>'+(visited[i]?'✓ ':'')+st.ref+'</span>';}).join('');
     $('pShare').textContent=t.share;
@@ -673,8 +682,8 @@ import promiseData from '../../data/follow-the-promise/threads.json';
     var text=$('pShare').textContent, note=$('pCopyNote');
     function done(){note.textContent='Copied — paste it anywhere to share the thread.';}
     if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(done,function(){note.textContent='Copy was blocked here — long-press the share line above to copy it.';});
-    }else{note.textContent='Long-press the share line above to copy it.';}
+      navigator.clipboard.writeText(text).then(done,function(){note.textContent='Copy was blocked here — long-press the line above to copy it.';});
+      }else{note.textContent='Long-press the line above to copy it.';}
   });
   buildStage();renderPicker();render();
 })();

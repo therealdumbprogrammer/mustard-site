@@ -1,7 +1,7 @@
 ---
 title: "Follow the promise"
 verb: "Follow"
-oneLiner: "Traverse a promise from the day it was spoken to its fulfilment, stop by stop, every verse opening in-page. Forty-two threads live — the complete catalogue: promise, prophecy, Messiah, presence and awaited hope, bookended from Genesis 3 to Revelation 22."
+oneLiner: "Trace one promise across the centuries, stop by stop."
 status: "live"
 featured: true
 order: 3

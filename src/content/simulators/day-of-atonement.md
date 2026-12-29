@@ -3,7 +3,7 @@ title: "Day of Atonement"
 slug: day-of-atonement
 type: chunk
 category: feasts
-catLabel: "Feasts · chunk 06"
+catLabel: "Feasts · scene 06"
 oneLiner: "Fasting outside while the high priest goes in alone, once a year — and a goat carries sins to the wilderness. Seven slow beats."
 meta: "≈ 3 minutes · Leviticus 16"
 order: 8

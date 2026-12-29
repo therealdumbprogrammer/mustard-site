@@ -87,7 +87,7 @@
     for(var i=0;i<arcTicks.children.length;i++)
       arcTicks.children[i].setAttribute('class','arc-tick'+(i<=beat?' on':''));
   }
-  function setFb(text){ if(text){fbEl.textContent=text;fbEl.hidden=false}else{fbEl.hidden=true;fbEl.textContent=''} }
+  function setFb(text){ if(text){fbEl.innerHTML=window.mustardExplain(text);fbEl.hidden=false}else{fbEl.hidden=true;fbEl.textContent=''} }
   function applyFx(ch){
     (ch.fx||[]).forEach(function(spec){
       var parts=spec.split(':'), el=document.getElementById(parts[0]);
@@ -123,7 +123,7 @@
     document.getElementById('sbHour').textContent=b.hour;
     document.getElementById('sbKicker').textContent=b.kicker;
     document.getElementById('sbTitle').textContent=b.title;
-    document.getElementById('sbCopy').textContent=b.copy;
+    document.getElementById('sbCopy').innerHTML=window.mustardExplain(b.copy);
     document.getElementById('sbRef').textContent=b.ref;
     if(b.badge){badgeEl.textContent=b.badge;badgeEl.hidden=false}else{badgeEl.hidden=true}
     tapsEl.innerHTML=''; actionsEl.innerHTML='';
@@ -214,7 +214,7 @@
   document.getElementById('sbRestart').addEventListener('click',restart);
   document.getElementById('sbShare').addEventListener('click',function(){
     var btn=this,text=document.getElementById('sbShareLine').textContent;
-    function doneMsg(){btn.textContent='Copied — pass it on 🌱';setTimeout(function(){btn.textContent='Share this chunk'},2600)}
+    function doneMsg(){btn.textContent='Copied — pass it on 🌱';setTimeout(function(){btn.textContent='Share this scene'},2600)}
     function copy(){
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(doneMsg).catch(doneMsg)}
       else{var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();

@@ -300,7 +300,7 @@ function tyEnding(h){
   var lede='You travelled up to Jerusalem three times — Passover, Weeks, Tabernacles — and not once empty-handed.';
   var body='This year you '+tags.slice(0,5).join(', ')+'. Then, as the year turned, you '+tags.slice(5).join(', ')+'.';
   var house='And '+store+'. The purse holds '+h[1]+' coins’ worth of room; your body is '+tyDesc(2,h[2])+'; your heart is '+tyDesc(3,h[3])+'. That is not a score. It is the shape of one household’s year under a calendar that kept asking: who eats, who rests, who is forgiven, who rejoices — and with whom?';
-  $('tyYearCard').innerHTML='<p class="ty-year-lede">'+lede+'</p><p>'+body+'</p><p>'+house+'</p>';
+  $('tyYearCard').innerHTML='<p class="ty-year-lede">'+lede+'</p>'+window.mustardExplain(body)+window.mustardExplain(house);
   $('tyShareLine').textContent='I walked one pilgrim year — '+tyPick(1).tag+', '+tyPick(4).tag+', '+tyPick(8).tag+', '+tyPick(14).tag+', '+tyPick(17).tag+' — and '+store+'. “These are a shadow of the things to come, but the substance belongs to Christ.” (Col 2:17) — mustard.';
 }
 function tyRender(){
@@ -315,14 +315,14 @@ function tyRender(){
   $('tyScene').innerHTML=ending?tySceneHTML('booth',tyPicked[17]):tySceneHTML(b.scene,tyPicked[tyStep]);
   $('tySeason').textContent=ending?'Autumn’s end · the year complete':f.season+' · '+b.phase;
   $('tyTitle').textContent=ending?'Your year, feast to feast.':b.title;
-  $('tyCopy').textContent=ending?'Spring lamb, first sheaf, wheat and corners, trumpet and turning, a fast and a goat walking away, branches and stars through a booth roof. The wheel is full — and Sabbath held it all, week by week. Here is the year your choices made.':b.copy;
+  $('tyCopy').innerHTML=window.mustardExplain(ending?'Spring lamb, first sheaf, wheat and corners, trumpet and turning, a fast and a goat walking away, branches and stars through a booth roof. The wheel is full — and Sabbath held it all, week by week. Here is the year your choices made.':b.copy);
   $('tyRef').textContent=ending?'Deuteronomy 16:16 · Colossians 2:17':b.ref;
   var beatsEl=$('tyBeats');beatsEl.style.display=ending?'none':'flex';
   Array.prototype.forEach.call(beatsEl.children,function(el,i){
     el.className=i<beatIdx?'done':(i===beatIdx?'now':'');
   });
   var sab=$('tySabbath');
-  if(!ending&&beatIdx===0&&f.sabbath){sab.hidden=false;sab.innerHTML=f.sabbath}else sab.hidden=true;
+  if(!ending&&beatIdx===0&&f.sabbath){sab.hidden=false;sab.innerHTML=window.mustardExplain(f.sabbath)}else sab.hidden=true;
   var h=tyMeters();
   var act=$('tyActions');act.innerHTML='';
   if(!ending)b.choices.forEach(function(ch,i){
@@ -335,7 +335,7 @@ function tyRender(){
   });
   var picked=ending?undefined:tyPicked[tyStep];
   var fb=$('tyFeedback'),dl=$('tyDelta');
-  if(picked!==undefined){fb.hidden=false;fb.textContent=b.choices[picked].fb;
+  if(picked!==undefined){fb.hidden=false;fb.innerHTML=window.mustardExplain(b.choices[picked].fb);
     dl.hidden=false;dl.textContent=tyDeltaText(b.choices[picked]);}
   else{fb.hidden=true;dl.hidden=true;}
   var showLayer=!ending&&beatIdx===2;
@@ -343,12 +343,12 @@ function tyRender(){
   if(showLayer){
     var card=$('tyLayerCard'),layer=f[tyLayer];
     card.className='layer-card '+tyLayer;
-    card.innerHTML='<h3>'+layer[0]+'</h3><p>'+layer[1]+'</p>';
+    card.innerHTML='<h3>'+layer[0]+'</h3>'+window.mustardExplain(layer[1]);
     $('tyLayerOT').setAttribute('aria-pressed',tyLayer==='ot'?'true':'false');
     $('tyLayerNT').setAttribute('aria-pressed',tyLayer==='nt'?'true':'false');
   }
   $('tyChunkLink').innerHTML=ending?'Walk any feast in full: '+TY.map(function(x){return '<a href="/simulators/'+x.chunk[0]+'/">'+x.chunk[1]+'</a>'}).join(' · ')+' · <a href="/simulators/sabbath/">Sabbath</a>':
-    'This feast in full: <a href="/simulators/'+f.chunk[0]+'/">play the full chunk · '+f.chunk[1]+' →</a> · <a href="/simulators/sabbath/">the Sabbath rhythm under the year →</a>';
+    'This feast in full: <a href="/simulators/'+f.chunk[0]+'/">play the full scene · '+f.chunk[1]+' →</a> · <a href="/simulators/sabbath/">the Sabbath rhythm under the year →</a>';
   $('tyClose').hidden=!ending;
   $('tyNav').hidden=ending;
   if(ending)tyEnding(h);

@@ -1,20 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getEntry } from 'astro:content';
 
 const home = await getEntry('pages', 'home');
-const seeds = (await getCollection('seeds'))
-  .filter((s) => s.data.status !== 'draft')
-  .sort((a, b) => a.data.order - b.data.order);
-const featured = seeds.filter((s) => s.data.featured && s.data.status === 'live');
-const seed01 = featured.find((s) => s.id === 'is-it-in-the-bible') ?? featured[0];
-const seed02 = featured.find((s) => s.id === 'walk-with-them');
-const seed03 = featured.find((s) => s.id === 'follow-the-promise');
-const seed04 = featured.find((s) => s.id === 'follow-the-place');
-const seed05 = featured.find((s) => s.id === 'follow-the-name');
-const seed06 = featured.find((s) => s.id === 'follow-the-question');
-const seed07 = featured.find((s) => s.id === 'follow-the-number');
-const seed08 = featured.find((s) => s.id === 'follow-the-word');
 ---
 <BaseLayout title="mustard. — planted in His Word, grown for His glory" description={home.data.description}>
 <!-- ============ HERO ============ -->
@@ -143,283 +131,63 @@ const seed08 = featured.find((s) => s.id === 'follow-the-word');
     <div class="wrap">
       <p class="eyebrow reveal">the garden</p>
       <h2 class="reveal">come and see <span class="serif">what&rsquo;s growing here.</span></h2>
-      <p class="lede reveal">Welcome in. Take your time — eight seeds are growing here now: one to guess and check, one to walk slowly, one to follow a promise from the day it was spoken to the day it is fulfilled, one to stand in a single place and watch centuries gather on the same ground, one to follow a name from the day it was given to the day every knee bows at it, one to sit with a question from Scripture until it becomes a prayer, one to follow a number through Scripture and guess, at every stop, pattern or coincidence, and one to sit with a single Hebrew or Greek word — hesed, shalom, ruach, logos, agape, kairos, metanoia, amen, nephesh, lev, emet, mishpat, tsedaqah, qadosh, basileia, pistis, charis, eirene, soteria, pneuma, phileo, chronos, sarx, soma, ekklesia, euangelion, kabod/doxa, parakletos, hallelujah, selah, maranatha, abba — thirty-two words, the catalogue complete — until English feels too small for it — and a door, simulators, where you step inside a feast, a day, a choice. Explore Scripture, one small seed at a time.</p>
+      <p class="lede reveal">Come and see what is growing. Pick a seed, stay a few quiet minutes, and stop whenever you need.</p>
 
-      <div class="featured four">
-        <div class="seed-feature">
-          <a class="packet reveal" href={`/seeds/${seed01.id}/`} aria-label="Seed 01 — Is it actually in the Bible? Start guessing.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 01</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <circle cx="60" cy="34" r="26" fill="#5d8260"/>
-                <circle cx="40" cy="46" r="17" fill="#6f9a6a"/>
-                <circle cx="81" cy="45" r="18" fill="#6f9a6a"/>
-                <g fill="#fbf6e9"><circle cx="48" cy="28" r="3.4"/><circle cx="68" cy="22" r="3.8"/><circle cx="76" cy="42" r="3.2"/><circle cx="56" cy="46" r="3"/></g>
-                <path d="M60 92 C 58 76, 62 64, 60 52" fill="none" stroke="#4a380e" stroke-width="5" stroke-linecap="round"/>
-                <ellipse cx="60" cy="97" rx="34" ry="8" fill="#4a380e" opacity=".28"/>
-              </svg>
-              <span class="p-title long">is it actually<br />in the Bible?</span>
-              <span class="p-sub">45 familiar claims</span>
-              <span class="p-foot">guess · reveal · check</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Is it actually <span class="serif">in the Bible?</span></h3>
-            <p>Guess whether a familiar claim is really in the Bible — then see what Scripture actually says. Forty-five claims, one small seed at a time.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 01 · now growing</span>
-            <div><a class="seed-cta" href={`/seeds/${seed01.id}/`}>Start guessing <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-
-        {seed02 && (
-        <div class="seed-feature">
-          <a class="packet green reveal" href={`/seeds/${seed02.id}/`} aria-label="Seed 02 — Walk with them, slowly. Twenty-five walks through Scripture. Start walking.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 02</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <path d="M16 88 C 34 62, 30 44, 52 40 C 74 36, 78 58, 96 30" fill="none" stroke="#e8b94e" stroke-width="3.4" stroke-dasharray="1 8" stroke-linecap="round"/>
-                <g fill="#fbf6e9" stroke="#223626" stroke-width="2.4">
-                  <circle cx="16" cy="88" r="7"/><circle cx="52" cy="40" r="7"/><circle cx="96" cy="30" r="7"/>
-                </g>
-                <g fill="#223626" font-family="Outfit,sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">
-                  <text x="16" y="91">1</text><text x="52" y="43">2</text><text x="96" y="33">3</text>
-                </g>
-                <ellipse cx="60" cy="100" rx="36" ry="6" fill="#f4ecd7" opacity=".18"/>
-              </svg>
-              <span class="p-title long">walk with them,<br />slowly</span>
-              <span class="p-sub">twenty-five walks through Scripture</span>
-              <span class="p-foot">choose · walk · notice</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Walk with them, <span class="serif">slowly</span></h3>
-            <p>Abraham leaves Ur with a promise; Jacob wrestles until daybreak and limps home renamed; Joseph is sold by his brothers and learns to forgive; Joshua crosses the Jordan and says “choose this day”; Ruth clings to Naomi and gleans her way home; Elisha heals water and feeds an enemy army; Jeremiah weeps over a city that will not listen; Daniel stays put while empires change; Stephen barely leaves one city. Choose who to walk with — twenty-five walks through Scripture, stop by stop, at walking pace.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 02 · now growing</span>
-            <div><a class="seed-cta" href={`/seeds/${seed02.id}/`}>Start walking <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-        )}
-
-        {seed03 && (
-        <div class="seed-feature">
-          <a class="packet night reveal" href={`/seeds/${seed03.id}/`} aria-label="Seed 03 — Follow the promise. Forty-two threads, stop by stop. Start following.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 03</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <g fill="#f7ecc8"><circle cx="22" cy="20" r="2.2"/><circle cx="48" cy="12" r="1.7"/><circle cx="76" cy="18" r="2.4"/><circle cx="98" cy="10" r="1.6"/><circle cx="34" cy="36" r="1.5"/><circle cx="64" cy="32" r="1.9"/><circle cx="90" cy="38" r="1.5"/><circle cx="106" cy="28" r="2"/></g>
-                <path d="M14 92 C 38 66, 58 84, 76 58 C 88 42, 98 40, 106 30" fill="none" stroke="#e8b94e" stroke-width="3.2" stroke-dasharray="1 8" stroke-linecap="round"/>
-                <g fill="#fbf6e9" stroke="#16233a" stroke-width="2.4"><circle cx="14" cy="92" r="7"/><circle cx="58" cy="76" r="7"/><circle cx="106" cy="30" r="7"/></g>
-                <g fill="#16233a" font-family="Outfit,sans-serif" font-size="8.5" font-weight="700" text-anchor="middle"><text x="14" y="95">1</text><text x="58" y="79">2</text><text x="106" y="33">3</text></g>
-                <ellipse cx="60" cy="102" rx="36" ry="6" fill="#f4ecd7" opacity=".16"/>
-              </svg>
-              <span class="p-title long">follow<br>the promise</span>
-              <span class="p-sub">forty-two threads, stop by stop</span>
-              <span class="p-foot">traverse · read · see fulfilment</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Follow <span class="serif">the promise</span></h3>
-            <p>A promise is spoken under the stars, echoed for centuries, and fulfilled in ways nobody at the first stop could have pictured. Forty-two threads are open — the full catalogue, complete — bookended by the Bible’s first promise and its last hope — the seed of the woman, Abraham’s seed, David’s throne, the new covenant, the Spirit poured out, Jerusalem’s fall, exile and diaspora, the suffering servant, “I will be with you,” the temple destroyed and rebuilt, Babylon’s fall, Bethlehem, the forerunner, resurrection hope, Immanuel, the king on a donkey, the pierced one, the prophet like Moses, Melchizedek priest forever, the northern kingdom’s fall, Nineveh, Tyre, Edom, the day of the LORD, the land promise, blessing to the nations, rest, forgiveness, fruitfulness, seek and find, light to the nations, the resurrection of the Messiah, death swallowed up, every knee bowing, the knowledge of the LORD filling the earth, return and restoration, the marriage supper, God our shepherd, refuge and fortress, the Father of the fatherless, covenant blessings and curses, and the new creation. Traverse any line stop by stop; every reference opens right here.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 03 · now growing</span>
-            <div><a class="seed-cta" href={`/seeds/${seed03.id}/`}>Follow the thread <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-        )}
-
-        {seed04 && (
-        <div class="seed-feature">
-          <a class="packet clay reveal" href={`/seeds/${seed04.id}/`} aria-label="Seed 04 — Follow the place. Thirty-five places, era by era — the catalogue complete. Start standing there.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 04</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <path d="M8 88 C 34 70, 52 84, 72 72 C 88 63, 100 68, 112 60 L112 104 L8 104 Z" fill="#fbf0e2" opacity=".28"/>
-                <path d="M60 14 C 44 14, 34 26, 34 40 C 34 58, 60 84, 60 84 C 60 84, 86 58, 86 40 C 86 26, 76 14, 60 14 Z" fill="#fbf6e9"/>
-                <circle cx="60" cy="40" r="11" fill="#96503d"/>
-                <circle cx="60" cy="40" r="4.5" fill="#e8b94e"/>
-                <ellipse cx="60" cy="96" rx="34" ry="6" fill="#fbf0e2" opacity=".22"/>
-              </svg>
-              <span class="p-title long">follow<br>the place</span>
-              <span class="p-sub">thirty-five places, era by era</span>
-              <span class="p-foot">stand · watch · connect</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Follow <span class="serif">the place</span></h3>
-            <p>One location, many centuries. Stand on Moriah where Abraham lifted the knife and Solomon later built the temple — Scripture itself links the two. Then Bethel, where Jacob saw a ladder and Jeroboam later set a calf; Bethlehem, from Rachel&rsquo;s grave to a manger; the Jordan, crossed on dry ground and entered by Jesus at his baptism; Hebron, where Abraham bought a cave and David was crowned; Shechem and Samaria, from covenant stone to Jacob&rsquo;s well; the Garden, Eden to Gethsemane to the tree of life — thematic, not one map pin; and Babylon, tower to exile to symbol. Batch three adds the mountains and the sea: Sinai/Horeb, its exact peak unknown; the Sea of Galilee, from Isaiah’s light to a resurrection breakfast; Carmel, where fire fell and rain followed; the Mount of Olives, from David’s tears to the ascension; and Nebo, where Moses saw the land and died with his grave unknown. Batch four adds the ancient cities and the desert: Beersheba, well of the oath; Jericho, walls and healed water, its archaeology honestly debated; Shiloh, the first sanctuary and standing warning; Dan, the northern calf-shrine; Jezreel, Naboth’s vineyard and a name redeemed; and the Wilderness itself — Hagar to Revelation, a thematic region, not one pin. Batch five follows Jesus and the church into the cities: Nazareth, the hometown that said no; Capernaum, his base town under a woe; Caesarea, Herod’s harbour turned doorway to the nations; Antioch, where “Christian” was coined and the mission sent; Ephesus, Artemis’ city warned about first love; and Rome, reached in chains, its traditions honestly labelled. Batch six goes to the nations and the edges: Damascus, where Saul was stopped on the road; Gaza of Samson’s gates and the desert road; Tyre and Sidon, cedar partners turned proud, where a mother’s faith was praised; Nineveh, the capital that repented and later fell; Megiddo, the pass where Josiah died and Armageddon’s name began — read without modern mapping; and Sodom by the Dead Sea, its site unlocated, its warning unmistakable. Batch seven completes the catalogue with origins and the remaining church cities: Ur and Haran, where the leaving began; Egypt and the Nile, refuge and house of slavery and shelter again; Corinth, factions answered with love; and Philippi, a riverside beginning and singing in prison. Thirty-five places in all. The pin stays put; the eras change around it. Where the same spot is stated, the card says so — where it is tradition, nearby, or only an echo, it says that too.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 04 · catalogue complete · thirty-five places</span>
-            <div><a class="seed-cta" href={`/seeds/${seed04.id}/`}>Stand in one place <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-        )}
-        {seed05 && (
-        <div class="seed-feature">
-          <a class="packet indigo reveal" href={`/seeds/${seed05.id}/`} aria-label="Seed 05 — Follow the name. Thirty-nine names, the catalogue complete. Start following.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 05</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <rect x="30" y="16" width="60" height="66" rx="7" fill="#f4ecd7"/>
-                <text x="60" y="52" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="21" fill="#2e3a63">יהוה</text>
-                <path d="M42 66h36" stroke="#8a7a5c" stroke-width="3.4" stroke-linecap="round"/>
-                <circle cx="30" cy="49" r="7" fill="#d8cdb2"/><circle cx="90" cy="49" r="7" fill="#d8cdb2"/>
-                <ellipse cx="60" cy="96" rx="34" ry="6" fill="#eef0fb" opacity=".2"/>
-              </svg>
-              <span class="p-title long">follow<br>the name</span>
-              <span class="p-sub">thirty-nine names · catalogue complete</span>
-              <span class="p-foot">given · claimed · confessed</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Follow <span class="serif">the name</span></h3>
-            <p>One name, many centuries. Batch one opens with the four load-bearing names: <strong>YHWH — I AM</strong>, revealed at the burning bush, proclaimed as merciful and gracious, confessed in the Shema, and echoed in Jesus’ “before Abraham was, I am” — read with reverence, LORD in small capitals, its pronunciation honestly debated. <strong>Jesus / Yeshua</strong>, Joshua’s name given again by an angel with its meaning stated: he will save his people from their sins. <strong>Son of Man</strong>, Jesus’ own title — Daniel’s glory and Ezekiel’s lowliness, authority to forgive and a ransom for many, Stephen seeing him standing. And <strong>Christ / Messiah</strong>, the Anointed One — not a surname but a title, confessed by Peter, crucified in scandal, preached to the nations. Batch two adds four more: <strong>Lamb of God</strong>, from Isaac’s question and Passover doorposts to the city whose lamp is the Lamb; <strong>Shepherd</strong>, from “The LORD is my shepherd” through Ezekiel’s bad shepherds to the good Shepherd who lays down his life; <strong>Abraham &amp; Sarah</strong>, renamed father and mother of nations while still childless; and <strong>El Roi</strong>, the God who sees me — named by Hagar, an enslaved Egyptian woman, in the wilderness. Batch three turns to five great names of God: <strong>El Shaddai</strong>, traditionally God Almighty, its root honestly debated; <strong>Elohim</strong>, plural in form, singular in action, and sometimes “gods” in context; <strong>Ancient of Days</strong>, Daniel’s white-haired Judge who gives the kingdom; <strong>Father</strong>, from Israel’s Maker to “Our Father” and the Spirit’s “Abba” — reverent, not “daddy”; and <strong>Rock</strong>, refuge and foundation, with Matthew 16’s debate named rather than settled. Batch four adds the six compound names — <strong>YHWH-Jireh</strong>, <strong>YHWH-Rapha</strong>, <strong>YHWH-Nissi</strong>, <strong>YHWH-Shalom</strong>, <strong>YHWH-Tsidkenu</strong> and <strong>YHWH-Shammah</strong> — handled honestly: in the Hebrew text these are altar names, place names and statements later gathered into the compound-name list, with prosperity and healing misuse guards in the open, and Jeremiah 33’s name given to Jerusalem restored to the story. Batch five adds seven titles of Jesus: <strong>Son of God</strong>, from Psalm 2’s coronation decree to a centurion at the cross; <strong>Immanuel</strong>, God with us, with Isaiah’s ʿalmāh and Matthew’s parthenos presented in the open, both horizons named; <strong>Prince of Peace</strong>, whose šālôm is a kingdom, made — Paul says — by the blood of his cross; <strong>Alpha &amp; Omega</strong>, Isaiah’s “first and last” claimed by the risen Jesus; <strong>the Word / Logos</strong>, who was with God and was God, and became flesh; the seven <strong>“I am” sayings</strong> followed grouped as one title, their objects left for their own seed; and <strong>the Holy One</strong>, Isaiah’s Holy One of Israel, named by a demon and preached by Peter. Batch six turns to five people — two renamed, one not renamed, two named at birth or infancy: <strong>Jacob → Israel</strong>, heel-grasper wrestled into a new name whose meaning is still debated; <strong>Simon → Peter</strong>, the rock whose confession, denial and restoration are all kept in view, Matthew 16’s debate named rather than settled; <strong>Saul / Paul</strong>, the rename that never happened — “Saul, who was also called Paul”; <strong>Isaac</strong>, “he laughs,” named before his birth out of his parents’ laughter; and <strong>Moses</strong>, named by Pharaoh’s daughter, Hebrew wordplay and Egyptian root honestly weighed. Batch seven completes the catalogue with eight final names: <strong>Samuel</strong>, asked of God — meaning debated — called by name in the night, warning Israel what a king would cost; <strong>Solomon / Jedidiah</strong>, peace and beloved of the LORD, the second name used once; the paired <strong>exile names</strong>, Zaphenath-Paneah and Belteshazzar, empire renaming Joseph and Daniel, who kept their names; <strong>John the Baptist</strong>, named against custom on his father’s tablet, witness and not the light; <strong>Hosea’s children</strong> — Jezreel, Lo-Ruhamah, Lo-Ammi — named as judgements and reversed by God; <strong>Maher-Shalal-Hash-Baz</strong>, swift spoil, written on a tablet beside Immanuel; <strong>Redeemer</strong>, the kinsman who buys back, from Ruth’s gate to Galatians’ curse; and the paired <strong>King / Judge</strong>, rejected in Samuel’s day, confessed in the psalms, seen at last as King of kings. Thirty-nine names in all — the catalogue complete. Every stop opens its verse in-page, in the original language, badged given, claimed, confessed, changed, debated or historical — honestly, where the meaning is sure and where it is not.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 05 · catalogue complete · thirty-nine names</span>
-            <div><a class="seed-cta" href={`/seeds/${seed05.id}/`}>Follow the name <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-        )}
-        {seed06 && (
-        <div class="seed-feature">
-          <a class="packet dawn reveal" href={`/seeds/${seed06.id}/`} aria-label="Seed 06 — Follow the question. Thirty-seven questions, the catalogue complete. Sit with one in prayer. Begin slowly.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 06</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <circle cx="60" cy="46" r="30" fill="none" stroke="#f2d492" stroke-width="2.4" opacity=".65"/>
-                <circle cx="60" cy="46" r="21" fill="#f2d492" opacity=".22"/>
-                <text x="60" y="60" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-style="italic" font-size="42" fill="#fbf6e9">?</text>
-                <path d="M18 96 C 40 84, 80 84, 102 96" fill="none" stroke="#f6ecdd" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-                <ellipse cx="60" cy="102" rx="34" ry="5" fill="#f6ecdd" opacity=".18"/>
-              </svg>
-              <span class="p-title long">follow<br>the question</span>
-              <span class="p-sub">thirty-seven questions to pray with</span>
-              <span class="p-foot">hear · sit · reflect · pray</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Follow <span class="serif">the question</span></h3>
-            <p>Some questions in Scripture are not asking for information. They are asking for <em>you</em>. Batch one opens four: <strong>“Where are you?”</strong> — God calling to a hiding man in the garden, and still seeking the lost. <strong>“How long, O LORD?”</strong> — the lament psalmist bringing delay itself into prayer, honestly, without being hurried out of it. <strong>“Whom shall I send?”</strong> — heaven’s question over a cleansed prophet who answers, “Here I am.” And <strong>“Who do you say I am?”</strong> — Jesus turning from the crowds’ opinions to one disciple, and to you. Batch two adds four more: <strong>“Do you love me?”</strong> — the risen Jesus restoring Peter by a charcoal fire, three questions for three denials, the love-verbs weighed honestly. <strong>“What do you want me to do for you?”</strong> — asked of ambitious brothers and of blind Bartimaeus in the same chapter, word for word. <strong>“Why have you forsaken me?”</strong> — Psalm 22 on Jesus’ lips at the cross, prayed as lament without forced praise. And <strong>“Can these bones live?”</strong> — Ezekiel in the valley, answering “O Lord GOD, you know,” with God’s own stated interpretation kept first. Batch three adds four questions God asks: <strong>“Where is your brother?”</strong> — Cain’s “Am I my brother’s keeper?” answered by blood crying from the ground, and by blood that speaks a better word. <strong>“What have you done?”</strong> — asked in Eden, in the field, in a storm, pressing past blame toward confession. <strong>“What are you doing here, Elijah?”</strong> — a prophet who asked to die, fed and slept before he is questioned, met in a low whisper. And <strong>“Do you do well to be angry?”</strong> — Jonah furious at mercy for Nineveh, left with God’s final unanswered question. Batch four turns to humans asking: <strong>“How will this be?”</strong> — Mary questioning the mechanism, ending in “let it be.” <strong>“How shall I know this?”</strong> — Zechariah demanding certainty, answered with silence and then a song; the two “hows” set side by side, no formula given. <strong>“How can these things be?”</strong> — Nicodemus by night, taught of wind and new birth. <strong>“What must I do to inherit eternal life?”</strong> — a lawyer and a rich ruler, one thing lacking, impossibility made possible by God. And <strong>“Who is my neighbour?”</strong> — the boundary question reversed on the Jericho road: go, and do likewise. Batch five turns to six questions Jesus asks, to answer Him personally: <strong>“What are you seeking?”</strong> — His first words in John, asked of trailing disciples, torch-bearing soldiers, and Mary weeping at the tomb. <strong>“Do you want to be healed?”</strong> — thirty-eight years by the pool, “Sir, I have no one,” with no blame laid on any sufferer’s faith. <strong>“Why are you so afraid?”</strong> — a storm calmed before the question, a sinking Peter caught before it too. <strong>“Who touched me?”</strong> — twelve years of bleeding, a trembling whole truth, and “Daughter, go in peace.” <strong>“Do you believe this?”</strong> — Martha confessing through grief, before the stone moved. And <strong>“Where are the nine?”</strong> — ten cleansed, one Samaritan turning back in loud praise. Batch six turns to prophets and the trial: <strong>“What does the LORD require of you?”</strong> — Micah refusing rivers of oil for justice, mercy and humility. <strong>“Who has believed our report?”</strong> — Isaiah’s suffering servant, readings weighed honestly, wounds that heal. <strong>“How long shall I cry for help?”</strong> — Habakkuk arguing with God, climbing his watchtower, singing over empty fields. <strong>“How long shall it be?”</strong> — Daniel’s numbers and non-understanding, heard from the first day, told to rest. <strong>“How long will you have no mercy?”</strong> — an angel interceding over ruined Jerusalem, answered with gracious, comforting words. And Pilate’s two questions at the trial: <strong>“Are you the King of the Jews?”</strong> — a kingdom not from this world; and <strong>“What is truth?”</strong> — asked, then walked away from, its tone left honestly ambiguous. Batch seven completes the catalogue with lament and remaining questions: <strong>“How long, O Lord?”</strong> — the martyrs under the altar, given white robes and told to rest a little longer, no modern enemies named. <strong>Job’s questions — and God’s questions back</strong> — honest lament vindicated, the whirlwind answering “why?” with “who?”, restoration without explanation. <strong>“Why does the way of the wicked prosper?”</strong> — Jeremiah’s complaint and Psalm 73’s envy, reframed in the sanctuary: nearness is the good. <strong>“Unless I see”</strong> — Thomas and Philip, doubt met with peace and wounds, the touch never claimed. <strong>“Why do you hide your face?”</strong> — Lamentations and Psalm 88, ending in darkness, no forced praise. <strong>“Who are you, Lord?”</strong> — Saul stopped on the road, Ananias arguing honestly, a persecutor called brother. And <strong>“Lord, to whom shall we go?”</strong> — Peter staying through confusion, because Jesus has the words of eternal life. Each question is followed stop by stop through Scripture, then slowed right down: hear it, sit with it in quiet, reflect without scoring or sharing, pray it back in words drawn from the passage, and carry one line into your day. Lament stays lament here. Nothing you tap is stored.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 06 · catalogue complete · thirty-seven questions</span>
-            <div><a class="seed-cta" href={`/seeds/${seed06.id}/`}>Sit with a question <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-        )}
-        {seed07 && (
-<div class="seed-feature">
-          <a class="packet ledger reveal" href={`/seeds/${seed07.id}/`} aria-label="Seed 07 — Follow the number. Nineteen numbers, the catalogue complete: seven, forty, twelve, three, ten, seventy, 153 fish, 666, one, two witnesses, six, fifty, four, five, eight, thirty, one thousand, 144,000, and 490 — seventy sevens. Guess pattern or coincidence at every stop. Start counting.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 07</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <g font-family="Newsreader,Georgia,serif" fill="#f2d492" text-anchor="middle">
-                  <text x="34" y="52" font-size="44">7</text>
-                  <text x="66" y="40" font-size="27" opacity=".85">40</text>
-                  <text x="88" y="66" font-size="27" opacity=".7">12</text>
-                  <text x="52" y="82" font-size="24" opacity=".55">3</text>
-                  <text x="24" y="30" font-size="17" opacity=".6">10</text>
-                  <text x="98" y="34" font-size="17" opacity=".6">70</text>
-                  <text x="88" y="90" font-size="15" opacity=".5">153</text>
-                  <text x="30" y="98" font-size="15" opacity=".45">666</text>
-                  <text x="104" y="52" font-size="14" opacity=".55">1</text>
-                  <text x="14" y="52" font-size="14" opacity=".55">2</text>
-                  <text x="104" y="98" font-size="14" opacity=".5">6</text>
-                  <text x="60" y="24" font-size="14" opacity=".5">50</text>
-                  <text x="16" y="74" font-size="14" opacity=".55">4</text>
-                  <text x="106" y="72" font-size="14" opacity=".55">5</text>
-                  <text x="42" y="20" font-size="13" opacity=".5">8</text>
-                  <text x="72" y="102" font-size="13" opacity=".5">30</text>
-                  <text x="92" y="18" font-size="11" opacity=".5">1,000</text>
-                  <text x="24" y="108" font-size="10" opacity=".45">144,000</text>
-                  <text x="98" y="108" font-size="11" opacity=".45">490</text>
-                </g>
-                <g fill="#eaf2e4"><circle cx="24" cy="86" r="3"/><circle cx="38" cy="92" r="3"/><circle cx="52" cy="96" r="3"/><circle cx="66" cy="96" r="3"/><circle cx="80" cy="92" r="3"/><circle cx="94" cy="86" r="3"/></g>
-                <ellipse cx="60" cy="104" rx="34" ry="5" fill="#eaf2e4" opacity=".18"/>
-              </svg>
-              <span class="p-title long">follow<br>the number</span>
-              <span class="p-sub">19 numbers · seven to 490 · catalogue complete</span>
-              <span class="p-foot">guess · reveal · weigh honestly</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Follow <span class="serif">the number</span></h3>
-            <p>Seven days of creation. Forty years in the wilderness. Twelve tribes, twelve apostles. Raised on the third day. Scripture is full of numbers that seem to mean more than counting — and full of numbers that are just counting. Batch one opens four: <strong>Seven</strong>, completeness and rest, from the seventh day to Revelation’s sevens, with Naaman’s seven dips honestly badged. <strong>Forty</strong>, testing and transition — rain, mountain, wilderness, temptation — with forty’s round, schematic side named in the open. <strong>Twelve</strong>, the people of God built and rebuilt, from twelve brothers to twelve gates that never shut. And <strong>Three — the third day</strong>, rescue arriving again and again, ending at an empty tomb with Hosea’s reading still debated. Batch two adds four more: <strong>Ten</strong>, words and judgement — ten plagues counted by tradition, the Ten Words stated by God, ten days of vegetables honestly ordinary. <strong>Seventy</strong>, nations, elders and exile years, with seventy-or-seventy-five and seventy-or-seventy-two carried openly. <strong>153 fish</strong>, one precise count and two thousand years of speculation, every scheme labelled speculation. And <strong>666</strong>, weighed slowly — Solomon’s gold as the counter-stop, the 616 manuscript variant, Nero and empire readings as readings, gematria as method not fact, and no date-setting, ever. Batch three adds four more: <strong>One</strong>, the Shema’s confession — one flesh, one people, one LORD, one body, with echad weighed honestly and Martha’s “one thing” as the counter-stop. <strong>Two witnesses</strong>, truth established together from Torah courts to Revelation’s unnamed pair, whose identities stay debated, never supplied. <strong>Six</strong>, work bounded by rest — six days, six years, six cities of refuge, six stone jars — testing the “number of man” slogan and badging it overclaimed. And <strong>Fifty</strong>, counted out loud: fifty days to Pentecost, the fiftieth year of Jubilee with its forty-nine-or-fifty calendar debated, and liberty proclaimed. Batch four completes the catalogue with seven more: <strong>Four</strong>, to the ends of the earth — Eden’s rivers, four camps, four beasts, four winds, and four friends on a roof. <strong>Five</strong>, the counter-stop number — five smooth stones with every invented reason badged overclaimed, five loaves unexplained, five wise and five foolish. <strong>Eight</strong>, the day after seven — eighth-day circumcision, eight souls through water, eight days later in a locked room, “new beginning” weighed as observation, not a stated key. <strong>Thirty</strong> — Joseph, Levites and Jesus beginning at about thirty, and thirty pieces of silver, a slave’s price weighed out for the Shepherd. <strong>1,000</strong> — cattle on a thousand hills, a thousand years as yesterday, and Revelation 20’s millennium with premillennial, amillennial and postmillennial readings side by side. <strong>144,000</strong> — heard sealed, then a multitude no one could number, every reading kept open and no roster sold. And <strong>490 — seventy sevens</strong>: Daniel’s decree, its six stated goals, every timetable refused, ending at Jesus’ seventy-sevenfold forgiveness and “no one knows the day or hour.” Nineteen numbers in all. At every stop you guess first — pattern in the text, observed pattern, ordinary count, or stretched later — changeable until you reveal the badge: stated, observed, symbolic, historical, overclaimed, or reading debated. No numerology, no date-setting, no score pressure. Just honest weighing, one number at a time.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 07 · nineteen numbers · catalogue complete</span>
-            <div><a class="seed-cta" href={`/seeds/${seed07.id}/`}>Pattern or coincidence? <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-        )}
-        {seed08 && (
-<div class="seed-feature">
-          <a class="packet manuscript reveal" href={`/seeds/${seed08.id}/`} aria-label="Seed 08 — Follow the word. A deep dive, not a flip game: thirty-two words from hesed to abba, the catalogue complete, each a full chapter. Begin slowly.">
-            <span class="packet-inner">
-              <span class="p-brand">mustard. · seed 08</span>
-              <svg viewBox="0 0 120 110" aria-hidden="true">
-                <g font-family="Newsreader,Georgia,serif" fill="#f2d492" text-anchor="middle">
-                  <text x="34" y="30" font-size="23">חֶסֶד</text>
-                  <text x="86" y="30" font-size="19" opacity=".88">שָׁלוֹם</text>
-                  <text x="34" y="55" font-size="21" opacity=".85">רוּחַ</text>
-                  <text x="86" y="55" font-size="18" opacity=".92">λόγος</text>
-                  <text x="34" y="80" font-size="18" opacity=".92">ἀγάπη</text>
-                  <text x="86" y="80" font-size="18" opacity=".85">καιρός</text>
-                  <text x="34" y="102" font-size="15" opacity=".88">μετάνοια</text>
-                  <text x="86" y="102" font-size="20" opacity=".95">אָמֵן</text>
-                </g>
-                <ellipse cx="60" cy="106" rx="34" ry="4" fill="#f6ecdd" opacity=".18"/>
-              </svg>
-              <span class="p-title long">follow<br>the word</span>
-              <span class="p-sub">32 words · hesed to abba · catalogue complete</span>
-              <span class="p-foot">hear · map · sit slowly</span>
-            </span>
-          </a>
-          <div class="featured-copy reveal">
-            <h3>Follow <span class="serif">the word</span></h3>
-            <p>Some words carry more than any single English word can hold — and this seed refuses to hurry them. No flip game, no guessing: each word gets a full chapter. Hear it in its own script, map its range from core sense to figurative height, weigh what English flattens, meet its neighbour words with their overlaps left honest, then sit inside six to eight verses where the word does its work — context, translation choices compared, and the verse read again with the full range restored. Batch one opens four load-bearing words. <strong>Hesed</strong> — loyal love that stays, split by English into love, mercy and kindness, none of them wide enough: proclaimed by God after the golden calf, performed by Ruth, remembered by David for Jonathan’s sake, sung twenty-six times in Psalm 136, desired by God above sacrifice, confessed in the ruins of Lamentations, and loved, Micah says, alongside justice. <strong>Shalom</strong> — not merely calm and not merely no war, but wholeness: asked after an old father’s health, landing at the end of Aaron’s blessing, named on Gideon’s altar in enemy country, prayed over Jerusalem, sought even for Babylon, promised in a Prince whose government has no end, purchased by a Servant’s wounds, and given by Jesus the night before the cross. <strong>Ruach</strong> — wind, breath and Spirit in one Hebrew word, where every capital letter is a translator’s decision: hovering over the waters, driving back the sea, shared with seventy elders, rushing on David while a harmful spirit torments Saul, prayed for in Psalm 51, breathed into dry bones, poured out on all flesh, and set against human might in Zechariah. And <strong>Logos</strong> — word, message, reason, account, carrying Israel’s <em>dābār</em> inside Greek dress: the word by which heavens were made and which never returns empty, with God and God in the beginning, become flesh and tabernacling among us, sown like seed in human soil, living and active and discerning hearts, handled by apostolic hands, and named at last on the white horse — The Word of God. Batch two adds four more chapters. <strong>Agape</strong> — love tested by its object and proved in self-giving, with phileō, eros and storgē kept honest and overlapping, John 21 freed from a rigid ladder, and Demas as the counter-stop: agape aimed at the present age. <strong>Kairos</strong> — the fitting, appointed, decisive time, from Ecclesiastes’ seasons to the fulfilled time in Mark, the missed visitation, chronos overlap in Acts 1 and Galatians 4, and redeeming the opportunity in evil days. <strong>Metanoia</strong> — a changed mind that becomes a changed direction: fruit worthy of repentance, heaven’s joy over the found, Pentecost, godly grief, Esau’s tears and churches recalled to first love. And <strong>Amen</strong> — the Hebrew loanword carried into Greek and English: assent to curses and blessings, Jesus’ solemn “truly I say,” God’s Yes answered by our Amen, Christ named the Amen, and the church’s final “Amen. Come, Lord Jesus.” Batch three turns to the Hebrew heart. <strong>Nephesh</strong> — the living being, self and appetite, not an immortal part tucked inside you: Adam becomes a nephesh, animals are nephesh, the nephesh thirsts, sins, dies and blesses. <strong>Lev</strong> — the heart that thinks, decides and commits, from Pharaoh’s hardened resolve to the promised heart of flesh. <strong>Emet</strong> — truth as reliability you can lean on, travelling with hesed from Exodus 34 to Psalm 117. <strong>Mishpat</strong> — justice as right order restored, pleaded by Abraham, executed for widow and orphan, rolling like waters, brought to the nations by a gentle Servant. <strong>Tsedaqah</strong> — righteousness credited to Abraham, practised by his household, received as a robe, and given away as alms. And <strong>Qadosh</strong> — holy as claimed by God: ground, Sabbath, gold plate, people, and the thrice-holy King. Batch four turns to Greek life. <strong>Basileia</strong> — the reign of God announced, prayed for, grown from mustard seed, refused by Pilate’s methods and finished when God is all in all. <strong>Pistis</strong> — Abraham hoping against hope, a centurion trusting a word, a father crying “help my unbelief,” James insisting living faith works. <strong>Charis</strong> — favour found by Mary, fullness in Christ, grace reigning, training, sufficing and overflowing in Macedonian generosity. <strong>Eirene</strong> — peace announced to shepherds, bequeathed before the cross, made between enemies, guarding hearts in prison. <strong>Soteria</strong> — seen by Simeon, today in Zacchaeus’s house, survival in shipwreck, belonging to God and the Lamb. And <strong>Pneuma</strong> — dove, wind, Helper, Pentecost fire, groaning intercessor, gifts and fruit, and the final “Come.” Batch five takes the pairs and cautions head-on. <strong>Phileō</strong> — affectionate love, not lesser love: the Father loves the Son, Lazarus is beloved, Peter is restored, Judas kisses, Laodicea is reproved because she is loved. <strong>Chronos</strong> — duration, ages and delay, not empty clock-time: fulfilled for Elizabeth, fixed by the Father, full when the Son was sent, and one day no more delay. <strong>Sarx</strong> — flesh the Word became, flesh-confidence that must die, flesh crucified with its passions. <strong>Sōma</strong> — the body offered, indwelt, one in Christ and raised in glory, never a shell to escape. <strong>Ekklesia</strong> — assembly, congregation, church, with the “called-out ones” root fallacy named in the open and Acts 19’s riot as counter-stop. And <strong>Euangelion</strong> — good news before advice: beautiful feet, kingdom at hand, power of God, another gospel accursed, an eternal gospel to every nation. Batch six completes the catalogue. <strong>Kabod / Doxa</strong> — glory with weight: presence that departs from talismans, undoes Isaiah, arrives in flesh full of grace and truth, and lights the final city. <strong>Parakletos</strong> — Helper, Advocate, Comforter in one called-alongside Person, teaching, witnessing, convicting, guiding, and advocating in heaven. <strong>Hallelujah</strong> — a sentence, not a mood: praise Yah, all of you, for He reigns. <strong>Selah</strong> — the word nobody can translate, seventy-four times in sung Scripture, its chapter built on the honest reveal: we don’t know. <strong>Maranatha</strong> — Aramaic longing in a Greek letter, parsing open, prayer sure. And <strong>Abba</strong> — Father, not Daddy: the Son’s anguished trust shared with adopted heirs by the Spirit’s cry. Thirty-two words, the catalogue complete. Misuse guards in the open, debates left on the table, and every chapter ending the same slow way: sit with it, pray it, carry one line.</p>
-            <span class="status-pill"><i aria-hidden="true"></i>seed 08 · thirty-two words · catalogue complete · deep dive</span>
-            <div><a class="seed-cta" href={`/seeds/${seed08.id}/`}>Sit with one word <span aria-hidden="true">→</span></a></div>
-          </div>
-        </div>
-      </div>
-        )}
-      </div>
-
-      <a class="sim-door reveal" href="/simulators/" aria-label="Simulators — step inside a feast, a day, a choice. Twenty-one chunks now open.">
-        <svg class="door-art" viewBox="0 0 120 140" aria-hidden="true">
-          <rect x="26" y="14" width="68" height="112" rx="6" fill="#f4ecd7"/>
-          <rect x="38" y="30" width="44" height="96" rx="4" fill="#6b4f31"/>
-          <path d="M60 34 v88" stroke="#573f26" stroke-width="3"/>
-          <circle cx="74" cy="80" r="4" fill="#e8b94e"/>
-          <path d="M34 44 q-4 20 0 40 M86 44 q4 20 0 40 M42 24 q18 -5 36 0" stroke="#c96a55" stroke-width="5" fill="none" stroke-linecap="round"/>
-          <circle cx="60" cy="8" r="5" fill="#e8b94e"/>
-        </svg>
-        <span>
-          <p class="door-kicker">simulators · 5 collections · 22 chunks</p>
-          <h3>Step inside <span class="serif">a feast, a day, a choice.</span></h3>
-          <p class="door-sub">Small chunks, lived from inside — two or three minutes each. Twenty-two chunks — <strong>Passover night</strong> to <strong>Tabernacles</strong>, seven in the temple set from the <strong>morning tamid</strong> to <strong>building the tabernacle</strong> itself, eight ordinary mercies — now gathered into five journeys: <strong>One day under Torah</strong>, <strong>Three times a year</strong>, <strong>Fifty years to Jubilee</strong>, <strong>Visiting the temple</strong>, and <strong>Jesus’ final week</strong>.</p>
-        </span>
-        <span class="door-cta">Enter →</span>
-      </a>
-
-      <div class="all-seeds reveal">
-        <h3>the seeds so far</h3>
-        <p class="list-note">The garden will grow slowly, in its season.</p>
-        <div>
-          {seeds.map((seed) => seed.data.status === 'live' ? (
-            <a class="seed-row" href={`/seeds/${seed.id}/`}>
-              <span class="num">seed {String(seed.data.order).padStart(2, '0')}</span>
-              <span class="body">
-                <span class="name">{seed.data.title}</span>
-                <div class="desc">{seed.data.oneLiner}</div>
-              </span>
-              <span class="tag live">live</span>
-            </a>
-          ) : (
-            <div class="seed-row">
-              <span class="num">seed {String(seed.data.order).padStart(2, '0')}</span>
-              <span class="body">
-                <span class="name">{seed.data.title}</span>
-                <div class="desc">{seed.data.oneLiner}</div>
-              </span>
-              <span class="tag">coming</span>
-            </div>
-          ))}
-        </div>
-      <p class="sim-note">Looking for <strong>Passover night</strong>, <strong>Sabbath</strong>, or the other twenty? They are not seeds — they are the twenty-two <a href="/simulators/">simulator chunks</a>, through the door above.</p>
+      <div class="garden-cards">
+        <a class="seed-card light reveal" href="/seeds/is-it-in-the-bible/" style="--g:#c9932f;--g2:#eec25e">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">01</span><span class="sc-chip">45 claims</span></span>
+          <span class="sc-name">Is it actually in the Bible?</span>
+          <span class="sc-line">Guess if a familiar claim is really Scripture, then check.</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card  reveal" href="/seeds/walk-with-them/" style="--g:#2f4531;--g2:#3d5a40">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">02</span><span class="sc-chip">25 walks</span></span>
+          <span class="sc-name">Walk with them, slowly</span>
+          <span class="sc-line">Walk beside someone in Scripture, stop by stop.</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card  reveal" href="/seeds/follow-the-promise/" style="--g:#1f3a34;--g2:#2c5049">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">03</span><span class="sc-chip">42 threads</span></span>
+          <span class="sc-name">Follow the promise</span>
+          <span class="sc-line">Trace one promise across the centuries, stop by stop.</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card  reveal" href="/seeds/follow-the-place/" style="--g:#7c4030;--g2:#96503d">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">04</span><span class="sc-chip">35 places</span></span>
+          <span class="sc-name">Follow the place</span>
+          <span class="sc-line">Stand in one place and watch the centuries gather.</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card  reveal" href="/seeds/follow-the-name/" style="--g:#232c4e;--g2:#2e3a63">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">05</span><span class="sc-chip">39 names</span></span>
+          <span class="sc-name">Follow the name</span>
+          <span class="sc-line">Follow one name through Scripture, stop by stop.</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card  reveal" href="/seeds/follow-the-question/" style="--g:#463654;--g2:#5a4668">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">06</span><span class="sc-chip">37 questions</span></span>
+          <span class="sc-name">Follow the question</span>
+          <span class="sc-line">Sit with one question until it becomes a prayer.</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card  reveal" href="/seeds/follow-the-number/" style="--g:#173a33;--g2:#1e4a42">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">07</span><span class="sc-chip">19 numbers</span></span>
+          <span class="sc-name">Follow the number</span>
+          <span class="sc-line">Guess at each stop: pattern, or coincidence?</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card  reveal" href="/seeds/follow-the-word/" style="--g:#38202a;--g2:#4a2c35">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">08</span><span class="sc-chip">32 words</span></span>
+          <span class="sc-name">Follow the word</span>
+          <span class="sc-line">A slow deep dive into one Hebrew or Greek word.</span>
+          <span class="sc-cta">open seed <span class="arr" aria-hidden="true">→</span></span>
+        </a>
+        <a class="seed-card sim-card reveal" href="/simulators/" style="--g:#223626;--g2:#35503a">
+          <span class="sc-top"><span class="sc-num" aria-hidden="true">&middot;</span><span class="sc-chip">22 scenes</span></span>
+          <span class="sc-name">Simulators</span>
+          <span class="sc-line">Step inside a feast, a day, a choice — a few minutes each.</span>
+          <span class="sc-cta">step inside <span class="arr" aria-hidden="true">→</span></span>
+        </a>
       </div>
     </div>
   </section>

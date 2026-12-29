@@ -12,7 +12,7 @@ const numberList = numberData.numbers.map((n) => n.name).join(', ');
   <div class="p-top">
     <a class="p-mark" href="/"><i aria-hidden="true"></i>mustard.</a>
     <nav class="p-links" aria-label="Number navigation">
-      <a href="/">home</a><a href="/seeds/follow-the-question/">seed 06</a><a href="/simulators/">simulators</a>
+      <a href="/">home</a><a href="/seeds/follow-the-question/">seed 06</a><a href="/seeds/follow-the-word/">seed 08</a><a href="/simulators/">simulators</a>
     </nav>
   </div>
   <p class="p-kicker">seed 07 · follow the number</p>
@@ -26,8 +26,8 @@ const numberList = numberData.numbers.map((n) => n.name).join(', ');
 
 <main>
   <section class="p-card" id="nPicker" aria-label="Choose a number">
-    <h2>Choose a number · nineteen · catalogue complete</h2>
-    <p>Batch one opens the four load-bearing numbers. <strong>Seven</strong> — completeness and rest: the seventh day blessed, Sabbath and Jubilee cycles, Lamech’s seventy-sevenfold vengeance reversed by Jesus into forgiveness, Naaman dipping seven times, Daniel’s seventy sevens, and Revelation built in sevens. <strong>Forty</strong> — testing and transition: flood rain, Moses and Elijah on the mountain, forty years humbled and fed, Goliath’s forty days of taunting, Jonah’s deadline of mercy, Jesus tempted, and forty days with the risen King — with forty’s round, schematic side named honestly. <strong>Twelve</strong> — the people of God: twelve brothers, pillars, breastpiece stones, Jordan stones, Solomon’s officers, twelve apostles, twelve thrones, Matthias restoring the number, and twelve gates that never shut. And <strong>Three — the third day</strong> — rescue arriving again and again: Abraham on Moriah, Israel at Sinai, Hezekiah healed, Hosea’s “raise us up” still debated, Jonah’s sign stated by Jesus, and the creed itself: raised on the third day. Batch two adds <strong>Ten</strong> — words and judgement: plagues tradition counts as ten, the Ten Words God states as ten, a tenth given back, ten virgins, ten horns. <strong>Seventy</strong> — nations, elders, exile years and disciples sent two by two, its counts honestly varying between manuscripts. <strong>153 fish</strong> — the honesty showcase: one counted catch, and Augustine, Jerome and gematria proposals all labelled speculation. And <strong>666</strong> — Solomon’s gold first as the ordinary counter-stop, then the 616 variant, Nero and empire readings weighed as readings, later barcode certainty badged overclaimed, and Jesus’ “no one knows” as the guardrail. Batch three adds <strong>One</strong> — one flesh, one people at Babel, the Shema’s “the LORD is one” with echad’s range carried openly, Jesus’ “I and the Father are one,” Paul’s one man and one body, and Martha’s “one thing” with its manuscript variant as the counter-stop. <strong>Two witnesses</strong> — the rule stated in Torah, quoted by Jesus and Paul, sent two by two as an observed echo, and Revelation’s two witnesses left unnamed, every identification badged a debated reading. <strong>Six</strong> — the sixth day called very good, six days of manna, six years of sowing, six cities of refuge, six wings, six ordinary stone jars, darkness from the sixth hour, and “six means man” weighed at Revelation 13 and badged overclaimed. And <strong>Fifty</strong> — Abraham bargaining for fifty righteous, count fifty days to Weeks, the fiftieth year of Jubilee with its forty-ninth-or-fiftieth calendar debated, Levites retiring at fifty, fifty watching prophets, the year of the LORD’s favour, and Pentecost arriving on the count. Batch four completes the catalogue: <strong>Four</strong> — Eden’s four rivers, four camps around the tent, Ezekiel’s four creatures, Daniel’s four beasts interpreted by the angel himself, four friends lowering a mat, four winds held back. <strong>Five</strong> — the honesty showcase: five smooth stones and every reason preachers invented for them, five loaves Jesus blessed without explaining, five wise and five foolish with the meaning stated by Jesus. <strong>Eight</strong> — circumcision on the eighth day, the feast’s eighth day, Jesse’s eighth son, eight persons through the water with Peter’s stated correspondence, eight days later behind locked doors. <strong>Thirty</strong> — Joseph at thirty, a slave priced at thirty shekels, Levites from thirty, Jesus about thirty, and thirty pieces of silver thrown to the potter. <strong>1,000</strong> — a thousand generations, cattle on a thousand hills, a thousand years as yesterday, Peter’s both-ways-round patience, and Revelation 20’s thousand years with all three millennium readings on the table. <strong>144,000</strong> — stars Abram could not number, a census that could, Ezekiel’s mark, John hearing 144,000 sealed and seeing a multitude no one could number, Dan’s unexplained absence, and a city wall of 144 cubits. And <strong>490 — seventy sevens</strong>: Jubilee arithmetic, Jeremiah’s seventy years, Daniel praying instead of calculating, six stated goals, debated anchors with no chart presented as fact, Lamech’s vengeance reversed into forgiveness, and Jesus’ refusal — “no one knows the day or hour.” At each stop, guess before you reveal — your guess is changeable until you reveal, never scored against you, never stored. No numerology. No date-setting. Just honest weighing.</p>
+    <h2>Choose a number</h2>
+    <p>Choose a number and weigh it stop by stop — seven, forty, twelve, 666, 153 fish. At each stop, read the verse, make your guess, then see how the number stands there. Filter or search to begin.</p>
     <div class="filter-row" id="nFilters" role="group" aria-label="Filter numbers">
       <div class="thread-search">
         <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
@@ -42,8 +42,8 @@ const numberList = numberData.numbers.map((n) => n.name).join(', ');
 
   <section class="p-card" id="nStage" aria-label="Number journey">
     <h2 id="nHead">Number 1 of 19</h2>
-    <p id="nIntro"></p>
-    <p class="modern-line" id="nLang"></p>
+    <div id="nIntro"></div>
+    <div class="modern-line" id="nLang"></div>
 
     <div class="scene" style="margin-top:20px">
       <svg viewBox="0 0 720 260" aria-hidden="true">
@@ -85,7 +85,8 @@ const numberList = numberData.numbers.map((n) => n.name).join(', ');
   <section class="p-card">
     <h2>How to weigh a number</h2>
     <p class="p-verse">“But concerning that day and hour no one knows… but the Father only.” — Matthew 24:36</p>
-    <p>Read the verse first. Then guess — <strong>pattern in the text</strong>, <strong>observed pattern</strong>, <strong>ordinary count</strong>, or <strong>stretched later</strong> — change your mind as often as you like, and reveal when ready. The badge is a flat readout of how the number stands at that stop; your guess buttons are the raised, tappable things. Nothing is scored against you and nothing is stored: the end tally simply shows how many stops were stated, observed, symbolic, counted, overclaimed or debated — and how you called them. This seed refuses two things on purpose: numerology that treats numbers as secret codes, and date-setting that turns patterns into timetables. Jesus’ own words above are the guardrail.</p>
+    <p>Read the verse first. Then guess — <strong>pattern in the text</strong>, <strong>observed pattern</strong>, <strong>ordinary count</strong>, or <strong>stretched later</strong> — change your mind as often as you like, and reveal when ready. The badge then shows how the number stands at that stop. At the end, a tally shows how the stops fell — stated, observed, symbolic, counted, stretched, or debated — and how you called them.</p>
+    <p>Numbers here are never a secret code or a timetable; Jesus’ own words above set the tone.</p>
     <div class="legend" aria-label="Badge meanings">
       <span class="badge stated">Stated pattern</span>
       <span class="badge observed">Observed pattern</span>
@@ -94,7 +95,14 @@ const numberList = numberData.numbers.map((n) => n.name).join(', ');
       <span class="badge overclaimed">Overclaimed</span>
       <span class="badge debated">Reading debated</span>
     </div>
-    <p style="margin-top:14px"><strong>Stated pattern</strong> — the text itself draws the line. <strong>Observed pattern</strong> — we notice the rhyme; the text doesn’t announce it. <strong>Symbolic in text</strong> — the passage uses the number as a symbol, often explaining it. <strong>Historical count</strong> — the number simply counts something in the story. <strong>Overclaimed</strong> — later readers stretch it beyond what is written. <strong>Reading debated</strong> — faithful readers differ; both readings stay on the table.</p>
+    <ul class="badge-list">
+      <li><strong>Stated pattern</strong><span>The text itself draws the line.</span></li>
+      <li><strong>Observed pattern</strong><span>The rhyme is there to notice; the text doesn’t announce it.</span></li>
+      <li><strong>Symbolic in text</strong><span>The passage uses the number as a symbol, often explaining it.</span></li>
+      <li><strong>Historical count</strong><span>The number simply counts something in the story.</span></li>
+      <li><strong>Stretched later</strong><span>Later readers stretch it beyond what is written.</span></li>
+      <li><strong>Reading debated</strong><span>Faithful readers differ; both readings stay on the table.</span></li>
+    </ul>
   </section>
 </main>
 
@@ -337,7 +345,7 @@ import numberData from '../../data/follow-the-number/numbers.json';
     cross:'<g><path d="M360 92 V238 M316 140 H404" stroke="#f4ecd7" stroke-width="13" stroke-linecap="round"/><circle cx="360" cy="140" r="66" fill="#f2c14e" opacity=".14"/></g>',
     darkness:'<g><circle cx="360" cy="128" r="44" fill="#f4ecd7" opacity=".9"/><circle cx="382" cy="114" r="38" fill="#14332f"/><g fill="#f7ecc8" opacity=".55"><circle cx="286" cy="96" r="3"/><circle cx="448" cy="88" r="3"/><circle cx="420" cy="168" r="2.6"/><circle cx="300" cy="176" r="2.6"/></g><path d="M252 240 C316 196 404 196 468 240 Z" fill="#0f2723"/></g>'
   };
-  var BADGES=numberData.badges;
+  var BADGES={stated:"Stated pattern",observed:"Observed pattern",symbolic:"Symbolic in text",historical:"Historical count",overclaimed:"Overclaimed",debated:"Reading debated"};
   var GUESSES=[
     ["pattern","Pattern in the text","Scripture itself draws the line"],
     ["observed","Observed pattern","We notice the rhyme; the text doesn’t announce it"],
@@ -385,7 +393,7 @@ import numberData from '../../data/follow-the-number/numbers.json';
       grid.appendChild(b);
     });
     $("nPickerEmpty").hidden=n>0;
-    $("nPickerStatus").textContent=n===NUMBERS.length?"Nineteen numbers — the catalogue complete: seven, forty, twelve, three, ten, seventy, 153 fish, 666, one, two witnesses, six, fifty, four, five, eight, thirty, 1,000, 144,000, and 490. Choose one and start guessing.":n+" of "+NUMBERS.length+" numbers shown.";
+    $("nPickerStatus").textContent=n===NUMBERS.length?"Choose a number and weigh it slowly.":n+" of "+NUMBERS.length+" numbers shown.";
   }
   function selectN(i,scroll){
     cur=i;idx=0;$("nTally").hidden=true;
@@ -395,8 +403,8 @@ import numberData from '../../data/follow-the-number/numbers.json';
   function renderStage(){
     var p=NUMBERS[cur];
     $("nHead").textContent="Number "+(cur+1)+" of "+NUMBERS.length+" · "+p.name+" · "+p.kindLabel.toLowerCase();
-    $("nIntro").textContent=p.intro;
-    $("nLang").textContent=p.lang;
+    $("nIntro").innerHTML=window.mustardExplain(p.intro);
+    $("nLang").innerHTML=window.mustardExplain(p.lang);
     $("nGlyph").textContent=p.glyph;
     $("nGlyphSub").textContent=p.glyphSub;
     var eras=[];p.stops.forEach(function(s){if(eras.indexOf(s.era)===-1)eras.push(s.era)});
@@ -420,7 +428,7 @@ import numberData from '../../data/follow-the-number/numbers.json';
     if(!guess)return "No guess this time — fair enough. The badge is "+BADGES[s.badge].toLowerCase()+". Here is why.";
     if(guess===want)return "You called it. The badge is "+BADGES[s.badge].toLowerCase()+" — here is the evidence.";
     var gl=GUESSES.filter(function(g){return g[0]===guess})[0][1].toLowerCase();
-    return "You guessed “"+gl+"” — the badge lands at "+BADGES[s.badge].toLowerCase()+". No score, no shame: here is the evidence, weigh it yourself.";
+    return "You guessed “"+gl+"” — the badge lands at "+BADGES[s.badge].toLowerCase()+". Here is the evidence — weigh it yourself.";
   }
   function renderStop(){
     var p=NUMBERS[cur],s=p.stops[idx],n=p.stops.length,cur2=st();
@@ -447,7 +455,7 @@ import numberData from '../../data/follow-the-number/numbers.json';
         return '<button type="button" class="guess-opt" data-g="'+g[0]+'" aria-pressed="'+(cur2.guess===g[0]?"true":"false")+'"'+(cur2.revealed?" disabled":"")+'>'+esc(g[1])+'<small>'+esc(g[2])+'</small></button>';
       }).join("")+'</div>'+
       (cur2.revealed
-        ? '<div class="verdict"><b>The reveal · '+esc(BADGES[s.badge])+'</b><p>'+esc(verdictText(s,cur2.guess))+'</p></div>'
+        ? '<div class="verdict"><b>The reveal · '+esc(BADGES[s.badge])+'</b>'+window.mustardExplain(verdictText(s,cur2.guess))+'</div>'
         : '<button type="button" class="reveal-btn" id="nReveal">Reveal the badge →</button>'+
           '<p class="guess-note">Change your guess as often as you like until you reveal. Guessing is optional — revealing without a guess is fine too.</p>')+
       '</div>';
@@ -458,8 +466,8 @@ import numberData from '../../data/follow-the-number/numbers.json';
       '<blockquote>'+esc(s.verse)+'<footer>'+esc(s.ref)+'</footer></blockquote>'+
       guessHtml+
       (cur2.revealed
-        ? '<h4 class="why-h">Weighing it honestly</h4><p class="why">'+esc(s.why)+'</p>'+
-          (s.note?'<div class="note"><b>Reading it honestly</b><p>'+esc(s.note)+'</p></div>':'')
+        ? '<h4 class="why-h">Weighing it honestly</h4><div class="why">'+window.mustardExplain(s.why)+'</div>'+
+        (s.note?'<div class="note"><b>Reading it honestly</b>'+window.mustardExplain(s.note)+'</div>':'')
         : '')+
       '</div>';
     $("nStop").querySelectorAll(".guess-opt").forEach(function(b){
@@ -502,21 +510,21 @@ import numberData from '../../data/follow-the-number/numbers.json';
     }).join("");
     var yourLine=called===0
       ? "You revealed without guessing, or skipped the guessing — the tally above is the number’s own shape, and that is the point."
-      : "Of the stops you guessed on, you called "+matched+" of "+called+" the way the badge landed"+(debatedSeen?" — plus "+debatedSeen+" debated stop"+(debatedSeen===1?"":"s")+" where no guess is wrong":"")+". No score kept, nothing stored.";
+      : "Of the stops you guessed on, you called "+matched+" of "+called+" the way the badge landed"+(debatedSeen?" — plus "+debatedSeen+" debated stop"+(debatedSeen===1?"":"s")+" where no guess is wrong":"")+". ";
     $("nTallyBody").innerHTML=
       '<p class="pray-body">The tally for</p>'+
       '<p class="pray-q">'+esc(p.glyph)+' · '+esc(p.name)+'</p>'+
       '<div class="tally-grid">'+cells+'</div>'+
-      '<p class="pray-body" style="text-align:left">'+esc(yourLine)+'</p>'+
-      '<p class="pray-body" style="margin-top:18px;text-align:left">'+esc(p.summary)+'</p>'+
+      '<div class="pray-body" style="text-align:left">'+window.mustardExplain(yourLine)+'</div>'+
+      '<div class="pray-body" style="margin-top:18px;text-align:left">'+window.mustardExplain(p.summary)+'</div>'+
       '<p class="carry-line">'+esc(p.carry)+'</p>'+
       '<p class="pray-body" style="font-size:14.5px!important">'+esc(p.carryRef)+'</p>'+
       '<div class="trail" aria-label="Stops you followed">'+p.stops.map(function(s){return "<span>"+esc(s.short)+"</span>"}).join("")+'</div>'+
       '<p class="share-line" style="text-align:left">'+esc(shareText(p,counts))+'</p>'+
-      '<p class="private-note">The share line carries the number and its tally only — never a prediction, never your guesses.</p>'+
+      '<p class="private-note">If you share this, only the number and its tally go with it.</p>'+
       '<p id="nCopyNote" style="margin-top:12px;font-size:14.5px" aria-live="polite"></p>'+
       '<div class="pray-nav">'+
-      '<button type="button" class="primary" id="nCopy">Copy the share line</button>'+
+      '<button type="button" class="primary" id="nCopy">Copy a line to share</button>'+
       '<button type="button" id="nAgain">Guess this number again</button>'+
       '<button type="button" id="nChoose">Choose another number</button>'+
       '<a href="/">Back home</a></div>';

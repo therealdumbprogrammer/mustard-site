@@ -53,7 +53,7 @@
       backBtn=document.getElementById('poBack'), hintEl=document.getElementById('poHint');
   var dots=document.getElementById('poDots').children;
 
-  function setFb(text){ if(text){fbEl.textContent=text;fbEl.hidden=false}else{fbEl.hidden=true;fbEl.textContent=''} }
+  function setFb(text){ if(text){fbEl.innerHTML=window.mustardExplain(text);fbEl.hidden=false}else{fbEl.hidden=true;fbEl.textContent=''} }
   function refreshNav(){
     backBtn.disabled=beat===0;
     nextBtn.disabled=!done[beat];
@@ -69,7 +69,7 @@
     document.getElementById('poHour').textContent=b.hour;
     document.getElementById('poKicker').textContent=b.kicker;
     document.getElementById('poTitle').textContent=b.title;
-    document.getElementById('poCopy').textContent=b.copy;
+    document.getElementById('poCopy').innerHTML=window.mustardExplain(b.copy);
     document.getElementById('poRef').textContent=b.ref;
     tapsEl.innerHTML=''; actionsEl.innerHTML='';
     var poChosen=picked[beat]?Object.keys(picked[beat])[0]:undefined;
@@ -150,7 +150,7 @@
   document.getElementById('poRestart').addEventListener('click',restart);
   document.getElementById('poShare').addEventListener('click',function(){
     var btn=this,text=document.getElementById('poShareLine').textContent;
-    function doneMsg(){btn.textContent='Copied — pass it on 🌱';setTimeout(function(){btn.textContent='Share this chunk'},2600)}
+    function doneMsg(){btn.textContent='Copied — pass it on 🌱';setTimeout(function(){btn.textContent='Share this scene'},2600)}
     function copy(){
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(doneMsg).catch(doneMsg)}
       else{var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();

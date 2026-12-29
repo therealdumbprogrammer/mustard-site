@@ -160,7 +160,7 @@ function makeCollection(cfg){
     $(p+'Scene').innerHTML=cfg.scene(end?cfg.endScene:beat.scene);
     $(p+'Kicker').textContent=end?cfg.endKicker:beat.kicker;
     $(p+'Title').textContent=end?cfg.endTitle:beat.title;
-    $(p+'Copy').textContent=end?cfg.endCopy:beat.copy;
+    $(p+'Copy').innerHTML=window.mustardExplain(end?cfg.endCopy:beat.copy);
     $(p+'Ref').textContent=end?cfg.endRef:beat.ref;
     var badge=$(p+'Badge');badge.hidden=end||!beat.badge;badge.textContent=(!end&&beat.badge)||'';
     cfg.readout(picked,step,end);
@@ -174,9 +174,9 @@ function makeCollection(cfg){
       act.appendChild(btn);
     });
     var pick=end?undefined:picked[step],fb=$(p+'Feedback');
-    if(pick!==undefined){fb.hidden=false;fb.textContent=beat.choices[pick].fb}else fb.hidden=true;
+    if(pick!==undefined){fb.hidden=false;fb.innerHTML=window.mustardExplain(beat.choices[pick].fb)}else fb.hidden=true;
     $(p+'ChunkLink').innerHTML=end?cfg.endLinks:
-      (beat.chunk?'This moment in full: <a href="/simulators/'+beat.chunk[0]+'/">play the full chunk · '+beat.chunk[1]+' →</a>':'');
+      (beat.chunk?'This moment in full: <a href="/simulators/'+beat.chunk[0]+'/">play the full scene · '+beat.chunk[1]+' →</a>':'');
     $(p+'Close').hidden=!end;
     $(p+'Nav').hidden=end;
     if(end)cfg.onEnding(picked);
@@ -217,8 +217,8 @@ makeCollection({
   onEnding:function(picked){
     var tags=FW.map(function(b,i){return b.choices[picked[i]].tag});
     $('jwWeekCard').innerHTML='<p class="jw-lede">You stayed for the whole week — and the week ended at an empty tomb.</p>'
-      +'<p>You '+tags.slice(0,4).join(', ')+'. Then you '+tags.slice(4,7).join(', ')+', '+tags[7]+' — and at dawn you '+tags[8]+'.</p>'
-      +'<p>Nothing you chose changed what happened. That was never the invitation. The invitation was to witness — and witnesses, in this story, become messengers.</p>';
+      +window.mustardExplain('You '+tags.slice(0,4).join(', ')+'. Then you '+tags.slice(4,7).join(', ')+', '+tags[7]+' — and at dawn you '+tags[8]+'.')
+      +window.mustardExplain('Nothing you chose changed what happened. That was never the invitation. The invitation was to witness — and witnesses, in this story, become messengers.');
     $('jwShareLine').textContent='I walked Jesus’ final week day by day — branches, a widow’s coins, bread broken, a garden, darkness at noon, a silent Sabbath — and ended at an empty tomb. “He is not here, for he has risen, as he said.” (Matt 28:6) — mustard.';
   }
 });

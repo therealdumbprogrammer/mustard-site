@@ -1,7 +1,7 @@
 ---
 title: "Walk with them, slowly"
 verb: "Walk"
-oneLiner: "Twenty-five walks through Scripture — choose a walker and go stop by stop, noticing not just where they went, but why they came, what happened, and what it cost."
+oneLiner: "Walk beside someone in Scripture, stop by stop."
 status: "live"
 featured: true
 order: 2

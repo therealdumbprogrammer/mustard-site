@@ -8,15 +8,66 @@ const walkerNames = walks.walkers.map((w) => w.name).join(', ');
 <div id="view-walk">
 <main class="wrap">
   <section class="intro">
-    <div class="kicker">Twenty-five walks through Scripture</div>
+    <div class="kicker">Seed 02 · Twenty-five walks through Scripture</div>
     <h1>Walk with <em>them</em>, slowly.</h1>
-    <p class="seed-lede">Abraham leaves Ur with a promise; Jacob grasps, wrestles, and limps home as Israel; Joseph is sold into Egypt and forgives his brothers; Moses leads a people he will not settle, and Joshua leads them in — “choose this day”; Ruth clings to Naomi — “where you go I will go”; Elijah outruns a chariot then asks to die, and Elisha picks up his mantle; Jonah sails the wrong way; Jeremiah carries a word nobody wanted; Daniel outlasts two empires in one city; Ezra carries the Law home and Nehemiah rebuilds the wall in fifty-two days; Stephen barely leaves one city. Choose a walker, press play and let the road draw itself, or step stop by stop — tap any place on the map to jump there. Biblical names first; modern names underneath.</p>
+    <p class="seed-lede">Scripture is full of roads — but the point was never just to arrive. This is a way to travel with the people of the Bible at walking pace, and to notice what the journey itself was doing to them.</p>
+    <p class="seed-lede">Choose one person below and go with them stop by stop: why they came to each place, what happened there, and what it cost them. Press play and let the road draw itself, or step at your own pace and tap any place on the map to jump there.</p>
+    <p class="intent-meta"><strong>25 walks</strong> · Old and New Testament · biblical names first, modern names underneath · uncertain places marked as uncertain.</p>
   </section>
+
+
+  <details class="panel how-read">
+    <summary class="how-toggle" aria-label="How to read the badges — expand or collapse">
+      <span class="how-toggle-text">
+        <h2>How to read the badges</h2>
+        <span class="how-hint">What Explicit, Probable, Reconstructed and the rest mean</span>
+      </span>
+      <span class="how-chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"></path></svg></span>
+    </summary>
+    <div class="how-body">
+    <p class="how-intro">Every stop carries a badge that tells you how sure the place and the road to it are, so you can read the map with the right amount of confidence.</p>
+    <div class="badge-guide">
+      <article>
+        <h3>Explicit in Scripture</h3>
+        <p>The text names the place and the sequence.</p>
+      </article>
+      <article>
+        <h3>Probable identification</h3>
+        <p>The modern site is the best-supported match, not a certainty — Lystra and Derbe, or Ziklag, for example.</p>
+      </article>
+      <article>
+        <h3>Reconstructed route</h3>
+        <p>We know the endpoints; the exact road or sea lane between them is inferred, so the line is dashed. Most Old Testament legs are dashed for exactly this reason.</p>
+      </article>
+      <article>
+        <h3>Unknown</h3>
+        <p>Scripture names a station whose site is lost, like Marah, Rephidim or Elijah’s Kerith ravine, so no pin is shown.</p>
+      </article>
+      <article>
+        <h3>Traditional</h3>
+        <p>Held by long tradition rather than settled evidence, like Ur in southern Iraq or Sinai at Jebel Musa.</p>
+      </article>
+      <article>
+        <h3>Inferred</h3>
+        <p>The text implies a place without naming it — for example, Apollos with Paul when 1 Corinthians 16:12 was written.</p>
+      </article>
+      <article>
+        <h3>Debated</h3>
+        <p>Readings differ here, and you will see more than one.</p>
+        <p>You will meet this with the Exodus date, the mountain of Moriah, the authorship of Daniel, the archaeology of Jericho, and other questions readers have long weighed.</p>
+      </article>
+      <article>
+        <h3>Dates &amp; distances</h3>
+        <p>Both are approximate throughout. Distances are straight-line between stops; real mountain roads and real sailing lanes were longer, and legs to unknown places are not counted at all.</p>
+      </article>
+    </div>
+    </div>
+  </details>
 
   <section class="picker-wrap" id="choose-walker" aria-label="Choose who to walk with">
     <div class="picker-head">
       <h2 class="picker-title">Choose who to walk with</h2>
-      <p class="walker-count" id="walkerCount" aria-live="polite">25 walks</p>
+      <p class="walker-count" id="walkerCount" aria-live="polite">25 walks — filter by testament, or search by name.</p>
     </div>
     <div class="walker-filter">
       <div class="filter-row">
@@ -47,7 +98,7 @@ const walkerNames = walks.walkers.map((w) => w.name).join(', ');
 
   <section class="walk-intro" aria-label="About this walk">
     <h2 id="walkerTitle">Walk with <em>Paul</em> — Journey 1 · Cyprus &amp; Galatia</h2>
-    <p class="lede" id="lede">Not a pin on an atlas — a walk. Follow Paul and Barnabas on their first journey, stop by stop, and notice not just where they went, but why they came, what happened, and what it cost.</p>
+    <div class="lede" id="lede">Not a pin on an atlas — a walk. Follow Paul and Barnabas on their first journey, stop by stop, and notice not just where they went, but why they came, what happened, and what it cost.</div>
     <p class="facts" id="facts">First journey · Acts 13–14 · c. AD 46–48 · approximate · 15 stops · 10 places, some revisited · ≈1,990 km · straight-line legs</p>
   </section>
 
@@ -55,7 +106,7 @@ const walkerNames = walks.walkers.map((w) => w.name).join(', ');
     <div class="panel map-panel">
       <div class="map-head">
         <h2 id="mapTitle">The road, as Acts tells it</h2>
-        <p id="mapSub">Schematic map — positions approximate, never an exact ancient path.</p>
+        <p id="mapSub">A simple map — positions are approximate, and the roads are the shape of the journey, not the exact ancient path.</p>
       </div>
       <svg class="map" id="map" viewBox="70 10 780 520" role="img" aria-label="Stylised map of Paul's first missionary journey: from Antioch in Syria to Cyprus, inland through Pisidian Antioch, Iconium, Lystra and Derbe, then back through the same cities to Attalia and home."></svg>
       <div class="legend">
@@ -82,7 +133,7 @@ const walkerNames = walks.walkers.map((w) => w.name).join(', ');
 
       <div class="panel cost" aria-live="polite">
         <h3 id="costTitle">What it cost, so far</h3>
-        <p class="note" id="costNote">A running tally from Acts itself — the kind of list Paul later summed up in 2&nbsp;Corinthians&nbsp;11, in his own words: “once I was stoned.”</p>
+        <div class="note" id="costNote">A running tally from Acts itself — the kind of list Paul later summed up in 2&nbsp;Corinthians&nbsp;11, in his own words: “once I was stoned.”</div>
         <div class="cost-grid">
           <div class="cell"><div class="big" id="costKm">0</div><div class="lbl" id="kmLabel">km travelled*</div></div>
           <div class="cell"><div class="big" id="costChurches">0</div><div class="lbl" id="churchLabel">churches planted</div></div>
@@ -95,28 +146,24 @@ const walkerNames = walks.walkers.map((w) => w.name).join(', ');
     </div>
   </section>
 
-  <section class="timeline" id="walk-stops">
-    <h2>Every stop, in order</h2>
-    <p id="timelineText">The return journey matters as much as the going: they walked back through the same cities to strengthen the new believers and appoint elders (Acts 14:21–23).</p>
+  <section class="timeline" id="walk-stops" aria-label="Places in order">
+    <p class="recap-kicker">The road at a glance</p>
+    <h2>Places in order</h2>
+    <div id="timelineText">The return journey matters as much as the going: they walked back through the same cities to strengthen the new believers and appoint elders (Acts 14:21–23).</div>
     <div class="chips" id="chips"></div>
+    <p class="recap-hint">Tap any place to return to that stop on the map above.</p>
   </section>
 
   <section class="panel end" id="endPanel"></section>
 
-  <section class="honesty">
-    <div class="panel">
-      <h3>How to read the badges</h3>
-      <p><strong style="color:var(--ink)">Explicit in Scripture</strong> — the text names the place and the sequence. <strong style="color:var(--ink)">Probable identification</strong> — the modern site is the best-supported match, not a certainty (Lystra and Derbe, or Ziklag). <strong style="color:var(--ink)">Reconstructed route</strong> — we know the endpoints; the exact road or sea lane between them is inferred, so the line is dashed. Most Old Testament legs are dashed for exactly this reason. <strong style="color:var(--ink)">Unknown</strong> — Scripture names a station whose site is lost, like Marah, Rephidim or Elijah’s Kerith ravine, so we do not invent a pin. <strong style="color:var(--ink)">Traditional</strong> — held by long tradition rather than settled evidence, like Ur in southern Iraq or Sinai at Jebel Musa, and labelled as such. <strong style="color:var(--ink)">Inferred</strong> — the text implies a place without naming it, for example Apollos with Paul when 1 Corinthians 16:12 was written. <strong style="color:var(--ink)">Debated</strong> — scholars genuinely differ, over the Exodus date, the mountain of Moriah, psalm ascriptions, the date and genre of Jonah, the authorship and date of Daniel, the date of Ruth, which Artaxerxes sent Ezra, Joseph's date and Egyptian setting, Jacob's chronology, the archaeology of Jericho and Ai and how the conquest happened, Lamentations' authorship, or whether Luke wrote Luke–Acts; both readings are shown, neither asserted flatly.</p>
-      <p>Dates and distances are approximate throughout. Distances are straight-line between stops; real mountain roads and real sailing lanes were longer, and legs to unknown places are not counted at all.</p>
-    </div>
-    <div class="panel" id="letterPanel"></div>
-  </section>
+  <section class="panel walk-note" id="letterPanel" aria-label="A note on this walk"></section>
+
   <p style="text-align:center;padding:4px 0 26px;margin:0">
     <a class="seed-cross" href="/seeds/is-it-in-the-bible/">seed 01 · Is it actually in the Bible? →</a>
     <a class="seed-cross" href="/seeds/">← all seeds</a>
   </p>
-<p class="walk-foot"><span id="footerJourney"></span></p>
 </main>
+<p class="walk-foot"><span id="footerJourney"></span></p>
 <noscript><p class="walk-noscript">Twenty-five walks through Scripture: {walkerNames}. This seed needs JavaScript to draw the road — please enable it to walk stop by stop.</p></noscript>
 </div>
 <style is:global>
@@ -1136,11 +1183,11 @@ var svg = document.getElementById("map");
     }).join("");
     endPanel.innerHTML=
       '<div class="seed" aria-hidden="true">🌱</div>'+
-      '<h2>'+journey.endTitle+'</h2><p>'+journey.endBody+'</p>'+
+      '<h2>'+journey.endTitle+'</h2>'+window.mustardExplain(journey.endBody)+
       '<div class="stats">'+stats+'</div>'+
       '<div class="actions">'+
         '<button class="primary" id="restartBtn" type="button" style="flex:none">↺&nbsp; Walk it again</button>'+
-        '<button id="copyBtn" type="button">Copy a share line</button>'+
+        '<button id="copyBtn" type="button">Copy a line to share</button>'+
       '</div>'+
       '<p class="share-line" id="shareLine">'+journey.share+'</p>'+
       '<p class="copied" id="copiedMsg" role="status"></p>';
@@ -1158,10 +1205,10 @@ var svg = document.getElementById("map");
         '<div><span>When</span><strong>'+s.date+'</strong></div>'+
         '<div><span>Distance</span><strong>'+from+'</strong></div>'+
       '</div>'+
-      '<div class="qa"><h4>'+(journey.whyLabel||"Why he came here")+'</h4><p>'+s.why+'</p></div>'+
-      '<div class="qa"><h4>What happened</h4><p>'+s.what+'</p></div>'+
-      '<div class="qa wrote"><h4>'+(journey.wroteLabel||"What he wrote")+'</h4><p>'+s.wrote+'</p></div>'+
-      '<div class="context"><strong>The place itself.</strong> '+s.context+'</div>'+
+      '<div class="qa"><h4>'+(journey.whyLabel||"Why he came here")+'</h4>'+window.mustardExplain(s.why)+'</div>'+
+      '<div class="qa"><h4>What happened</h4>'+window.mustardExplain(s.what)+'</div>'+
+      '<div class="qa wrote"><h4>'+(journey.wroteLabel||"What he wrote")+'</h4>'+window.mustardExplain(s.wrote)+'</div>'+
+      '<div class="context"><strong>The place itself</strong>'+window.mustardExplain(s.context)+'</div>'+
       '<div class="card-nav">'+
         '<button type="button" id="cardPrev" '+(idx===0?"disabled":"")+'>← Previous stop</button>'+
         '<button type="button" id="cardNext" '+(idx===STOPS.length-1?"disabled":"")+'>'+
@@ -1262,15 +1309,15 @@ var svg = document.getElementById("map");
       journey.chapterTitle
         ? "One chapter, walked slowly. Its map, stops and cost tally are below."
         : "Choose a chapter and walk it slowly. Each journey keeps its own map, stops and cost tally.";
-    document.getElementById("lede").textContent=journey.lede;
+    document.getElementById("lede").innerHTML=window.mustardExplain(journey.lede);
     document.getElementById("facts").textContent=journey.facts.map(function(f){
       return f[0]+f[1];
     }).join(" · ");
     document.getElementById("mapTitle").textContent=journey.mapTitle;
     document.getElementById("mapSub").textContent=journey.mapSub;
     document.getElementById("legendRet").textContent=journey.legendRet;
-    document.getElementById("timelineText").textContent=journey.timelineText;
-    document.getElementById("costNote").textContent=journey.costNote;
+    document.getElementById("timelineText").innerHTML=window.mustardExplain(journey.timelineText);
+    document.getElementById("costNote").innerHTML=window.mustardExplain(journey.costNote);
     document.getElementById("churchLabel").textContent=journey.churchLabel;
     document.getElementById("hardLabel").textContent=journey.hardLabel||"hardships named";
     document.getElementById("costTitle").textContent=journey.costTitle||"What it cost, so far";
@@ -1279,7 +1326,7 @@ var svg = document.getElementById("map");
       "mustard. · walk with "+journey.walker+" — "+journey.tabTitle.toLowerCase()+(journey.distUnit==="m"?" · *schematic metres, approximate":" · *straight-line, approximate");
     var lp=document.getElementById("letterPanel");
     lp.innerHTML="<h3>"+journey.letterTitle+"</h3>"+
-      journey.letterParas.map(function(p){ return "<p>"+p+"</p>"; }).join("");
+      journey.letterParas.map(function(p){ return window.mustardExplain(p); }).join("");
     buildMap();
     buildChips();
     buildEnd();
@@ -1340,7 +1387,7 @@ var svg = document.getElementById("map");
 
   // initial journey/stop from hash, e.g. #j2-stop-9-philippi (legacy #stop-8-lystra = journey 1)
   var startJourney=0, startStop=0, hash=location.hash||"";
-  var mw=hash.match(/^#(?:\/seeds\/walk-with-them\/)?([a-z][a-z-]*)-j(\d+)-stop-(\d+)-/);
+  var mw=hash.match(/^#(?:\/seeds\/walk-with-them\/)?(abraham|moses|ruth|david|elijah|jonah|daniel|ezra|nehemiah|paul|peter|philip|barnabas|john|timothy|silas|priscilla-aquila|apollos|luke|stephen)-j(\d+)-stop-(\d+)-/);
   var m=hash.match(/^#j(\d)-stop-(\d+)-/);
   if(mw){
     var jid=parseInt(mw[2],10), sn2=parseInt(mw[3],10)-1;

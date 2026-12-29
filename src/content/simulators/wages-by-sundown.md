@@ -3,7 +3,7 @@ title: "Wages by sundown"
 slug: wages-by-sundown
 type: chunk
 category: ordinary
-catLabel: "Ordinary days · chunk 19"
+catLabel: "Ordinary days · scene 19"
 oneLiner: "Hire at dawn, pay before the sun sets — because his family eats tonight, or not at all. Seven small beats."
 meta: "≈ 3 minutes · Deuteronomy 24:14–15"
 order: 21

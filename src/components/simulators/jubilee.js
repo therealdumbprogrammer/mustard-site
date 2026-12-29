@@ -238,7 +238,7 @@ function jbEnding(st){
   var lede='Fifty years, one trumpet: the fields are home, the debts are ended, and everyone under your roof is free.';
   var body='Across the decades you '+tags.slice(0,5).join(', ')+'. Then, as the count deepened, you '+tags.slice(5).join(', ')+'.';
   var house='And '+store+'. That is not a score. It is the shape of one household under a calendar that refused to let poverty become permanent: land that could not be sold forever, debts that expired, a brother who could not be owned, and a trumpet that sounded whether the powerful were ready or not.';
-  $('jbYearCard').innerHTML='<p class="jb-lede">'+lede+'</p><p>'+body+'</p><p>'+house+'</p>';
+  $('jbYearCard').innerHTML='<p class="jb-lede">'+lede+'</p>'+window.mustardExplain(body)+window.mustardExplain(house);
   $('jbShareLine').textContent='I lived fifty years to Jubilee — '+jbPick(3).tag+', '+jbPick(4).tag+', '+jbPick(6).tag+', '+jbPick(10).tag+' — and when the trumpet sounded, the land came home and everyone went free. “Proclaim liberty throughout the land” (Lev 25:10) — mustard.';
   jbCompareRender();
 }
@@ -252,7 +252,7 @@ function jbRender(){
   $('jbTlNow').textContent=ending?'year 50 · Jubilee':'year '+year+' of 50';
   $('jbKicker').textContent=ending?'Year 50 · the count is complete':'Year '+beat.year+' · beat '+(jbStep+1)+' of 12';
   $('jbTitle').textContent=ending?'Liberty, proclaimed.':beat.title;
-  $('jbCopy').textContent=ending?'Seven sevens counted, the trumpet sounded on the Day of Atonement, and the readout tells the story: land returned, debt ended, bound people free. Whatever your choices made of the fifty years, Jubilee has the last word. Here is the household your choices made — and what the same fifty years look like with no trumpet at the end of them.':beat.copy;
+  $('jbCopy').innerHTML=window.mustardExplain(ending?'Seven sevens counted, the trumpet sounded on the Day of Atonement, and the readout tells the story: land returned, debt ended, bound people free. Whatever your choices made of the fifty years, Jubilee has the last word. Here is the household your choices made — and what the same fifty years look like with no trumpet at the end of them.':beat.copy);
   $('jbRef').textContent=ending?'Leviticus 25:10 · Isaiah 61:1–2 · Luke 4:18–19':beat.ref;
   var rn=$('jbResetNote');
   if(jbStep===10){rn.hidden=false;rn.innerHTML='<b>Watch the readout:</b> it has already reset — land home, debt ended, the bound set free. Go Back to year 49 and the old ledger returns; come forward and the trumpet sounds again.'}
@@ -274,7 +274,7 @@ function jbRender(){
     dl.hidden=false;dl.textContent=jbDeltaText(jbStep);}
   else{fb.hidden=true;dl.hidden=true;}
   $('jbChunkLink').innerHTML=ending?'Walk the pieces in full: <a href="/simulators/sabbath/">Sabbath</a> · <a href="/simulators/interest-free-loan/">Interest-free loan</a> · <a href="/simulators/leave-the-corners/">Leave the corners</a> · <a href="/simulators/trumpets/">Trumpets</a> · <a href="/simulators/day-of-atonement/">Day of Atonement</a>':
-    (beat.chunk?'This moment in full: <a href="/simulators/'+beat.chunk[0]+'/">play the full chunk · '+beat.chunk[1]+' →</a>':'');
+    (beat.chunk?'This moment in full: <a href="/simulators/'+beat.chunk[0]+'/">play the full scene · '+beat.chunk[1]+' →</a>':'');
   $('jbClose').hidden=!ending;
   $('jbNav').hidden=ending;
   if(ending)jbEnding(st);

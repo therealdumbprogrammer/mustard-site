@@ -16,7 +16,7 @@ const placeNames = placeData.places.map((p) => p.name).join(', ');
   </div>
   <p class="p-kicker">seed 04 · follow the place</p>
   <h1>one place,<br><em>many centuries.</em></h1>
-  <p class="p-lede">Choose a place and stand there while the eras change around it — altar, temple, ruin, return — every verse opening right here. Where Scripture states it is the same ground, the card says so. Where it is tradition, nearby, or only an echo, it says that too.</p>
+  <p class="p-lede">Choose a place and stand there while the eras change around it — altar, temple, ruin, return — with every verse opening as you go. A badge at each stop tells you how firmly that moment is tied to this ground: stated in Scripture, held by tradition, nearby, or an echo.</p>
   <svg class="p-hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 110 C 240 40, 480 130, 760 84 C 1020 42, 1240 116, 1440 70 L1440 190 L0 190 Z" fill="rgba(251,246,233,.35)"/>
     <path d="M0 150 C 260 92, 520 168, 820 128 C 1080 94, 1280 156, 1440 124 L1440 190 L0 190 Z" fill="#fbf6e9"/>
@@ -25,8 +25,8 @@ const placeNames = placeData.places.map((p) => p.name).join(', ');
 
 <main>
   <section class="p-card" id="plPicker" aria-label="Choose a place">
-    <h2>Choose a place · thirty-five open · catalogue complete</h2>
-    <p>All seven batches — the catalogue complete: a mountain city, a ladder town, a little town of bread, a river, a cave and crown, paired cities, a thematic garden, an imperial city — then mountains and waters: Sinai/Horeb, the Sea of Galilee, Carmel, the Mount of Olives and Nebo — then ancient cities and the desert: Beersheba, Jericho, Shiloh, Dan, Jezreel and the Wilderness — then Jesus and church cities: Nazareth, Capernaum, Caesarea, Antioch, Ephesus and Rome — then the nations and the edges: Damascus, Gaza, Tyre/Sidon, Nineveh, Megiddo and Sodom/Dead Sea — and finally origins and the remaining church cities: Ur/Haran, Egypt/Nile, Corinth and Philippi. Filter by kind or search by name, then tap a place to stand there below.</p>
+    <h2>Choose a place</h2>
+    <p>Filter by kind or search by name, then tap a place and stand there while the centuries pass. Begin with Moriah, or wherever your heart is drawn.</p>
     <div class="filter-row" id="plFilters" role="group" aria-label="Filter places by kind">
       <div class="thread-search">
         <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
@@ -41,7 +41,7 @@ const placeNames = placeData.places.map((p) => p.name).join(', ');
 
   <section class="p-card" id="plStage" aria-label="Place journey">
     <h2 id="plHead">Place 1 of 35 · Moriah / Jerusalem · mountain city</h2>
-    <p id="plIntro"></p>
+    <div id="plIntro"></div>
     <p class="modern-line" id="plModern"></p>
 
     <div class="scene" style="margin-top:20px">
@@ -83,11 +83,11 @@ const placeNames = placeData.places.map((p) => p.name).join(', ');
   <section class="p-card end" id="plEnd" hidden aria-label="End of the place">
     <span class="badge thematic" id="plEndBadge">The ground remembers</span>
     <p class="big" id="plEndBig"></p>
-    <p id="plSummary"></p>
+    <div id="plSummary"></div>
     <div class="trail" id="plTrail" aria-label="Stops you stood through"></div>
     <p class="share-line" id="plShare"></p>
     <div class="end-actions">
-      <button type="button" class="primary" id="plCopy">Copy the share line</button>
+      <button type="button" class="primary" id="plCopy">Copy a line to share</button>
       <button type="button" id="plRestart">Stand here again</button>
       <button type="button" id="plChoose">Choose another place</button>
       <a href="/">Back home</a>
@@ -99,7 +99,9 @@ const placeNames = placeData.places.map((p) => p.name).join(', ');
   <section class="p-card">
     <h2>How to follow a place</h2>
     <p class="p-verse">“Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah…” — 2 Chronicles 3:1</p>
-    <p>The pin never moves; the centuries do. Tap a seed on the line, or walk it with Next and Previous. Every stop opens its verse here, with who was there, roughly when, and why this moment matters on this ground. The badge on each card is a flat readout — it tells you how firmly this stop is tied to the place itself, honestly, and forces no claim the text does not make.</p>
+    <p>The pin never moves; the centuries do. Tap a seed on the line, or walk it with Next and Previous.</p>
+    <p>Every stop opens its verse, with who was there, roughly when, and why this moment matters on this ground.</p>
+    <p>The badge tells you how firmly this stop is tied to the place itself:</p>
     <div class="legend" aria-label="Badge meanings">
       <span class="badge same">Same place stated</span>
       <span class="badge traditional">Traditional identification</span>
@@ -107,7 +109,13 @@ const placeNames = placeData.places.map((p) => p.name).join(', ');
       <span class="badge thematic">Thematic echo</span>
       <span class="badge historical">Historical note</span>
     </div>
-    <p style="margin-top:14px"><strong>Same place stated</strong> — Scripture itself names this ground for this event. <strong>Traditional identification</strong> — the site is identified by later tradition, not pinned by the text. <strong>Nearby</strong> — close, in the same city or valley, but not shown to be the exact spot. <strong>Thematic echo</strong> — the place returns as image and promise, not geography. <strong>Historical note</strong> — what happened here after the biblical account, from history.</p>
+    <ul class="badge-list">
+      <li><strong>Same place stated</strong><span>Scripture itself names this ground for this event.</span></li>
+      <li><strong>Traditional identification</strong><span>The site is identified by later tradition, not pinned by the text.</span></li>
+      <li><strong>Nearby</strong><span>Close, in the same city or valley, but not shown to be the exact spot.</span></li>
+      <li><strong>Thematic echo</strong><span>The place returns as image and promise, not geography.</span></li>
+      <li><strong>Historical note</strong><span>What happened here after the biblical account, from history.</span></li>
+    </ul>
   </section>
 </main>
 
@@ -303,7 +311,7 @@ import placeData from '../../data/follow-the-place/places.json';
       grid.appendChild(b);
     });
     $("plPickerEmpty").hidden=n>0;
-    $("plPickerStatus").textContent=n===PLACES.length?"Thirty-five places open — all seven batches, the catalogue complete.":n+" of "+PLACES.length+" places shown.";
+    $("plPickerStatus").textContent=n===PLACES.length?"Choose a place and stand there a while.":n+" of "+PLACES.length+" places shown.";
   }
 
   function selectPlace(i,scroll){
@@ -313,7 +321,7 @@ import placeData from '../../data/follow-the-place/places.json';
   function renderStage(){
     var p=PLACES[cur];
     $("plHead").textContent="Place "+(cur+1)+" of "+PLACES.length+" · "+p.name+" · "+p.kindLabel.toLowerCase();
-    $("plIntro").textContent=p.intro;
+    $("plIntro").innerHTML=window.mustardExplain(p.intro);
     $("plModern").textContent=p.modern;
     /* eras */
     var eras=[];p.stops.forEach(function(s){if(eras.indexOf(s.era)===-1)eras.push(s.era)});
@@ -355,8 +363,8 @@ import placeData from '../../data/follow-the-place/places.json';
       '<p class="stop-title">'+esc(s.title)+'</p>'+
       '<div class="stop-meta"><span class="meta-chip">'+esc(s.era)+'</span><span class="meta-chip">'+esc(s.when)+'</span><span class="meta-chip">'+esc(s.who)+'</span><span class="meta-chip">'+esc(p.name)+'</span></div>'+
       '<blockquote>'+esc(s.verse)+'<footer>'+esc(s.ref)+'</footer></blockquote>'+
-      '<h4 class="why-h">Why this stop, on this ground</h4><p class="why">'+esc(s.why)+'</p>'+
-      (s.note?'<div class="note"><b>Reading it honestly</b><p>'+esc(s.note)+'</p></div>':'')+
+      '<h4 class="why-h">Why this stop, on this ground</h4><div class="why">'+window.mustardExplain(s.why)+'</div>'+
+      (s.note?'<div class="note"><b>Reading it honestly</b>'+window.mustardExplain(s.note)+'</div>':'')+
       '</div>';
     $("plPrev").disabled=idx===0;
     $("plNext").textContent=idx===n-1?"Finish the place →":"Next era →";
@@ -370,7 +378,7 @@ import placeData from '../../data/follow-the-place/places.json';
   function showEnd(){
     var p=PLACES[cur];
     $("plEndBig").innerHTML=p.endBig;
-    $("plSummary").textContent=p.summary;
+    $("plSummary").innerHTML=window.mustardExplain(p.summary);
     $("plTrail").innerHTML=p.stops.map(function(s){return "<span>"+esc(s.short)+"</span>"}).join("");
     $("plShare").textContent=p.share;
     $("plCopyNote").textContent="";

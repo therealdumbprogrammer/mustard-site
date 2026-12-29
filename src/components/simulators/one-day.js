@@ -226,7 +226,7 @@ var OD_ROLES={
   closeBody:'Look at who the Law kept naming today: the widow, the stranger, the worker, the debtor, even the mother bird. Torah built a fence around people with the least power to protect themselves — and asked the man with land to pay for the fence.',
   closeVerse:'“Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them.” — Matthew 5:17',
   closeBody2:'“The law was our guardian until Christ came, in order that we might be justified by faith.” — Galatians 3:24. You felt one day. Israel lived it for centuries.',
-  note:'Honesty note: today you walk as the farmer; the widow, the merchant and the Levite are open in the role picker above — the same sun, different laws. Every moment here is also a full chunk of its own; follow “play the full chunk” at any hour. Morning Shema recitation is labelled Traditional: Deuteronomy 6 commands the words on heart, hand and doorpost; the set daily recitation grew in later Jewish practice.',
+  note:'Honesty note: today you walk as the farmer; the widow, the merchant and the Levite are open in the role picker above — the same sun, different laws. Every moment here is also a full chunk of its own; follow “play the full scene” at any hour. Morning Shema recitation is labelled Traditional: Deuteronomy 6 commands the words on heart, hand and doorpost; the set daily recitation grew in later Jewish practice.',
   restart:'Live the day again'},
  widow:{beats:OD_WIDOW,
   lede:'You are a widow near Bethlehem, with no land of your own — and a Law that keeps naming you before you ever reach the field. Dawn to sundown, nine ordinary moments. Two quiet meters, no score: what you gathered, who sheltered you.',
@@ -288,7 +288,7 @@ function odRender(){
   if(odArcLen){arc.style.strokeDasharray=odArcLen;arc.style.strokeDashoffset=odArcLen*(1-odIdx/last);
     var pt=arc.getPointAtLength(odArcLen*odIdx/last),as=$('odArcSun');as.setAttribute('cx',pt.x);as.setAttribute('cy',pt.y);}
   $('odHour').textContent=b.hour;$('odKicker').textContent=b.kick;$('odTitle').textContent=b.title;
-  $('odCopy').textContent=b.copy;$('odRef').textContent=b.ref;
+  $('odCopy').innerHTML=window.mustardExplain(b.copy);$('odRef').textContent=b.ref;
   var badge=$('odBadge');badge.hidden=!b.badge;badge.textContent=b.badge||'';
   var act=$('odActions');act.innerHTML='';
   b.choices.forEach(function(ch,i){
@@ -300,25 +300,25 @@ function odRender(){
     act.appendChild(btn);
   });
   var fb=$('odFeedback'),picked=odPicked[odIdx];
-  if(picked!==undefined){fb.hidden=false;fb.textContent=b.choices[picked].fb;}else fb.hidden=true;
-  $('odChunkLink').innerHTML=b.chunk?('This hour in full: <a href="/simulators/'+b.chunk[0]+'/">play the full chunk · '+b.chunk[1]+' →</a>'):'';
+  if(picked!==undefined){fb.hidden=false;fb.innerHTML=window.mustardExplain(b.choices[picked].fb);}else fb.hidden=true;
+  $('odChunkLink').innerHTML=b.chunk?('This hour in full: <a href="/simulators/'+b.chunk[0]+'/">play the full scene · '+b.chunk[1]+' →</a>'):'';
   var m=odMeters();
   var isClose=!!b.close;
   $('odClose').hidden=!isClose;$('odNav').hidden=isClose;
   if(isClose){
     if(odRole==='merchant'){
-      $('odSummary').textContent='Today you gained '+(m.costs.length?m.costs.join(', '):'nothing you can hold')+'. And your name is worth '+(m.shelters.length?m.shelters.join(', '):'very little in this market tonight')+'. That is the shape of the Law at the scales, in a single day.';
+      $('odSummary').innerHTML=window.mustardExplain('Today you gained '+(m.costs.length?m.costs.join(', '):'nothing you can hold')+'. And your name is worth '+(m.shelters.length?m.shelters.join(', '):'very little in this market tonight')+'. That is the shape of the Law at the scales, in a single day.');
       $('odShareLine').textContent='I lived one day under Torah as the merchant, dawn to sundown — scales, loans, a bribe at the gate, Sabbath shutter. I gained '+(m.costs.length?m.costs.length+' things':'little')+'; my name is worth '+(m.shelters.length?m.shelters.length+' honest dealings':'a hard look')+'. “A just weight is his delight.” (Prov 11:1) — mustard.';
     }else if(odRole==='levite'){
-      $('odSummary').textContent='Today you received '+(m.costs.length?m.costs.join(', '):'only the promise of a portion')+'. And you served '+(m.shelters.length?m.shelters.join(', '):'no one you can name tonight')+'. That is the shape of the Law without land, in a single day.';
+      $('odSummary').innerHTML=window.mustardExplain('Today you received '+(m.costs.length?m.costs.join(', '):'only the promise of a portion')+'. And you served '+(m.shelters.length?m.shelters.join(', '):'no one you can name tonight')+'. That is the shape of the Law without land, in a single day.');
       $('odShareLine').textContent='I lived one day under Torah as the Levite, dawn to sundown — teaching, refuge gate, tithe of the tithe, Sabbath lamps. I received '+(m.costs.length?m.costs.length+' gifts':'a portion unseen')+'; I served '+(m.shelters.length?m.shelters.length+' neighbours':'fewer than I hoped')+'. “I am your portion.” (Num 18:20) — mustard.';
     }else if(odRole==='widow'){
-      $('odSummary').textContent='Today you gathered '+m.costs.join(', ')+'. And you were sheltered by '+m.shelters.join(', ')+'. That is the shape of the Law from underneath, in a single day.';
+      $('odSummary').innerHTML=window.mustardExplain('Today you gathered '+m.costs.join(', ')+'. And you were sheltered by '+m.shelters.join(', ')+'. That is the shape of the Law from underneath, in a single day.');
       $('odShareLine').textContent='I lived one day under Torah as the widow, dawn to sundown — gleaning corners, a forgotten sheaf, my cloak back before dark. I gathered '+(m.costs.length?m.costs.length+' small mercies':'enough')+'; I was sheltered, again and again. “Father of the fatherless and protector of widows is God in his holy habitation.” (Ps 68:5) — mustard.';
     }else{
-      $('odSummary').textContent=m.shelters.length?
+      $('odSummary').innerHTML=window.mustardExplain(m.shelters.length?
         ('Today it cost you '+m.costs.join(', ')+'. And it sheltered '+m.shelters.join(', ')+'. That is the shape of the Law in a single day.'):
-        'Today the meters stayed empty — every corner reaped, every pledge kept. Read the day again slowly; the Law was asking for people by name: the widow, the worker, the debtor. The fence is still there to build.';
+        'Today the meters stayed empty — every corner reaped, every pledge kept. Read the day again slowly; the Law was asking for people by name: the widow, the worker, the debtor. The fence is still there to build.');
       $('odShareLine').textContent='I lived one day under Torah, dawn to sundown — field, road, market, roof. It cost '+(m.costs.length?m.costs.length+' small things':'me a hard look')+'; it sheltered '+(m.shelters.length?m.shelters.length+' neighbours':'no one, and that stung')+'. “I have not come to abolish them but to fulfill them.” (Matt 5:17) — mustard.';
     }
   }
@@ -343,10 +343,10 @@ function odSetRole(role){
   $('odMeter1Title').textContent=r.meter1;
   $('odMeter2Title').textContent=r.meter2;
   $('odCloseKicker').textContent=r.closeKicker;
-  $('odCloseBody').textContent=r.closeBody;
+  $('odCloseBody').innerHTML=window.mustardExplain(r.closeBody);
   $('odCloseVerse').textContent=r.closeVerse;
-  $('odCloseBody2').textContent=r.closeBody2;
-  $('odNote').textContent=r.note;
+  $('odCloseBody2').innerHTML=window.mustardExplain(r.closeBody2);
+  $('odNote').innerHTML=window.mustardExplain(r.note);
   $('odRestart').textContent=r.restart;
   $('odSvg').setAttribute('aria-label','Animated scene for this hour of the '+role+'’s day');
   odRender();

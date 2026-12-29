@@ -8,7 +8,7 @@
         badgeEl=document.getElementById(p+'Badge');
     var dots=document.getElementById(p+'Dots').children;
     function el(id){return document.getElementById(p+'-'+id)}
-    function setFb(t){ if(t){fbEl.textContent=t;fbEl.hidden=false}else{fbEl.hidden=true;fbEl.textContent=''} }
+    function setFb(t){ if(t){fbEl.innerHTML=window.mustardExplain(t);fbEl.hidden=false}else{fbEl.hidden=true;fbEl.textContent=''} }
     function applyFx(list,on){ (list||[]).forEach(function(id){var e=el(id); if(e)e.classList.toggle('on',on!==false)}) }
     function refreshNav(){
       backBtn.disabled=beat===0;
@@ -27,7 +27,7 @@
       document.getElementById(p+'Hour').textContent=b.hour;
       document.getElementById(p+'Kicker').textContent=b.kicker;
       document.getElementById(p+'Title').textContent=b.title;
-      document.getElementById(p+'Copy').textContent=b.copy;
+      document.getElementById(p+'Copy').innerHTML=window.mustardExplain(b.copy);
       document.getElementById(p+'Ref').textContent=b.ref;
       if(b.badge){badgeEl.textContent=b.badge;badgeEl.hidden=false}else{badgeEl.hidden=true}
       tapsEl.innerHTML=''; actionsEl.innerHTML='';
@@ -98,7 +98,7 @@
     });
     document.getElementById(p+'Share').addEventListener('click',function(){
       var btn=this,text=document.getElementById(p+'ShareLine').textContent;
-      function doneMsg(){btn.textContent='Copied \u2014 pass it on \uD83C\uDF31';setTimeout(function(){btn.textContent='Share this chunk'},2600)}
+      function doneMsg(){btn.textContent='Copied \u2014 pass it on \uD83C\uDF31';setTimeout(function(){btn.textContent='Share this scene'},2600)}
       function copy(){
         if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(doneMsg).catch(doneMsg)}
         else{var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();

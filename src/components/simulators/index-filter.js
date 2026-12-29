@@ -10,7 +10,7 @@
       card.hidden=!match;
       if(match){shown++;if(card.classList.contains('live'))live++}
     });
-    countEl.textContent=shown+(shown===1?' chunk':' chunks')+' · '+live+' live'+(shown-live>0?', '+(shown-live)+' coming':'');
+    countEl.textContent=shown+(shown===1?' scene':' scenes');
   }
   chips.forEach(function(c){c.addEventListener('click',function(){applyFilter(c.getAttribute('data-filter'))})});
   applyFilter('all');

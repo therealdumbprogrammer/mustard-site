@@ -142,7 +142,7 @@ function makeCollection(cfg){
     $(p+'Scene').innerHTML=cfg.scene(end?cfg.endScene:beat.scene);
     $(p+'Kicker').textContent=end?cfg.endKicker:beat.kicker;
     $(p+'Title').textContent=end?cfg.endTitle:beat.title;
-    $(p+'Copy').textContent=end?cfg.endCopy:beat.copy;
+    $(p+'Copy').innerHTML=window.mustardExplain(end?cfg.endCopy:beat.copy);
     $(p+'Ref').textContent=end?cfg.endRef:beat.ref;
     var badge=$(p+'Badge');badge.hidden=end||!beat.badge;badge.textContent=(!end&&beat.badge)||'';
     cfg.readout(picked,step,end);
@@ -156,9 +156,9 @@ function makeCollection(cfg){
       act.appendChild(btn);
     });
     var pick=end?undefined:picked[step],fb=$(p+'Feedback');
-    if(pick!==undefined){fb.hidden=false;fb.textContent=beat.choices[pick].fb}else fb.hidden=true;
+    if(pick!==undefined){fb.hidden=false;fb.innerHTML=window.mustardExplain(beat.choices[pick].fb)}else fb.hidden=true;
     $(p+'ChunkLink').innerHTML=end?cfg.endLinks:
-      (beat.chunk?'This moment in full: <a href="/simulators/'+beat.chunk[0]+'/">play the full chunk · '+beat.chunk[1]+' →</a>':'');
+      (beat.chunk?'This moment in full: <a href="/simulators/'+beat.chunk[0]+'/">play the full scene · '+beat.chunk[1]+' →</a>':'');
     $(p+'Close').hidden=!end;
     $(p+'Nav').hidden=end;
     if(end)cfg.onEnding(picked);
@@ -199,8 +199,8 @@ makeCollection({
   onEnding:function(picked){
     var tags=VT.map(function(b,i){return b.choices[picked[i]].tag});
     $('vtVisitCard').innerHTML='<p class="vt-lede">You went up to the house of the LORD, and came home carrying His name.</p>'
-      +'<p>Across the day you '+tags.slice(0,5).join(', ')+'. Then, as the light turned, you '+tags.slice(5).join(', ')+'.</p>'
-      +'<p>That is not a score. It is the shape of a visit: offerings carried in, blessing carried out — and a household that will tell the story at the well.</p>';
+      +window.mustardExplain('Across the day you '+tags.slice(0,5).join(', ')+'. Then, as the light turned, you '+tags.slice(5).join(', ')+'.')
+      +window.mustardExplain('That is not a score. It is the shape of a visit: offerings carried in, blessing carried out — and a household that will tell the story at the well.');
     $('vtShareLine').textContent='I visited the temple — '+tags[2]+', '+tags[4]+', '+tags[8]+' — and came home with His name upon us. “How lovely is your dwelling place, O LORD of hosts!” (Ps 84:1) — mustard.';
   }
 });

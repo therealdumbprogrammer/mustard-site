@@ -140,9 +140,9 @@
     fig.classList.toggle('on',showAccess&&role!==undefined);
     if(role!==undefined)fig.setAttribute('transform','translate('+FIGPOS[role][0]+' '+FIGPOS[role][1]+')');
     $('btAccess').hidden=!showAccess;
-    if(showAccess)$('btAccessText').textContent=role===undefined?
+    if(showAccess)$('btAccessText').innerHTML=window.mustardExplain(role===undefined?
       'Tap a person below. Green is where they may stand; the dashed red is where they may not.':
-      ACCESS[role];
+      ACCESS[role]);
   }
   function renderMats(){
     var base=BASE[giveKey()], draw=ending?.38:DRAW[step];
@@ -152,11 +152,11 @@
         +'<div class="bar"><div class="fill" style="width:'+pct+'%"></div></div><p>'+m.use+'</p></div>';
     }).join('');
     var g=giveKey();
-    $('btMatNote').textContent=(ending?'The store still holds a surplus — the people had to be restrained from giving more (Exod 36:6–7). ':
+    $('btMatNote').innerHTML=window.mustardExplain((ending?'The store still holds a surplus — the people had to be restrained from giving more (Exod 36:6–7). ':
       STAGE[step].charAt(0).toUpperCase()+STAGE[step].slice(1)+'. ')
       +(g==='generous'?'Your household gave willingly, and the store overflows.':
         g==='held'?'Your household held back; the people’s morning offerings still overflowed the store.':
-        'Waiting on willing hearts — your beat-1 choice sets this store.');
+        'Waiting on willing hearts — your beat-1 choice sets this store.'));
   }
   function scrollCard(){document.querySelector('#sim-build-tabernacle .po-card').scrollIntoView({behavior:'auto',block:'start'})}
   function render(){
@@ -168,10 +168,10 @@
       $('btHour').textContent='the glory fills the house';
       $('btKicker').textContent='built · Exodus 40';
       $('btTitle').textContent='God has moved into the camp.';
-      $('btCopy').textContent=(giveKey()==='generous'
+      $('btCopy').innerHTML=window.mustardExplain((giveKey()==='generous'
         ?'You gave willingly, and then had to be restrained from giving more. '
         :'You held a little back, and watched a house rise anyway on other people’s willing hearts. ')
-        +'Courtyard, altar, veil, ark — every cubit placed, every boundary felt — and the last word belongs neither to Bezalel’s skill nor to your offering, but to the cloud: the glory of the LORD, dwelling in the midst of His people.';
+        +'Courtyard, altar, veil, ark — every cubit placed, every boundary felt — and the last word belongs neither to Bezalel’s skill nor to your offering, but to the cloud: the glory of the LORD, dwelling in the midst of His people.');
       $('btRef').textContent='Exodus 40:34–38';
       $('btBadge').hidden=true;
       $('btActions').innerHTML='';
@@ -181,7 +181,7 @@
       $('btHour').textContent=b.hour;
       $('btKicker').textContent=b.kicker;
       $('btTitle').textContent=b.title;
-      $('btCopy').textContent=b.copy;
+      $('btCopy').innerHTML=window.mustardExplain(b.copy);
       $('btRef').textContent=b.ref;
       if(b.badge){$('btBadge').textContent=b.badge;$('btBadge').hidden=false}else{$('btBadge').hidden=true}
       var actions=$('btActions');actions.innerHTML='';
@@ -200,7 +200,7 @@
       });
       var fb=$('btFeedback');
       if(doneBeat(step)){
-        fb.textContent=b.mode==='one'?b.choices[picked[step]].fb:b.tapFb;
+        fb.innerHTML=window.mustardExplain(b.mode==='one'?b.choices[picked[step]].fb:b.tapFb);
         fb.hidden=false;
       }else fb.hidden=true;
     }
@@ -223,7 +223,7 @@
   $('btRestart').addEventListener('click',function(){step=0;ending=false;picked={};render();scrollCard()});
   $('btShare').addEventListener('click',function(){
     var btn=this,text=$('btShareLine').textContent;
-    function doneMsg(){btn.textContent='Copied — pass it on 🌱';setTimeout(function(){btn.textContent='Share this chunk'},2600)}
+    function doneMsg(){btn.textContent='Copied — pass it on 🌱';setTimeout(function(){btn.textContent='Share this scene'},2600)}
     function copy(){
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(doneMsg).catch(doneMsg)}
       else{var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();

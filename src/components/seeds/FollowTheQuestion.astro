@@ -26,8 +26,8 @@ const questionList = questionData.questions.map((q) => q.name).join(', ');
 
 <main>
   <section class="p-card" id="qPicker" aria-label="Choose a question">
-    <h2>Choose a question · thirty-seven open · catalogue complete</h2>
-    <p>Batch one opens four questions to pray with: <strong>“Where are you?”</strong> — God calling to a hiding man, examination without shame. <strong>“How long, O LORD?”</strong> — lament brought to God, never hurried out of. <strong>“Whom shall I send?”</strong> — heaven’s question over a cleansed prophet. And <strong>“Who do you say I am?”</strong> — Jesus turning from the crowds to you. Batch two adds <strong>“Do you love me?”</strong> — Peter restored by the charcoal fire; <strong>“What do you want me to do for you?”</strong> — thrones for the brothers, sight for Bartimaeus; <strong>“Why have you forsaken me?”</strong> — lament at the cross, never rushed; and <strong>“Can these bones live?”</strong> — “O Lord GOD, you know.” Batch three adds four God asks: <strong>“Where is your brother?”</strong> — the keeper question; <strong>“What have you done?”</strong> — past blame, toward confession; <strong>“What are you doing here, Elijah?”</strong> — rest before assignment; and <strong>“Do you do well to be angry?”</strong> — Jonah’s unanswered ending, left open. Batch four adds five humans asking — bring your own question to God, as they did: <strong>“How will this be?”</strong> — Mary’s wonder, answered with overshadowing; <strong>“How shall I know this?”</strong> — Zechariah’s demand for certainty, answered with silence, then song; <strong>“How can these things be?”</strong> — Nicodemus by night; <strong>“What must I do to inherit eternal life?”</strong> — one thing lacking; and <strong>“Who is my neighbour?”</strong> — mercy on the Jericho road. Batch five adds six Jesus asks — answer Him personally: <strong>“What are you seeking?”</strong> — come and see, stay, and be found weeping like Mary; <strong>“Do you want to be healed?”</strong> — “Sir, I have no one,” grace before the right words, and never blame for the still-sick; <strong>“Why are you so afraid?”</strong> — rescue first, question after, His hand before His words; <strong>“Who touched me?”</strong> — the whole truth told trembling, dignity restored in public; <strong>“Do you believe this?”</strong> — Martha’s confession through grief, Jesus weeping at the tomb; and <strong>“Where are the nine?”</strong> — turning back in praise, gratitude without guilt. Batch six adds seven from the prophets and the trial: <strong>“What does the LORD require of you?”</strong> — justice, mercy, humility, no bargaining; <strong>“Who has believed our report?”</strong> — the suffering servant, astonishment before comfort; <strong>“How long shall I cry for help?”</strong> — Habakkuk’s argument, watchtower and song, lament prayed all the way through; <strong>“How long shall it be?”</strong> — Daniel waiting without understanding, and resting; <strong>“How long will you have no mercy?”</strong> — intercession for a ruined city; <strong>“Are you the King of the Jews?”</strong> — allegiance to a disarmed King; and <strong>“What is truth?”</strong> — staying in the room Pilate left. Batch seven completes the catalogue — lament and remaining, prayed without tidying: <strong>“How long, O Lord?”</strong> — the martyrs, robes and rest; <strong>Job’s questions</strong> — and God’s questions back, unexplained; <strong>“Why does the way of the wicked prosper?”</strong> — envy confessed, nearness recovered; <strong>“Unless I see”</strong> — Thomas and Philip, met not mocked; <strong>“Why do you hide your face?”</strong> — Psalm 88’s darkness, honoured to the end; <strong>“Who are you, Lord?”</strong> — Saul and Ananias, both answered with a calling; and <strong>“Lord, to whom shall we go?”</strong> — Peter staying, the catalogue’s last word. Whether God asks, a human asks, or Jesus asks, the path is the same: hear the question in its Scripture moment, sit with it in quiet, reflect privately — nothing scored, stored, or shared — pray it back in words drawn from the passage, and carry one line with you. Filter by who asks, or search, then tap a question to begin below.</p>
+    <h2>Choose a question</h2>
+    <p>Filter by who asks, or search, then tap a question to begin. God asks, people ask, Jesus asks — and some questions are lament, prayed through tears. However it was first asked, you are invited to pray with it.</p>
     <div class="filter-row" id="qFilters" role="group" aria-label="Filter questions by who asks">
       <div class="thread-search">
         <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
@@ -42,8 +42,8 @@ const questionList = questionData.questions.map((q) => q.name).join(', ');
 
   <section class="p-card" id="qStage" aria-label="Question journey">
     <h2 id="qHead">Question 1 of 37</h2>
-    <p id="qIntro"></p>
-    <p class="modern-line" id="qLang"></p>
+    <div id="qIntro"></div>
+    <div class="modern-line" id="qLang"></div>
 
     <div class="scene" style="margin-top:20px">
       <svg viewBox="0 0 720 260" aria-hidden="true">
@@ -86,7 +86,8 @@ const questionList = questionData.questions.map((q) => q.name).join(', ');
   <section class="p-card">
     <h2>How to sit with a question</h2>
     <p class="p-verse">“Be still, and know that I am God.” — Psalm 46:10</p>
-    <p>This seed is slower than the others, on purpose. Follow the question stop by stop first — every verse opens here, with who asked, whom, and why. Then enter the prayer: <strong>hear</strong> the question, <strong>sit</strong> with it in quiet (a breathing beat is offered, never required), <strong>reflect</strong> with one gentle prompt — tap if it helps, change your mind freely; it is never scored, stored, or shared — <strong>pray it back</strong> in a short written prayer drawn from the passage, lament staying lament, and <strong>carry</strong> one Scripture line into your day. The badge on each card is a flat readout of how the question stands at that stop.</p>
+    <p>Take this one slowly. Follow the question stop by stop first — every verse opens as you go, with who asked, whom, and why. Then pray with it: <strong>hear</strong> the question, <strong>sit</strong> with it in quiet, <strong>reflect</strong> with one gentle prompt — tap an answer if it helps, or simply sit in silence — <strong>pray it back</strong> in a short written prayer drawn from the passage, lament staying lament, and <strong>carry</strong> one Scripture line into your day.</p>
+    <p>The badge at each stop shows who is asking and how the question stands:</p>
     <div class="legend" aria-label="Badge meanings">
       <span class="badge god">God asks</span>
       <span class="badge human">Human asks</span>
@@ -96,7 +97,15 @@ const questionList = questionData.questions.map((q) => q.name).join(', ');
       <span class="badge lament">Lament</span>
       <span class="badge echoed">Echoed</span>
     </div>
-    <p style="margin-top:14px"><strong>God asks</strong> — examination without shame; He seeks, He does not trap. <strong>Human asks</strong> — bring your own question to God, as they did. <strong>Jesus asks</strong> — answer Him personally. <strong>Answered</strong> — the text gives a reply. <strong>Withheld</strong> — heaven waits, and the waiting is part of the story. <strong>Lament</strong> — grief prayed, not shamed. <strong>Echoed</strong> — the question sounds again, centuries later, in a new key.</p>
+    <ul class="badge-list">
+      <li><strong>God asks</strong><span>Examination without shame; He seeks, He does not trap.</span></li>
+      <li><strong>Human asks</strong><span>Bring your own question to God, as they did.</span></li>
+      <li><strong>Jesus asks</strong><span>Answer Him personally.</span></li>
+      <li><strong>Answered</strong><span>The text gives a reply.</span></li>
+      <li><strong>Withheld</strong><span>Heaven waits, and the waiting is part of the story.</span></li>
+      <li><strong>Lament</strong><span>Grief prayed, not shamed.</span></li>
+      <li><strong>Echoed</strong><span>The question sounds again, centuries later, in a new key.</span></li>
+    </ul>
   </section>
 </main>
 
@@ -350,7 +359,7 @@ import questionData from '../../data/follow-the-question/questions.json';
       grid.appendChild(b);
     });
     $("qPickerEmpty").hidden=n>0;
-    $("qPickerStatus").textContent=n===QUESTIONS.length?"Thirty-seven questions open — all seven batches, the catalogue complete. Choose one and slow down.":n+" of "+QUESTIONS.length+" questions shown.";
+    $("qPickerStatus").textContent=n===QUESTIONS.length?"Choose a question and slow down.":n+" of "+QUESTIONS.length+" questions shown.";
   }
   function selectQ(i,scroll){
     cur=i;idx=0;reflectChoice=-1;$("qPrayer").hidden=true;stopSilence();
@@ -360,8 +369,8 @@ import questionData from '../../data/follow-the-question/questions.json';
   function renderStage(){
     var p=QUESTIONS[cur];
     $("qHead").textContent="Question "+(cur+1)+" of "+QUESTIONS.length+" · "+p.name+" · "+p.kindLabel.toLowerCase();
-    $("qIntro").textContent=p.intro;
-    $("qLang").textContent=p.lang;
+    $("qIntro").innerHTML=window.mustardExplain(p.intro);
+    $("qLang").innerHTML=window.mustardExplain(p.lang);
     $("qGlyph").textContent=p.glyph;
     $("qGlyphSub").textContent=p.glyphSub;
     var eras=[];p.stops.forEach(function(s){if(eras.indexOf(s.era)===-1)eras.push(s.era)});
@@ -400,8 +409,8 @@ import questionData from '../../data/follow-the-question/questions.json';
       '<p class="stop-title">'+esc(s.title)+'</p>'+
       '<div class="stop-meta"><span class="meta-chip">'+esc(s.era)+'</span><span class="meta-chip">'+esc(s.when)+'</span><span class="meta-chip">'+esc(s.who)+'</span><span class="meta-chip form-chip">'+esc(s.form)+'</span></div>'+
       '<blockquote>'+esc(s.verse)+'<footer>'+esc(s.ref)+'</footer></blockquote>'+
-      '<h4 class="why-h">Hear it in its moment</h4><p class="why">'+esc(s.why)+'</p>'+
-      (s.note?'<div class="note"><b>Reading it honestly</b><p>'+esc(s.note)+'</p></div>':'')+
+      '<h4 class="why-h">Hear it in its moment</h4><div class="why">'+window.mustardExplain(s.why)+'</div>'+
+      (s.note?'<div class="note"><b>Reading it honestly</b>'+window.mustardExplain(s.note)+'</div>':'')+
       '</div>';
     $("qPrev").disabled=idx===0;
     $("qNext").textContent=idx===n-1?"Finish — then pray →":"Next stop →";
@@ -436,7 +445,7 @@ import questionData from '../../data/follow-the-question/questions.json';
       html='<p class="pray-q" style="font-size:clamp(28px,6vw,40px)">'+esc(p.name)+'</p>'+
         '<div class="breath-wrap" aria-hidden="true"><div class="breath-orb"></div></div>'+
         '<p class="breath-word" id="qBreathWord">breathe in…</p>'+
-        '<p class="pray-body">'+esc(p.sit)+'</p>'+
+        '<div class="pray-body" style="text-align:left">'+window.mustardExplain(p.sit)+'</div>'+
         '<button type="button" class="silence-btn" id="qSilence">Begin 30 seconds of silence</button>'+
         '<p class="private-note">The breathing is an offer, not a requirement. Stay as long as you like; continue whenever you are ready.</p>';
     }else if(prayStep===2){
@@ -446,18 +455,18 @@ import questionData from '../../data/follow-the-question/questions.json';
         p.options.map(function(o,i){
           return '<button type="button" class="reflect-opt" data-i="'+i+'" aria-pressed="'+(reflectChoice===i?"true":"false")+'">'+esc(o)+'</button>'}).join("")+
         '</div>'+
-        '<p class="private-note">Optional, changeable, unscored — and never stored or shared. Or tap nothing, and simply sit.</p>';
+        '<p class="private-note">Tap an answer if it helps, change it freely — or tap nothing, and simply sit. This moment is just between you and God.</p>';
     }else if(prayStep===3){
       html='<p class="pray-body">Pray it back — silently, or aloud. Words drawn from the passage itself:</p>'+
-        '<p class="written-prayer" style="margin-top:26px">'+esc(p.prayer)+'</p>';
+        '<div class="written-prayer" style="margin-top:26px">'+window.mustardExplain(p.prayer)+'</div>';
     }else{
       html='<p class="pray-body">Carry one line into your day:</p>'+
         '<p class="carry-line">'+esc(p.carry)+'</p>'+
         '<p class="pray-body" style="font-size:14.5px!important">'+esc(p.carryRef)+'</p>'+
-        '<p class="pray-body" style="margin-top:24px;text-align:left">'+esc(p.summary)+'</p>'+
+        '<div class="pray-body" style="margin-top:24px;text-align:left">'+window.mustardExplain(p.summary)+'</div>'+
         '<div class="trail" aria-label="Stops you followed">'+p.stops.map(function(s){return "<span>"+esc(s.short)+"</span>"}).join("")+'</div>'+
         '<p class="share-line" style="text-align:left">'+esc(shareText(p))+'</p>'+
-        '<p class="private-note">The share line carries the question and the line only — never your reflection.</p>'+
+        '<p class="private-note">If you share this, only the question and the line go with it — your reflection stays yours.</p>'+
         '<p id="qCopyNote" style="margin-top:12px;font-size:14.5px" aria-live="polite"></p>';
     }
     var nav='<div class="pray-nav">';
@@ -466,7 +475,7 @@ import questionData from '../../data/follow-the-question/questions.json';
       var labels=["Sit with it →","Reflect →","Pray it back →","Carry one line →"];
       nav+='<button type="button" class="primary" id="qPrayNext">'+labels[prayStep]+'</button>';
     }else{
-      nav+='<button type="button" class="primary" id="qCopy">Copy the share line</button>'+
+      nav+='<button type="button" class="primary" id="qCopy">Copy a line to share</button>'+
            '<button type="button" id="qAgain">Sit with it again</button>'+
            '<button type="button" id="qChoose">Choose another question</button>'+
            '<a href="/">Back home</a>';

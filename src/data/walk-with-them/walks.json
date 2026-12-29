@@ -248,7 +248,7 @@
     ]
    ],
    "mapTitle": "The road, as Acts tells it",
-   "mapSub": "Schematic map — positions approximate, never an exact ancient path.",
+   "mapSub": "A simple map — positions are approximate, and the roads are the shape of the journey, not the exact ancient path.",
    "viewBox": "70 10 780 520",
    "land": "j1",
    "aria": "Stylised map of Paul's first missionary journey: from Antioch in Syria to Cyprus, inland through Pisidian Antioch, Iconium, Lystra and Derbe, then back through the same cities to Attalia and home.",
@@ -710,7 +710,7 @@
     ]
    ],
    "mapTitle": "Across the Aegean, into Europe",
-   "mapSub": "Schematic map — positions approximate, never an exact ancient path.",
+   "mapSub": "A simple map — positions are approximate, and the roads are the shape of the journey, not the exact ancient path.",
    "viewBox": "0 0 900 520",
    "land": "aegean",
    "aria": "Stylised map of Paul's second missionary journey: from Antioch through Derbe and Lystra to Troas, across to Philippi, Thessalonica, Berea, Athens and Corinth, then via Ephesus and Caesarea back to Antioch.",
@@ -1320,7 +1320,7 @@
     ]
    ],
    "mapTitle": "Ephesus, Greece, and the sail home",
-   "mapSub": "Schematic map — positions approximate, never an exact ancient path.",
+   "mapSub": "A simple map — positions are approximate, and the roads are the shape of the journey, not the exact ancient path.",
    "viewBox": "0 0 900 520",
    "land": "aegean",
    "aria": "Stylised map of Paul's third missionary journey: from Antioch through Galatia to Ephesus, then Macedonia and Corinth, back via Philippi and Troas, down the coast past Miletus to Tyre, Caesarea and Jerusalem.",
@@ -1880,7 +1880,7 @@
     ]
    ],
    "mapTitle": "In chains, across the sea, to Rome",
-   "mapSub": "Schematic map — positions approximate, never an exact ancient path.",
+   "mapSub": "A simple map — positions are approximate, and the roads are the shape of the journey, not the exact ancient path.",
    "viewBox": "0 0 900 520",
    "land": "rome",
    "aria": "Stylised map of Paul's voyage to Rome: from Jerusalem and Caesarea by sea past Sidon and Myra to Fair Havens on Crete, through storm to shipwreck on Malta, then Syracuse, Rhegium, Puteoli and Rome.",
@@ -2426,7 +2426,7 @@
      ],
      "why": "Peter is home — in the city where Jesus was crucified and raised, waiting with the other disciples as Jesus told them to.",
      "what": "At Pentecost Peter stands and preaches, and about three thousand are baptised. At the temple gate he heals a man lame from birth — “I have no silver and gold, but what I do have I give to you” — and preaches again. The council arrests Peter and John, warns them, and releases them. Arrested again with the apostles, freed by an angel at night, found teaching in the temple at dawn, they are beaten and charged not to speak — and leave “rejoicing that they were counted worthy to suffer dishonour for the name.”",
-     "wrote": "No letter from these years. The letters bearing Peter's name come later and carry their own questions — 1 Peter's “Babylon” and 2 Peter's authorship are both debated, and are labelled so wherever they appear here.",
+     "wrote": "No letter from these years. The letters bearing Peter's name come later and carry their own questions — 1 Peter's “Babylon” and 2 Peter's authorship are both debated, and are marked as debated wherever they appear.",
      "context": "The temple courts, Solomon's Portico, the council chamber — Peter's first map is a single city, walked daily between prayer, preaching and prison.",
      "churches": 1,
      "hard": 3,
@@ -2610,7 +2610,7 @@
       "traditional",
       "Traditional — early church tradition, not in Acts"
      ],
-     "why": "This stop is different, and labelled so: Acts never takes Peter to Rome. Early church tradition does.",
+     "why": "This stop is different: Acts never takes Peter to Rome. Early church tradition does.",
      "what": "1 Clement, written from Rome in the late first century, speaks of Peter's labours, sufferings and death as a witness; later writers place his ministry and martyrdom in Rome under Nero. 1 Peter's greetings from “Babylon” (1 Peter 5:13) are often read as Rome in symbolic dress — debated, as noted on this page. The church has long honoured Peter as a martyr in Rome; the honest label for that honour is Traditional, and this map keeps it visibly separate from the Acts road.",
      "wrote": "If “Babylon” is Rome, 1 Peter was written from here — an interpretation most scholars favour but not all accept. 2 Peter's authorship and date remain debated. Neither letter is used here as proof of the journey; the tradition stands on its own feet, labelled.",
      "context": "The marker sits apart, dashed, at the map's edge — an epilogue, not a leg of the Acts journey. No distance is counted for it. What Acts records ends at Antioch and the council; what the church remembers continues to Rome.",
@@ -3041,7 +3041,7 @@
      ],
      "why": "Start where Acts starts him: “Joseph, who was also called by the apostles Barnabas (which means son of encouragement), a Levite, a native of Cyprus.” This is an origin note, not a travelled stop — Acts never names his home city or the journey that brought him to Jerusalem.",
      "what": "A Levite from the diaspora island of Cyprus, renamed by the apostles for what he was: encouragement, embodied. The nickname is the biography. Everything that follows is a man living up to a name other people gave him.",
-     "wrote": "No one yet — but the name itself is the first encouragement, given to him before he gives it to others. The Epistle of Barnabas is a second-century work and not by him; it is labelled as such on this page.",
+     "wrote": "No one yet — but the name itself is the first encouragement, given to him before he gives it to others. The Epistle of Barnabas is a second-century work and not by him; it is marked as such here.",
      "context": "Cyprus had a long-established Jewish community. A Levite from Cyprus in Jerusalem is a diaspora believer at the centre — an outsider by birthplace, an insider by character.",
      "churches": 0,
      "hard": 0,
@@ -3309,7 +3309,7 @@
      "why": "Through Iconium to the city that expelled them — the last of the four churches revisited before the coast, then down through Pisidia to Perga and Attalia.",
      "what": "In each city: strengthening, exhorting, appointing elders, commending them to the Lord. On the way down they speak the word in Perga — the place John Mark left, now preached in — and sail from Attalia for home. Four churches are left standing, each with its own elders, none of them dependent on the men who planted them.",
      "wrote": "Four Galatian churches, encouraged into self-standing life. Barnabas's encouragement aims at independence, not attachment — elders appointed, hands opened, road home taken.",
-     "context": "Near modern Yalvaç. This stop stands for the whole return through Iconium and Pisidian Antioch; the combined leg is labelled as such.",
+     "context": "Near modern Yalvaç. This stop stands for the whole return through Iconium and Pisidian Antioch; the combined leg is marked as such.",
      "churches": 10,
      "hard": 6,
      "cost": "Four churches left standing, each with elders."
@@ -3331,7 +3331,7 @@
      "why": "Home to the sending church, to give an account of grace.",
      "what": "They gather the church and declare “all that God had done with them, and how he had opened a door of faith to the Gentiles,” then stay a long time with the disciples. The report is shared, the credit is God's, and the rest is real. It is the last untroubled scene of the partnership.",
      "wrote": "The Antioch church, encouraged by a report that names God as the actor. Even the homecoming is encouragement, aimed at the senders.",
-     "context": "Modern Antakya. The final sea lane is reconstructed, so the line is dashed; the combined distance via Perga and Attalia is labelled, not hidden.",
+     "context": "Modern Antakya. The final sea lane is reconstructed, so the line is dashed; the combined distance via Perga and Attalia is marked on the map.",
      "churches": 11,
      "hard": 6,
      "cost": "Home. Four churches, and a door opened."
@@ -3373,7 +3373,7 @@
      "why": "Paul proposes revisiting the churches. Barnabas wants to take John Mark. Paul refuses the man who withdrew at Perga.",
      "what": "“And there arose a sharp disagreement, so that they separated from each other.” Luke does not take sides, and neither does this map. Paul's judgement was defensible; so was Barnabas's. The son of encouragement stakes the partnership on a second chance for his cousin — the same instinct that once vouched for Saul and fetched him from Tarsus, now applied to a young man who failed. It costs him Paul.",
      "wrote": "John Mark, encouraged at the highest price Barnabas ever paid for anyone. Years later Paul will ask for Mark by name — “he is very useful to me for ministry” (2 Timothy 4:11). The second chance worked; Acts simply doesn't show Barnabas hearing so.",
-     "context": "Antioch, where the partnership was commissioned, is where it ends. Galatians 2:13 also records, honestly, that Barnabas was once “led astray” at Antioch's tables — the encourager was not flawless, and Scripture says so.",
+     "context": "Antioch, where the partnership was commissioned, is where it ends. Galatians 2:13 also records that Barnabas was once “led astray” at Antioch's tables — the encourager was not flawless, and Scripture says so.",
      "churches": 13,
      "hard": 8,
      "cost": "A sharp disagreement. The partnership ends."
@@ -3462,7 +3462,7 @@
      "costs named"
     ]
    ],
-   "share": "I walked with John, son of Zebedee — 7 stops from Galilee to Patmos, Scripture and tradition labelled apart. Small seeds, planted in His Word. — mustard.",
+   "share": "I walked with John, son of Zebedee — 7 stops from Galilee to Patmos, Scripture and tradition, each in its place. Small seeds, planted in His Word. — mustard.",
    "letterTitle": "The writings bearing John's name",
    "letterParas": [
     "Five New Testament writings are traditionally ascribed to John the apostle: the <strong style=\"color:var(--ink)\">Gospel of John</strong>, <strong style=\"color:var(--ink)\">1, 2 and 3 John</strong>, and <strong style=\"color:var(--ink)\">Revelation</strong>. Early church tradition, from the second century onward, connects them to the apostle in Ephesus.",
@@ -3530,7 +3530,7 @@
      ],
      "why": "John is here because he was born here — a fisherman on the Sea of Galilee, son of Zebedee, brother of James, working the family boats. Tradition associates the family with the Bethsaida–Capernaum shore; Scripture does not name his hometown, so the marker stands for the shore, not a house.",
      "what": "Jesus passes along the sea and calls James and John, who are in the boat mending nets with their father. “Immediately he called them, and they left their father Zebedee in the boat with the hired servants and followed him.” John becomes, with Peter and James, part of the inner circle — present at Jairus's daughter's raising, the transfiguration, and Gethsemane (Mark 5:37; 9:2; 14:33). The Gospels also show his temper: he and James ask for fire on a Samaritan village and for the seats of honour (Luke 9:54; Mark 10:37).",
-     "wrote": "Nothing yet. The writings traditionally ascribed to John — Gospel, letters, Revelation — belong to decades later, if they are his; their authorship is debated and labelled so throughout this walk.",
+     "wrote": "Nothing yet. The writings traditionally ascribed to John — Gospel, letters, Revelation — belong to decades later, if they are his; their authorship is debated and marked as debated throughout.",
      "context": "The north shore of the Sea of Galilee: fishing villages, Roman roads, a family business with hired servants. John's road starts with leaving a boat, a father, and a trade in one sentence.",
      "churches": 1,
      "hard": 1,
@@ -3616,7 +3616,7 @@
      "context": "Ephesus, near modern Selçuk: harbour, Artemis's temple, a church Paul, Timothy and tradition's John all served in turn. The long dashed leg from Jerusalem is a confession, not a claim: we do not know the road.",
      "churches": 4,
      "hard": 3,
-     "cost": "Out of Acts, into tradition — labelled as such."
+     "cost": "Out of Acts, into tradition — marked as such."
     },
     {
      "place": "patmos",
@@ -3836,7 +3836,7 @@
      ],
      "why": "Timothy is home — in the town where Paul was stoned on the first journey. He is the son of a Jewish mother, Eunice, and a Greek father; the faith, 2 Timothy says, “dwelt first in your grandmother Lois and your mother Eunice,” and from childhood he has known the sacred writings.",
      "what": "Timothy is “well spoken of by the brothers at Lystra and Iconium,” and Paul wants him to accompany them. Then comes the hard sentence: Paul circumcises him “because of the Jews who were in those places, for they all knew that his father was a Greek.” This was not for salvation — Paul fiercely opposed requiring circumcision of Gentile believers — but a costly act of mission accommodation, removing a barrier among Jewish hearers. Acts does not record Timothy's own voice in the decision, and this page will not invent it. What it records is a young man whose very body bore the cost of the road he was joining.",
-     "wrote": "Nothing yet — but two letters will one day be addressed to this young man, and his name will stand beside Paul's on six more. The letters to Timothy are debated in authorship and date, and are labelled so wherever they appear here.",
+     "wrote": "Nothing yet — but two letters will one day be addressed to this young man, and his name will stand beside Paul's on six more. The letters to Timothy are debated in authorship and date, and are marked as debated wherever they appear.",
      "context": "A Lycaonian town probably near Hatunsaray — marked probable, not certain. Timothy's mixed parentage made him a bridge person in a world of boundaries, and bridges get walked on.",
      "churches": 0,
      "hard": 1,
@@ -3961,7 +3961,7 @@
      "why": "Timothy completes the loop — Thessalonica checked, news carried south — and rejoins Paul in Corinth, arriving with Silas from Macedonia (Acts 18:5).",
      "what": "“Timothy has come to us from you, and has brought us the good news of your faith and love,” Paul writes back (1 Thessalonians 3:6). The afflicted church has stood. In Corinth, Paul devotes himself to preaching, testifying that Jesus is the Christ — the Son of God “whom we proclaimed among you, Silvanus and Timothy and I” (2 Corinthians 1:19). Timothy is named as a preacher of this church's founding, not a bystander.",
      "wrote": "From Corinth, 1 and 2 Thessalonians go north bearing three names: Paul, Silvanus and Timothy. The young man sent to check on the church becomes co-sender of the letters written because of his report.",
-     "context": "The great commercial city on the isthmus, near modern Corinth. The dashed line is honest: Timothy's road here ran north to Thessalonica first, and the combined loop is labelled, not hidden.",
+     "context": "The great commercial city on the isthmus, near modern Corinth. The dashed line is honest: Timothy's road here ran north to Thessalonica first, and the combined loop is marked on the map.",
      "churches": 6,
      "hard": 5,
      "cost": "Good news carried south: their faith has stood."
@@ -4001,7 +4001,7 @@
       "Company explicit in Scripture · combined route reconstructed"
      ],
      "why": "After the Ephesus uproar, Paul travels through Macedonia and spends three months in Greece — and Timothy is in the named company travelling with him (Acts 20:4), alongside Sopater, Aristarchus, Secundus, Gaius of Derbe, Tychicus and Trophimus.",
-     "what": "This stop stands for the whole Macedonian and Greek circuit, so its marker rests at Corinth and its combined distance is labelled. From Greece, Paul writes to Rome, and among the greetings: “Timothy, my fellow worker, greets you” (Romans 16:21). The young man from Lystra is now greeted, by name, to a church he has never visited, in the capital of the empire.",
+     "what": "This stop stands for the whole Macedonian and Greek circuit, so its marker rests at Corinth and the distance shown combines the legs. From Greece, Paul writes to Rome, and among the greetings: “Timothy, my fellow worker, greets you” (Romans 16:21). The young man from Lystra is now greeted, by name, to a church he has never visited, in the capital of the empire.",
      "wrote": "Romans carries his greeting; Colossians and Philemon will carry his name as co-sender — “Paul… and Timothy our brother” (Colossians 1:1; Philemon 1). The letters keep saying what Acts shows: he is a fellow worker, not a footnote.",
      "context": "Macedonia and Achaia — Philippi, Thessalonica, Berea, Corinth revisited in Paul's company. Timothy walks his first European road again, now as a veteran of it.",
      "churches": 8,
@@ -4046,7 +4046,7 @@
      "why": "The company is travelling with the collection for Jerusalem's poor, and Timothy is named among the companions (Acts 20:4). Acts then follows Paul — Miletus, Tyre, Caesarea, the prophet Agabus binding his own hands with Paul's belt — to the arrival: “we came to Jerusalem, and the brothers received us gladly” (Acts 21:17).",
      "what": "Timothy is not named at the arrival or the arrest that follows, so this stop is marked probable: he was of the company that set out for Jerusalem, and Acts simply stops listing names. Within days Paul is seized in the temple and begins the long custody that ends in Rome. If Timothy stood in that crowd, he watched the man who circumcised him, sent him and trusted him become a prisoner. Acts does not say, and neither do we.",
      "wrote": "No letter from this arrival. The collection Timothy helped escort was itself a letter of sorts — Gentile churches' money for Jerusalem's poor, carried in person by named men.",
-     "context": "Jerusalem, where the council had once freed the Gentiles Timothy served. The road from Troas — islands, coast, Caesarea — is compressed into one dashed leg, labelled as such.",
+     "context": "Jerusalem, where the council had once freed the Gentiles Timothy served. The road from Troas — islands, coast, Caesarea — is compressed into one dashed leg, marked as such.",
      "churches": 9,
      "hard": 7,
      "cost": "The collection delivered; Paul arrested."
@@ -4087,7 +4087,7 @@
       "debated",
       "Summons explicit in 2 Timothy · arrival unknown"
      ],
-     "why": "This last stop is different, and labelled so: it is a placeholder, not a place. 2 Timothy ends with a summons — “Do your best to come to me soon… Get Mark and bring him with you… When you come, bring the cloak that I left with Carpus at Troas, also the books, and above all the parchments… Do your best to come before winter” (2 Timothy 4:9, 11, 13, 21).",
+     "why": "This last stop is different: there is no place to pin here. 2 Timothy ends with a summons — “Do your best to come to me soon… Get Mark and bring him with you… When you come, bring the cloak that I left with Carpus at Troas, also the books, and above all the parchments… Do your best to come before winter” (2 Timothy 4:9, 11, 13, 21).",
      "what": "Whether Timothy came — whether the letter is Paul's last from a Roman prison or the church's later imagining of that farewell, whether the cloak was ever fetched from Troas — Scripture does not say. One more fragment survives: “You should know that our brother Timothy has been released, with whom I shall see you if he comes soon” (Hebrews 13:23). Released from prison, somewhere, expected somewhere. The young man who was always being sent is last seen being asked to come, and being set free. The dashed marker sits in the margin because the honest pin, here, is no pin at all.",
      "wrote": "2 Timothy is addressed to him — “I remember your tears, so that I may be filled with joy” (2 Timothy 1:4). Tears, a grandmother's faith, a cloak at Troas: the letters to Timothy, whatever their authorship, remember a person, not a function.",
      "context": "No distance is counted and no line is drawn to this marker. Timothy's road, as Scripture gives it, ends the way it began — with an older man's trust in a younger one, and the rest entrusted to God.",
@@ -4332,7 +4332,7 @@
       "Explicit in Scripture · probable identifications"
      ],
      "why": "Back through the first journey's furthest churches — Derbe, then Lystra, where a young disciple named Timothy is well spoken of, and joins the team.",
-     "what": "City by city they deliver “the decisions that had been reached by the apostles and elders who were in Jerusalem” — the very letter Silas had carried to Antioch, now carried by him into Galatia. “So the churches were strengthened in the faith, and they increased in numbers daily” (Acts 16:4–5). This stop stands for both towns, and its combined distance is labelled. The team is now three: Paul, Silas, and the young Timothy, circumcised at Lystra for the road ahead.",
+     "what": "City by city they deliver “the decisions that had been reached by the apostles and elders who were in Jerusalem” — the very letter Silas had carried to Antioch, now carried by him into Galatia. “So the churches were strengthened in the faith, and they increased in numbers daily” (Acts 16:4–5). This stop stands for both towns, and the distance shown combines the legs. The team is now three: Paul, Silas, and the young Timothy, circumcised at Lystra for the road ahead.",
      "wrote": "He carried the Jerusalem decisions into the Galatian churches — the carrier of the letter becoming, with Paul, its interpreter to the churches it freed.",
      "context": "Lycaonian towns probably near Kerti Höyük and Hatunsaray — marked probable, not certain. Lystra, where Paul was stoned, now gives the team Timothy.",
      "churches": 4,
@@ -4456,7 +4456,7 @@
       "debated",
       "Named in 1 Peter · role and place debated"
      ],
-     "why": "This last stop is different, and labelled so: a placeholder, not a place. Years after Corinth, Silas resurfaces in the closing lines of 1 Peter: “By Silvanus, a faithful brother as I regard him, I have written briefly to you, exhorting and declaring that this is the true grace of God. Stand firm in it” (1 Peter 5:12).",
+     "why": "This last stop is different: no place to pin here. Years after Corinth, Silas resurfaces in the closing lines of 1 Peter: “By Silvanus, a faithful brother as I regard him, I have written briefly to you, exhorting and declaring that this is the true grace of God. Stand firm in it” (1 Peter 5:12).",
      "what": "What “by Silvanus” means is genuinely debated: that Silas carried the letter to the scattered churches of Asia Minor (1 Peter 1:1), that he served as Peter's scribe or secretary and shaped its polished Greek, or that he shared in its composition. The letter greets from “she who is at Babylon” (1 Peter 5:13), often read as a symbolic name for Rome — also debated. What is not debated is the commendation: “a faithful brother as I regard him.” The man Jerusalem chose, Paul chose, and Peter commends, ends the record as he began it — trusted with a letter that mattered, to churches under pressure.",
      "wrote": "He carried — in some sense scholars still discuss — Peter's letter to exiles across Asia Minor: “the true grace of God. Stand firm in it.” From the council's letter to Peter's, Silas's whole recorded life is the carrying of encouragement to churches he did not found.",
      "context": "No line is drawn and no distance counted to this marker: where Silas stood when Peter wrote, and where he died, Scripture does not say. The dashed marker in the margin is the honest pin — a faithful brother, last seen in a letter's closing line.",
@@ -4474,7 +4474,7 @@
    "tabTitle": "Rome to Ephesus",
    "tabMeta": "Acts 18 · Rom 16 · 1 Cor 16",
    "chapterTitle": "One walk, three cities, one open home",
-   "lede": "The only couple in the picker — and perhaps the most ordinary, which is the point. Expelled from Rome, Priscilla and Aquila make tents in Corinth, open their home in Ephesus and Rome, quietly correct a brilliant preacher, and at some point risk their necks for Paul.",
+   "lede": "The only couple here — and perhaps the most ordinary, which is the point. Expelled from Rome, Priscilla and Aquila make tents in Corinth, open their home in Ephesus and Rome, quietly correct a brilliant preacher, and at some point risk their necks for Paul.",
    "facts": [
     [
      "Priscilla & Aquila",
@@ -4659,7 +4659,7 @@
       "debated",
       "Greeting explicit in 2 Timothy · sequence debated"
      ],
-     "why": "This last stop is labelled with a question mark, honestly. 2 Timothy ends: “Greet Prisca and Aquila, and the household of Onesiphorus” (2 Timothy 4:19). Timothy was charged to remain at Ephesus (1 Timothy 1:3), so the couple are often placed back in Ephesus when this was written.",
+     "why": "This last stop is marked with a question mark. 2 Timothy ends: “Greet Prisca and Aquila, and the household of Onesiphorus” (2 Timothy 4:19). Timothy was charged to remain at Ephesus (1 Timothy 1:3), so the couple are often placed back in Ephesus when this was written.",
      "what": "But the sequence is debated: the authorship and date of 2 Timothy are themselves discussed, and the greeting does not name the couple's city. So we do not assert an order — Rome, then Ephesus again — as fact. What stands in every reading is the pattern of their lives and the order of their names: Prisca first, greeted warmly, still together, still known to the churches.",
      "wrote": "They carried, to the last mention, a name worth greeting — hers first — in a letter full of people who had deserted, opposed, or stayed.",
      "context": "No line is drawn and no distance counted to this marker: it is a greeting, not a proven move. The honest pin, here, is a question mark.",
@@ -4854,7 +4854,7 @@
      "why": "Paul writes to Corinth from Ephesus — “I will stay in Ephesus until Pentecost” (1 Corinthians 16:8) — and reports: “As for our brother Apollos, I strongly urged him to visit you with the other brothers” (1 Corinthians 16:12). That Apollos was with Paul, and so probably in Ephesus, is inferred from the letter; the place is not named for him.",
      "what": "“But it was not at all his will to come now. He will come when he has opportunity.” The man once corrected in private now declines an apostle's strong urging, in public print, and Paul reports it without resentment. Apollos is nobody's pawn — not Corinth's faction, not Paul's emissary on demand.",
      "wrote": "He carried his own judgment about timing. Eloquence, correction, fruitfulness — and the freedom to say not yet.",
-     "context": "No line is drawn and no distance counted: the location is inferred, and honesty outranks a tidy route. The marker returns to Ephesus because that is where the inference points, labelled as inference.",
+     "context": "No line is drawn and no distance counted: the location is inferred, and honesty outranks a tidy route. The marker returns to Ephesus because that is where the inference points, marked as inference.",
      "churches": 2,
      "hard": 2,
      "cost": "Urged by Paul; unhurried by factions."
@@ -4873,7 +4873,7 @@
       "unknown",
       "Named in Titus · destination unknown"
      ],
-     "why": "This last stop is a placeholder, not a place. Titus, left in Crete to put things in order (Titus 1:5), is told: “Do your best to speed Zenas the lawyer and Apollos on their way; see that they lack nothing” (Titus 3:13). That Apollos was passing through Crete is the natural reading; where he was headed, the letter does not say.",
+     "why": "This last stop is no place to pin here. Titus, left in Crete to put things in order (Titus 1:5), is told: “Do your best to speed Zenas the lawyer and Apollos on their way; see that they lack nothing” (Titus 3:13). That Apollos was passing through Crete is the natural reading; where he was headed, the letter does not say.",
      "what": "The authorship and date of Titus are debated, and we mark that too. In every reading, the last sight of Apollos is of a traveller being supplied by a church for a journey we cannot trace — the eloquent Alexandrian, still on the road, still dependent on the hospitality of ordinary believers. It is a fitting exit for a man whose turning point was a couple's open home.",
      "wrote": "He carried, to the end of the record, a ministry others were glad to provision. No letter under his name survives; the watering remains.",
      "context": "No pin is dropped on Crete and no distance counted: the destination is unstated, so the dashed marker sits in the margin below the island. The honest map ends with an arrow, not a dot.",
@@ -5126,7 +5126,7 @@
       "“We” resumes explicit · that he stayed in Philippi is inferred"
      ],
      "why": "Some six or seven years on, Paul is hurrying toward Jerusalem with the collection for the poor. At Philippi, after the days of Unleavened Bread, the narration changes key again: “we sailed away from Philippi.”",
-     "what": "The natural inference — labelled as inference — is that Luke had remained in Philippi all those years, strengthening the young church, and now rejoins Paul for the road to Jerusalem. Acts never says so. It simply lets the pronoun resume in the same city where it fell silent, and trusts the reader to notice. Where he was in between, and what he did, is unrecorded; no distance is counted for those years, and no line is drawn.",
+     "what": "The natural inference — marked as inference — is that Luke had remained in Philippi all those years, strengthening the young church, and now rejoins Paul for the road to Jerusalem. Acts never says so. It simply lets the pronoun resume in the same city where it fell silent, and trusts the reader to notice. Where he was in between, and what he did, is unrecorded; no distance is counted for those years, and no line is drawn.",
      "wrote": "Traditionally, the Philippian years may be when material was gathered and notes kept — but that is imagination, however plausible. What the text asserts is only the resumption: “we.”",
      "context": "The same colony, now with a church Paul loves and will later thank for partnership “from the first day until now” (Philippians 1:5). Someone had been there from the first day.",
      "churches": 2,
@@ -5248,7 +5248,7 @@
       "inferred",
       "Inferred presence · Paul's imprisonment explicit, Luke's whereabouts unstated"
      ],
-     "why": "Paul spends two years a prisoner in Caesarea under Felix, then appeals to Caesar before Festus. Where is Luke? Acts does not say — this stop is labelled inference, plainly.",
+     "why": "Paul spends two years a prisoner in Caesarea under Felix, then appeals to Caesar before Festus. Where is Luke? Acts does not say — this stop is marked as inference.",
      "what": "The inference runs: when the voyage to Rome begins, the “we” resumes aboard ship (Acts 27:1), so the narrator was at hand in Caesarea when Paul sailed. Whether he stayed the whole two years, visited, practised medicine, or gathered material for his Gospel — as is often imagined, since Palestine's eyewitnesses were near — is speculation, however attractive. This map counts no distance for the waiting and asserts no address. Staying near a prisoner, unrecorded, is its own kind of faithfulness, if that is what he did.",
      "wrote": "Traditionally, these may be the research years behind Luke 1:1–4 — interviews, orderly arrangement, “eyewitnesses and ministers of the word.” It is a beautiful hypothesis. It remains a hypothesis, and is marked so.",
      "context": "Herod's harbour palace, where Paul preached to governors and waited. The marker returns to Caesarea because the “we” will reappear here; the years between are a held breath.",
@@ -5642,7 +5642,7 @@
      "why": "“Devout men buried Stephen and made great lamentation over him.” And on that day a great persecution arises against the church in Jerusalem, and they are all scattered throughout Judea and Samaria — except the apostles.",
      "what": "Saul ravages the church, entering house after house. And the scattered do the one thing persecution meant to prevent: “those who were scattered went about preaching the word.” Philip reaches Samaria; unnamed believers will reach Phoenicia, Cyprus and Antioch. Jesus had said the witnesses would go from Jerusalem to Judea, Samaria and the ends of the earth (Acts 1:8); it takes Stephen's death and a scattering to start the map moving. His walk ends here — not at a tomb, but in a hundred roads he never walked, carried by people whose names we mostly do not know.",
      "wrote": "He carried, in death, what he could not have carried in life: a church out of one city into a region, and then an empire. The seed falls; the scattering is the sowing.",
-     "context": "No pin and no counted distance: Judea and Samaria are regions, and the dashed line back across the schematic city is a symbol, not a route. A few hundred metres, honestly labelled, seeded everything else on this page.",
+     "context": "No pin and no counted distance: Judea and Samaria are regions, and the dashed line back across the schematic city is a symbol, not a route. A few hundred metres, marked, seeded everything else on this page.",
      "churches": 2,
      "hard": 3,
      "cost": "Buried with lamentation; scattered like seed."
@@ -5825,7 +5825,7 @@
      ],
      "why": "The family migration stalls at Haran, and Terah dies there. It is here — or, by Stephen's telling, already on the road — that the word comes that turns a migration into a calling.",
      "what": "“Go from your country and your kindred and your father's house to the land that I will show you. And I will make of you a great nation, and I will bless you… and in you all the families of the earth shall be blessed.” Abram is seventy-five. He takes Sarai, Lot, their possessions and the people they had acquired, and departs for Canaan. Notice what the promise does not include: a map, a timetable, or an explanation of how a barren couple becomes a great nation. He is given a direction and a blessing, and he walks.",
-     "wrote": "From here he carries the promise itself: land, offspring, and blessing for all families of the earth. It is the heaviest and lightest thing any walker on this page carries.",
+     "wrote": "From here he carries the promise itself: land, offspring, and blessing for all families of the earth. It is the heaviest and lightest thing any walker here carries.",
      "context": "Harran in south-eastern Türkiye was a crossroads of trade routes between Mesopotamia and the Levant. The road from Ur most likely followed the Euphrates north-west, then turned south — the exact route is reconstructed, so the line is dashed.",
      "churches": 0,
      "hard": 1,
@@ -6245,7 +6245,7 @@
      "why": "Leading the flock to the far side of the wilderness, Moses comes to Horeb, “the mountain of God” — and turns aside to see a bush that burns and is not consumed.",
      "what": "“Moses, Moses! … Do not come near; take your sandals off your feet, for the place on which you are standing is holy ground.” God names himself the God of Abraham, Isaac and Jacob, says he has seen his people's affliction and come down to deliver them — and then sends the fugitive shepherd back: “Come, I will send you to Pharaoh.” Moses argues for a whole chapter: Who am I? What is your name? They will not believe me. I am slow of speech. Send someone else. God answers each objection, gives the name “I AM WHO I AM,” appoints Aaron as spokesman, and turns the shepherd's staff into the sign of the mission. The call of Moses is not a story of a confident man; it is a story of a reluctant one, out-argued by grace.",
      "wrote": "From here he carries the Name, a staff, and a brother's voice. He will carry a people before he is done, but it starts with sandals off.",
-     "context": "Horeb's location is debated; it is often identified with Sinai itself — traditionally Jebel Musa in the southern Sinai peninsula — though other proposals exist. The marker is a placeholder in the southern wilderness, badged Debated.",
+     "context": "Horeb's location is debated; it is often identified with Sinai itself — traditionally Jebel Musa in the southern Sinai peninsula — though other proposals exist. The marker rests in the southern wilderness, marked Debated.",
      "churches": 1,
      "hard": 2,
      "cost": "Holy ground, and every excuse answered."
@@ -6308,7 +6308,7 @@
      "why": "Three days into the wilderness of Shur without water, they find water at Marah — and it is bitter. The people grumble against Moses: “What shall we drink?”",
      "what": "Moses cries to the LORD, is shown a log, throws it into the water, and the water becomes sweet. There God makes a statute and a promise: “I am the LORD, your healer.” Then Elim: twelve springs of water and seventy palm trees, and they camp by the water. The pattern of the wilderness is set in these two stops — thirst, grumbling, provision, rest — and it will repeat for forty years. Marah means bitter; the place is named for the taste of the crisis, not the sweetness that followed.",
      "wrote": "He carried the people's thirst and their grumbling to God, and carried back water. Intercession becomes his daily work.",
-     "context": "Marah and Elim are named in Exodus and in the Numbers 33 station list, but neither site is securely identified. Both are badged Unknown and no distance is counted.",
+     "context": "Marah and Elim are named in Exodus and in the Numbers 33 station list, but neither site is securely identified. Both are marked Unknown and no distance is counted.",
      "churches": 3,
      "hard": 5,
      "cost": "Bitter water, first grumbling, twelve springs."
@@ -6329,7 +6329,7 @@
      "why": "A month out of Egypt, the whole congregation grumbles against Moses and Aaron: “Would that we had died by the hand of the LORD in the land of Egypt, when we sat by the meat pots and ate bread to the full.”",
      "what": "God rains bread from heaven: manna, fine as frost, gathered each morning, double on the sixth day so the seventh can be Sabbath rest. Quail cover the camp in the evening. Moses' instruction is precise and pastoral — gather what you need, no hoarding, rest on the seventh day — and some hoard anyway, and some go out on the Sabbath anyway. A jar of manna is kept before the LORD as a memorial. The wilderness menu will last forty years; the lesson, Deuteronomy later says, was that “man does not live by bread alone.”",
      "wrote": "He carried daily bread for a nation and a weekly rest they kept trying to break. Provision, in the wilderness, came with instructions.",
-     "context": "The wilderness of Sin lies “between Elim and Sinai” (Exodus 16:1); its exact location is unknown. The marker is a placeholder on the road south, badged Unknown.",
+     "context": "The wilderness of Sin lies “between Elim and Sinai” (Exodus 16:1); its exact location is unknown. The marker is resting on the road south, marked Unknown.",
      "churches": 4,
      "hard": 6,
      "cost": "Meat pots remembered; bread rained down daily."
@@ -6350,7 +6350,7 @@
      "why": "At Rephidim there is no water, and the people quarrel with Moses and test the LORD: “Is the LORD among us or not?” Then Amalek attacks.",
      "what": "Moses strikes the rock at Horeb with the staff that struck the Nile, and water comes out for the people to drink. The place is named Massah and Meribah — testing and quarrelling — a name Israel will carry as a warning for centuries. Then Joshua leads the fighting against Amalek while Moses stands on the hill with the staff of God in his hand; when his hands grow heavy, Aaron and Hur hold them up, one on each side, until sunset. It is the clearest picture in Exodus of how Moses carried the people: not alone, and not without his arms aching.",
      "wrote": "He carried a staff, a rock, and arms that needed holding up. Even the mediator needed support.",
-     "context": "Rephidim's site is unknown; tradition places it in the southern Sinai wadis on the way to Jebel Musa. Badged Unknown, distance uncounted.",
+     "context": "Rephidim's site is unknown; tradition places it in the southern Sinai wadis on the way to Jebel Musa. Marked Unknown, distance uncounted.",
      "churches": 4,
      "hard": 7,
      "cost": "No water, a quarrel, a battle, tired arms."
@@ -6371,7 +6371,7 @@
      "why": "In the third month they camp before the mountain, and God proposes a covenant: “You shall be to me a kingdom of priests and a holy nation.” Moses goes up; the people wash their clothes and keep their distance.",
      "what": "Thunder, lightning, a thick cloud, a trumpet growing louder, the mountain wrapped in smoke and trembling — and the Ten Words spoken to a nation of former slaves: no other gods, no idols, the Name, Sabbath, parents, and the neighbour's life, marriage, property and name protected. Moses mediates the covenant, receives the pattern of the tabernacle — God dwelling in a tent among tents — and comes down to find the golden calf, a festival, and Aaron's excuses. He breaks the tablets, grinds the calf to powder, intercedes for the people at the risk of his own name in God's book, and goes up again. The second tablets, the glory passing by, the face shining so that he wears a veil: Sinai is where a rescued crowd becomes a covenant people, and where Moses' intercession reaches its height — “please forgive their sin — but if not, please blot me out of your book.”",
      "wrote": "He carried the law down the mountain twice, and carried the people up in prayer when they deserved the opposite. Tablets in his hands; Israel on his heart.",
-     "context": "Sinai is traditionally identified with Jebel Musa in the southern Sinai peninsula, a tradition centuries old and still the most common; other mountains have been proposed. Badged Traditional. Horeb and Sinai are often taken to be the same mountain.",
+     "context": "Sinai is traditionally identified with Jebel Musa in the southern Sinai peninsula, a tradition centuries old and still the most common; other mountains have been proposed. Marked Traditional. Horeb and Sinai are often taken to be the same mountain.",
      "churches": 5,
      "hard": 8,
      "cost": "Ten Words, a golden calf, a shining face."
@@ -6392,7 +6392,7 @@
      "why": "The journey resumes from Sinai — and immediately the complaining resumes with it: fire at Taberah, craving for meat at Kibroth-hattaavah, and at Hazeroth, Moses' own brother and sister speak against him.",
      "what": "At Taberah the fire of the LORD burns at the edge of the camp until Moses prays. At Kibroth-hattaavah — “graves of craving” — the people weep for the fish, cucumbers, melons, leeks, onions and garlic of Egypt, Moses despairs under the burden (“Did I conceive all this people?”), God shares his Spirit with seventy elders, quail come in overwhelming abundance, and plague strikes while the meat is still between their teeth. At Hazeroth, Miriam and Aaron challenge Moses' authority; Miriam is struck with leprosy, and Moses — the wronged party — cries out for her healing: “O God, please heal her.” Numbers 12:3 pauses to note that Moses was very meek, more than all people on earth. The stations' names tell the story: burning, craving, graves.",
      "wrote": "He carried complaints about food, about leadership, about himself — and carried them all to God, including the sister who had spoken against him.",
-     "context": "Taberah, Kibroth-hattaavah and Hazeroth appear in Numbers 11–12 and the Numbers 33 list; none is securely located. One marker stands for the three stations, badged Unknown.",
+     "context": "Taberah, Kibroth-hattaavah and Hazeroth appear in Numbers 11–12 and the Numbers 33 list; none is securely located. One marker stands for the three stations, marked Unknown.",
      "churches": 5,
      "hard": 9,
      "cost": "Fire, craving, graves — and praying for Miriam."
@@ -6433,7 +6433,7 @@
      "why": "At Mount Hor, on the border of Edom, God tells Moses to take Aaron and Eleazar up the mountain: Aaron will be gathered to his people and die there, barred from the land as Moses is.",
      "what": "In sight of the whole congregation, Moses strips Aaron of his priestly garments and puts them on Eleazar his son. Aaron dies on the mountaintop, and Moses and Eleazar come down without him. The congregation mourns thirty days. It is a quiet, ordered, heartbreaking scene: the brother who spoke for Moses before Pharaoh, who held up his hands at Rephidim, who made the calf and was forgiven, is buried by the man who will soon follow him. The priesthood passes on; the generation passes away; the journey continues.",
      "wrote": "He carried his brother up the mountain and carried the garments down on another man's shoulders. Leadership, in the wilderness, is handed over in public and in grief.",
-     "context": "Mount Hor is traditionally Jebel Harun near Petra in Jordan, crowned by a shrine; the identification is old and debated. Badged Traditional. Edom refused Israel passage, so the road bends around it.",
+     "context": "Mount Hor is traditionally Jebel Harun near Petra in Jordan, crowned by a shrine; the identification is old and debated. Marked Traditional. Edom refused Israel passage, so the road bends around it.",
      "churches": 5,
      "hard": 11,
      "cost": "Aaron's garments on Eleazar; thirty days' mourning."
@@ -6882,7 +6882,7 @@
      "why": "David despairs of escaping Saul in Israel and defects to Achish of Gath again — this time with six hundred men and their families. Achish gives him Ziklag, and for sixteen months David lives as a Philistine vassal while raiding Israel's enemies and reporting otherwise.",
      "what": "The double life is told plainly: raids on the Geshurites, Girzites and Amalekites, no survivors left to tell, reports to Achish of raids on Judah. When the Philistines muster against Israel, David marches with them — spared battle against his own people only because the Philistine lords distrust him and send him back. He returns to Ziklag to find it burned: Amalekites have raided in his absence and taken every woman and child, including Abigail and Ahinoam. His men, bitter in soul, speak of stoning him. “But David strengthened himself in the LORD his God.” He inquires by the ephod, pursues with four hundred exhausted men, finds an abandoned Egyptian slave who leads them to the raiders, and recovers everything — “nothing was missing, whether small or great.” Then he insists the spoil be shared with the two hundred who stayed with the baggage, and sends gifts to the elders of Judah. Days later Saul and Jonathan die on Mount Gilboa, and the long flight is over.",
      "wrote": "No psalm heading names Ziklag. “David strengthened himself in the LORD his God” is its epitaph — the fugitive years' last and lowest moment, met the way the cave psalms taught him.",
-     "context": "Ziklag's site is debated — Tell esh-Sharia and other tells in the Negeb foothills are proposed — so the marker is a placeholder on the Philistine border, badged Debated.",
+     "context": "Ziklag's site is debated — Tell esh-Sharia and other tells in the Negeb foothills are proposed — so the marker rests on the Philistine border, marked Debated.",
      "churches": 6,
      "hard": 10,
      "cost": "A double life, a burned town, families taken — and recovered."
@@ -6902,7 +6902,7 @@
      "why": "David inquires of the LORD, goes up to Hebron, and the men of Judah anoint him king over the house of Judah. He is thirty years old. The rest of Israel follows Saul's son Ish-bosheth, and a long civil war begins.",
      "what": "For seven and a half years David reigns in Hebron over Judah alone, while Abner props up Ish-bosheth in the north and Joab's and Abner's young men kill each other at the pool of Gibeon. Asahel, Joab's brother, dies chasing Abner; Abner, insulted by Ish-bosheth, defects to David and is murdered by Joab in revenge at Hebron's gate; Ish-bosheth is assassinated in his bed by his own captains, who bring David the head and are executed for it. David's hands stay clean of the murders that clear his path — Samuel is careful to show it, and careful to show the violence around the throne anyway. At last all the tribes come to Hebron: “Behold, we are your bone and flesh.” They anoint David king over Israel, the third anointing of his life — Bethlehem, Judah, and now all Israel.",
      "wrote": "The lament for Saul and Jonathan — “How the mighty have fallen” — belongs to these years' threshold (2 Samuel 1), David teaching Judah the Song of the Bow. Grief for the king who hunted him is his first royal act.",
-     "context": "Hebron, Abraham's city and burial place, is Judah's ancient capital in the southern hills. David reigns where Abraham built an altar and bought a cave; the walks of this page keep crossing.",
+     "context": "Hebron, Abraham's city and burial place, is Judah's ancient capital in the southern hills. David reigns where Abraham built an altar and bought a cave; these walks keep crossing.",
      "churches": 6,
      "hard": 11,
      "cost": "Seven and a half years, a civil war, murders at the gate."
@@ -6921,7 +6921,7 @@
      ],
      "why": "King over all Israel, David takes the Jebusite stronghold of Zion — a neutral city between Judah and the north — and makes it his capital: the city of David. He brings up the ark, and wants to build God a house.",
      "what": "The ark comes up with dancing and shouting, Michal despising him for it. Then Nathan brings God's answer to David's temple plan: not you, but I will build you a house — “your house and your kingdom shall be made sure forever before me. Your throne shall be established forever.” The promise to Abraham narrows to a family and a throne. And then the record turns, and we do not turn away: David, staying home in the spring when kings go to war, takes Bathsheba, wife of Uriah the Hittite, and when she conceives, arranges Uriah's death at the front line by Joab's hand. Nathan comes with a parable of a rich man and a poor man's lamb, and David condemns himself before he knows it: “You are the man.” David confesses — “I have sinned against the LORD” — and is forgiven, and the child dies, and the sword never departs from his house: Amnon and Tamar, Absalom's rebellion and death, a kingdom torn and barely held. At the end, the census and the plague, David buying Araunah's threshing floor at full price — “I will not offer burnt offerings to the LORD my God that cost me nothing” — on the site where the temple will stand, and where tradition places Abraham's mountain. The fugitive who would not seize a kingdom became the king who seized a wife; Samuel records the promise and the sin in the same book, and the church has read both ever since.",
-     "wrote": "Psalm 51's superscription ties it here: “when Nathan the prophet went to him, after he had gone in to Bathsheba” — “Have mercy on me, O God… Create in me a clean heart.” Ascription and heading are debated like the others; the repentance they name is the text's own. Many psalms are ascribed to David; this walk claims only what the headings claim, labelled as tradition.",
+     "wrote": "Psalm 51's superscription ties it here: “when Nathan the prophet went to him, after he had gone in to Bathsheba” — “Have mercy on me, O God… Create in me a clean heart.” Ascription and heading are debated like the others; the repentance they name is the text's own. Many psalms are ascribed to David; this walk claims only what the headings claim, marked as tradition.",
      "context": "Jerusalem's identification is beyond doubt; David's city lay on the ridge south of the later temple mount. The threshing floor he bought is traditionally the temple mount itself — the same mountain tradition names for Moriah, where Abraham's walk and David's meet.",
      "churches": 6,
      "hard": 13,
@@ -6971,7 +6971,7 @@
    "whyLabel": "Why he was here",
    "finalStep": "Walk to the Jordan →",
    "endTitle": "A whirlwind, a mantle, and a successor watching.",
-   "endBody": "Elijah does not die on this page. A chariot of fire and horses of fire separate him from Elisha, and he goes up by a whirlwind into heaven, leaving his mantle behind (2 Kings 2:11–13). Elisha picks it up, strikes the Jordan, and asks, “Where is the LORD, the God of Elijah?” — and the water parts. Malachi will promise Elijah's return before the great day of the LORD (Malachi 4:5–6), and centuries later he will stand with Moses beside Jesus on the mountain of transfiguration. Small seeds, planted in His Word.",
+   "endBody": "Elijah does not die. A chariot of fire and horses of fire separate him from Elisha, and he goes up by a whirlwind into heaven, leaving his mantle behind (2 Kings 2:11–13). Elisha picks it up, strikes the Jordan, and asks, “Where is the LORD, the God of Elijah?” — and the water parts. Malachi will promise Elijah's return before the great day of the LORD (Malachi 4:5–6), and centuries later he will stand with Moses beside Jesus on the mountain of transfiguration. Small seeds, planted in His Word.",
    "endStats": [
     [
      "10",
@@ -6994,7 +6994,7 @@
    "letterTitle": "The dates, the unlocated places, and Horeb",
    "letterParas": [
     "Elijah prophesied under Ahab and Ahaziah, kings of the northern kingdom; c. 870–850 BC is the conventional approximation, built from the wider chronology of Israel's kings. Kings gives him no genealogy, no call narrative, no book of his own — he arrives with a word and leaves in a whirlwind, and the New Testament remembers him as the prophet of prayer and rain: “Elijah was a man with a nature like ours, and he prayed fervently that it might not rain” (James 5:17).",
-    "Two places on this walk cannot be pinned: <strong style=\"color:var(--ink)\">Tishbe</strong> in Gilead and the <strong style=\"color:var(--ink)\">Kerith</strong> ravine “east of the Jordan” are named in Scripture but not securely identified, so their markers carry a “?” and their legs are not counted. <strong style=\"color:var(--ink)\">Horeb</strong> is traditionally the mountain of Moses in the southern Sinai — the same traditional identification as on Moses' walk — and the distance is measured to that traditional site and labelled as such. Zarephath, Carmel, Jezreel, Beersheba and Abel-meholah are identified with varying confidence, noted stop by stop."
+    "Two places on this walk cannot be pinned: <strong style=\"color:var(--ink)\">Tishbe</strong> in Gilead and the <strong style=\"color:var(--ink)\">Kerith</strong> ravine “east of the Jordan” are named in Scripture but not securely identified, so their markers carry a “?” and their legs are not counted. <strong style=\"color:var(--ink)\">Horeb</strong> is traditionally the mountain of Moses in the southern Sinai — the same traditional identification as on Moses' walk — and the distance is measured to that traditional site and marked as such. Zarephath, Carmel, Jezreel, Beersheba and Abel-meholah are identified with varying confidence, noted stop by stop."
    ],
    "places": {
     "tishbe": {
@@ -7119,7 +7119,7 @@
      "why": "God's next word to Elijah is not a bigger platform but a hiding place: “Depart from here and turn eastward and hide yourself by the brook Cherith, that is east of the Jordan.” The prophet of drought will live inside his own judgment.",
      "what": "“You shall drink from the brook, and I have commanded the ravens to feed you there.” Morning and evening the ravens bring bread and meat; he drinks from the brook; and slowly the brook dries up, “because there was no rain in the land.” The man who announced the drought is not exempt from it — he watches his own water fail, day by day, in a ravine, fed by unclean birds at God's command. Kings tells it without drama. Before Elijah ever stands on Carmel, he learns in hiding that the God who withholds rain also provides bread, and that provision may arrive by means he would never have chosen.",
      "wrote": "He carried the word of drought into the drought itself, and learned to receive. The ravens are the first of several unlikely providers on this walk — a widow is next.",
-     "context": "The Kerith (Cherith) ravine is named only as east of the Jordan; several wadis have been proposed and none is secure. Badged Unknown, its legs dashed and uncounted — the hiding place stays hidden, which is rather the point.",
+     "context": "The Kerith (Cherith) ravine is named only as east of the Jordan; several wadis have been proposed and none is secure. Marked Unknown, its legs dashed and uncounted — the hiding place stays hidden, which is rather the point.",
      "churches": 1,
      "hard": 2,
      "cost": "Hidden, fed by ravens, watching his brook dry."
@@ -7198,7 +7198,7 @@
       "Explicit in Scripture · identification well-established"
      ],
      "why": "Elijah flees to Beersheba, at Judah's southern edge — as far from Jezebel as the land allows — leaves his servant there, and goes a day's journey alone into the wilderness. He sits down under a broom tree and asks to die.",
-     "what": "“It is enough; now, O LORD, take away my life, for I am no better than my fathers.” God's answer is not a rebuke, a sermon or a strategy. Elijah sleeps; an angel touches him: “Arise and eat.” A cake baked on hot stones and a jar of water are at his head. He eats, drinks, and lies down again. The angel comes a second time: “Arise and eat, for the journey is too great for you.” Only then, strengthened by that food, does he walk forty days and forty nights to Horeb. The order matters, and this page lingers on it deliberately: sleep, food, sleep, food — then the mountain. The God of Carmel fire is also the God who feeds a despairing prophet under a tree and lets him rest twice before asking anything more of him.",
+     "what": "“It is enough; now, O LORD, take away my life, for I am no better than my fathers.” God's answer is not a rebuke, a sermon or a strategy. Elijah sleeps; an angel touches him: “Arise and eat.” A cake baked on hot stones and a jar of water are at his head. He eats, drinks, and lies down again. The angel comes a second time: “Arise and eat, for the journey is too great for you.” Only then, strengthened by that food, does he walk forty days and forty nights to Horeb. The order matters, and it is worth lingering on: sleep, food, sleep, food — then the mountain. The God of Carmel fire is also the God who feeds a despairing prophet under a tree and lets him rest twice before asking anything more of him.",
      "wrote": "He carried nothing into the wilderness but a death wish. What he carried out was bread he did not bake and strength he did not summon.",
      "context": "Beersheba, modern Be'er Sheva, marks the south of Judah — Abraham planted a tamarisk here on an earlier walk. The broom tree stood a day beyond it in the Negeb wilderness; the flight route south is reconstructed, so the line is dashed.",
      "churches": 3,
@@ -7221,7 +7221,7 @@
      "why": "Forty days through the wilderness bring Elijah to Horeb, “the mount of God” — Moses' mountain — where he lodges in a cave. The word of the LORD comes: “What are you doing here, Elijah?”",
      "what": "His answer is a complaint he will repeat word for word: “I have been very jealous for the LORD, the God of hosts. For the people of Israel have forsaken your covenant, thrown down your altars, and killed your prophets with the sword, and I, even I only, am left, and they seek my life, to take it away.” God tells him to stand on the mountain. A great wind tears the rocks — but the LORD was not in the wind. An earthquake — not in the earthquake. Fire — not in the fire. “And after the fire the sound of a low whisper.” Elijah wraps his face in his cloak and goes out, and the question comes again, and he gives the same answer again, unchanged. God's response is recommission, not consolation alone: go back the way you came; anoint Hazael over Syria, Jehu over Israel, and Elisha as prophet in your place. And a correction to the arithmetic of despair: “Yet I will leave seven thousand in Israel, all the knees that have not bowed to Baal.” He was never as alone as he felt. The prophet who saw fire fall learns that God is not only in the fire — and is sent back to work that will outlast him, through a successor.",
      "wrote": "He carried his complaint up the mountain twice and carried a commission down: three anointings, one of them his own replacement. The whisper sent him back the way he came.",
-     "context": "Horeb is traditionally identified with the mountain of Moses in the southern Sinai, as on Moses' walk; the identification is traditional and debated, and the distance is measured to that traditional site and labelled. Forty days of wilderness cannot be a straight line; the dashed line is the honest shape of it.",
+     "context": "Horeb is traditionally identified with the mountain of Moses in the southern Sinai, as on Moses' walk; the identification is traditional and debated, and the distance is measured to that traditional site and marked that way. Forty days of wilderness cannot be a straight line; the dashed line is the honest shape of it.",
      "churches": 4,
      "hard": 6,
      "cost": "“I only am left” — answered by a whisper and seven thousand."
@@ -7472,7 +7472,7 @@
      "why": "“But the LORD hurled a great wind upon the sea, and there was a mighty tempest on the sea, so that the ship threatened to break up.” The sailors — pagans, each crying to his own god — throw cargo overboard to lighten her. Jonah is below, fast asleep.",
      "what": "The captain wakes him: “What do you mean, you sleeper? Arise, call out to your god!” The sailors cast lots, the lot falls on Jonah, and he confesses with a creed that condemns him: “I am a Hebrew, and I fear the LORD, the God of heaven, who made the sea and the dry land.” The men are exceedingly afraid — he has told them he is fleeing from this God — and as the sea grows more tempestuous they ask what to do. “Pick me up and hurl me into the sea; then the sea will quiet down for you, for I know it is because of me that this great tempest has come upon you.” To their credit, the sailors first row hard for land; only when they cannot do they pray — to Jonah's God, by name — “O LORD, let us not perish for this man's life, and lay not on us innocent blood,” and throw him over. “And the sea ceased from its raging. Then the men feared the LORD exceedingly, and they offered a sacrifice to the LORD and made vows.” The first converts of the book are foreign sailors, and the prophet is overboard. The comedy is gentle and the theology is not: everyone in chapter 1 prays except Jonah.",
      "wrote": "He carried the storm with him, by his own confession, and carried the sailors — against his will — to fear of the LORD. His first sermon was a confession, preached to a crew.",
-     "context": "The storm's location is unlocated open sea, somewhere on the Tarshish run west of Joppa; the marker sits in the water as a placeholder and no distance is counted. Tarshish itself is debated and deliberately not pinned on this map.",
+     "context": "The storm's location is unlocated open sea, somewhere on the Tarshish run west of Joppa; the marker sits in the water as a placeholder and no distance is counted. Tarshish itself is debated, so no pin is shown for it.",
      "churches": 0,
      "hard": 3,
      "cost": "Lots cast, a confession made, a prophet overboard."
@@ -7604,7 +7604,7 @@
    "share": "I walked with Daniel through Daniel 1–6, 9–10 — 6 stops, ≈870 km east to Babylon, then one city and two empires, carrying visions. Small seeds, planted in His Word. — mustard.",
    "letterTitle": "The book's date, Darius, and the seventy weeks",
    "letterParas": [
-    "Daniel's book is debated in a way few others are, and this page labels it rather than settling it. <strong style=\"color:var(--ink)\">The traditional reading</strong> takes Daniel as a 6th-century BC exile writing (or standing behind) the book that bears his name — court stories from Babylon and Persia, visions of what was to come. <strong style=\"color:var(--ink)\">The critical reading</strong>, held by many scholars, dates the book's final form to the 2nd century BC, in the crisis under Antiochus IV, reading the visions as encouragement to a later generation written in Daniel's name. The book itself is bilingual — Hebrew and Aramaic — and Ezekiel already mentions a Daniel famed for righteousness and wisdom (Ezekiel 14:14; 28:3). Both readings are presented here; neither is asserted flatly, and the walk follows the book's own sequence either way.",
+    "Daniel's book is debated in a way few others are, and readings differ, and both are here for you to weigh. <strong style=\"color:var(--ink)\">The traditional reading</strong> takes Daniel as a 6th-century BC exile writing (or standing behind) the book that bears his name — court stories from Babylon and Persia, visions of what was to come. <strong style=\"color:var(--ink)\">The critical reading</strong>, held by many scholars, dates the book's final form to the 2nd century BC, in the crisis under Antiochus IV, reading the visions as encouragement to a later generation written in Daniel's name. The book itself is bilingual — Hebrew and Aramaic — and Ezekiel already mentions a Daniel famed for righteousness and wisdom (Ezekiel 14:14; 28:3). Both readings are presented here; neither is asserted flatly, and the walk follows the book's own sequence either way.",
     "Two details carry their own labels. <strong style=\"color:var(--ink)\">Darius the Mede</strong> (Daniel 5:31; 6) is not clearly identified in records outside the book — proposals include Cyrus himself under another title, or a governor such as Gobryas — so he is badged <em>Debated</em>. And the <strong style=\"color:var(--ink)\">seventy weeks</strong> of Daniel 9 have generated centuries of interpretive schemes; this page notes the prayer and the prophecy and asserts no scheme. Babylon itself, by contrast, is secure: its ruins lie on the Euphrates south of modern Baghdad, excavated and mapped."
    ],
    "places": {
@@ -8095,7 +8095,7 @@
    "share": "I walked with Ezra through Ezra 7–10 and Nehemiah 8 — 6 stops, ≈870 km from Babylon, carrying the Law: study, do, teach. Small seeds, planted in His Word. — mustard.",
    "letterTitle": "Which Artaxerxes, and the hard chapters",
    "letterParas": [
-    "Ezra came up “in the seventh year of Artaxerxes the king” (Ezra 7:7). Which Artaxerxes is genuinely debated: Artaxerxes I gives c. 458 BC, before Nehemiah's arrival in 445; Artaxerxes II gives c. 398 BC, decades after him. The order of Ezra and Nehemiah — placed Ezra-then-Nehemiah here, following the canon — and the setting of the Water Gate reading in Nehemiah 8 all hang on that question. In the Hebrew Bible Ezra–Nehemiah is a single book, and its chronology has been argued for centuries; this page labels it rather than settling it.",
+    "Ezra came up “in the seventh year of Artaxerxes the king” (Ezra 7:7). Which Artaxerxes is genuinely debated: Artaxerxes I gives c. 458 BC, before Nehemiah's arrival in 445; Artaxerxes II gives c. 398 BC, decades after him. The order of Ezra and Nehemiah — placed Ezra-then-Nehemiah here, following the canon — and the setting of the Water Gate reading in Nehemiah 8 all hang on that question. In the Hebrew Bible Ezra–Nehemiah is a single book, and its chronology has been argued for centuries; readings differ, and both are here for you to weigh.",
     "Ezra 9–10 is handled here without varnish. The text frames intermarriage as covenant unfaithfulness echoing the idolatry that led to exile; Ezra's grief is real, and so is the human cost — women and children sent away, their voices unrecorded, the book ending not with celebration but with a list of names. Readers have wrestled with these chapters ever since, alongside Ruth the Moabite welcomed into David's line. Both books stand in the canon; this walk lets them stand in tension, and notes that the New Testament's own handling of mixed marriage (1 Corinthians 7) moves in a different direction."
    ],
    "places": {
@@ -8250,7 +8250,7 @@
      "distLabel": "Within Jerusalem — no distance counted",
      "badge": [
       "explicit",
-      "Explicit in Scripture · handled honestly below"
+      "Explicit in Scripture · readings differ below"
      ],
      "why": "Officials report that the people, priests and Levites have married women of the surrounding peoples — “the holy race has mixed itself” — and that leaders have led in the unfaithfulness. Ezra tears his garment and cloak, pulls hair from his head and beard, and sits appalled until the evening sacrifice, then falls on his knees in a long prayer of confession.",
      "what": "This is the hardest stop on any of these walks, and the book does not soften it. Ezra's prayer reads the marriages through Israel's history: the idolatry that led to exile began exactly here, and a remnant spared by grace is repeating it. A man named Shecaniah proposes the remedy — a covenant to send away the foreign wives and their children — and Ezra binds the leaders by oath. The assembly gathers in the open square before the temple in the ninth month, in heavy rain, trembling “because of this matter and because of the heavy rain.” The process takes three months of investigation, case by case, and the book ends with a list of some 110 men who had married foreign women — and, flatly, “some of the women had borne children.” The women's voices are never heard; their fate is never told. This page will not celebrate that. The text's concern — covenant loyalty after exile — is real, and so is the human cost, and readers ever since have held this chapter alongside Ruth the Moabite, welcomed and written into David's line, and asked hard questions of both. Ezra's grief, at least, is not in doubt: the scribe who studied, did and taught sits in the rain with his people, confessing sins he did not personally commit as his own.",
@@ -8555,7 +8555,7 @@
       "Explicit in Scripture · identification well-established"
      ],
      "why": "After twelve years Nehemiah returns to the king; “after some time” he comes back to Jerusalem and finds the reforms unravelled: Tobiah the old enemy installed in a large temple chamber, Levites unpaid and fled to their fields, Sabbath trade flowing through open gates, and marriages with Ashdod, Ammon and Moab.",
-     "what": "His response is swift and, in places, severe — the book records it without flinching, and so does this page. He throws Tobiah's furniture out of the chamber and has it cleansed; confronts the officials — “Why is the house of God forsaken?” — and restores the Levites' portions. On the Sabbath he shuts the gates at dusk on Friday, posts his own servants, and warns the merchants camping outside the wall: “If you do so again, I will lay hands on you.” Over the marriages he contends, curses, and — the text says plainly — strikes some of the men and pulls out their hair, binding them by oath; a grandson of the high priest married to Sanballat's daughter is chased away. Readers rightly wrestle with that violence; it stands in the memoir as Nehemiah's zeal, not as a pattern commended to us. What endures is the pattern of his prayers, threading the whole book: “Remember me, O my God, concerning this, and do not wipe out my good deeds… Remember me, O my God, for good.” The wall took fifty-two days; the city took the rest of his life, and still needed him to come back. Reform, Nehemiah learns, is not an event but a return.",
+     "what": "His response is swift and, in places, severe — the book records it without flinching. He throws Tobiah's furniture out of the chamber and has it cleansed; confronts the officials — “Why is the house of God forsaken?” — and restores the Levites' portions. On the Sabbath he shuts the gates at dusk on Friday, posts his own servants, and warns the merchants camping outside the wall: “If you do so again, I will lay hands on you.” Over the marriages he contends, curses, and — the text says plainly — strikes some of the men and pulls out their hair, binding them by oath; a grandson of the high priest married to Sanballat's daughter is chased away. Readers rightly wrestle with that violence; it stands in the memoir as Nehemiah's zeal, not as a pattern commended to us. What endures is the pattern of his prayers, threading the whole book: “Remember me, O my God, concerning this, and do not wipe out my good deeds… Remember me, O my God, for good.” The wall took fifty-two days; the city took the rest of his life, and still needed him to come back. Reform, Nehemiah learns, is not an event but a return.",
      "wrote": "He carried the same burden back a second time — and left it, finally, in a prayer: remember me, O my God, for good.",
      "context": "The temple chambers stood within the temple courts; Tobiah's room had displaced the storehouse for offerings. Nehemiah's return is dated after his twelve-year governorship, c. 433 BC or later; the exact year is approximate.",
      "churches": 10,
@@ -8930,7 +8930,7 @@
    "share": "I walked with Elisha through 1 Kings 19 and 2 Kings 2–13 — 9 stops, ≈465 counted km, carrying a double portion: water healed, enemies fed. Small seeds, planted in His Word. — mustard.",
    "letterTitle": "The bears, the dates, and the double portion",
    "letterParas": [
-    "The Bethel episode (2 Kings 2:23–25) is one of the hardest texts in the Elisha cycle, and this page does not smooth it over. The Hebrew word rendered “small boys” can describe young men; “go up, baldhead” may mock Elijah's ascent as much as Elisha's appearance; and Bethel was a centre of the calf cult Jeroboam founded, so the confrontation may carry a covenant edge. None of that makes forty-two mauled youths easy, and readers have wrestled with it for centuries — as judgment on contempt for God's prophet, as a caution against mockery, or as a text to lament. It is presented here honestly, in sequence, between the healing of Jericho's water and the mercy at Shunem.",
+    "The Bethel episode (2 Kings 2:23–25) is one of the hardest texts in the Elisha cycle, and it is not smoothed over here. The Hebrew word rendered “small boys” can describe young men; “go up, baldhead” may mock Elijah's ascent as much as Elisha's appearance; and Bethel was a centre of the calf cult Jeroboam founded, so the confrontation may carry a covenant edge. None of that makes forty-two mauled youths easy, and readers have wrestled with it for centuries — as judgment on contempt for God's prophet, as a caution against mockery, or as a text to lament. It is presented here honestly, in sequence, between the healing of Jericho's water and the mercy at Shunem.",
     "Elisha's ministry spans the reigns of Joram, Jehu, Jehoahaz and Joash — roughly c. 850–800 BC, though exact regnal dates are approximate and debated in detail. The “double portion” he asks for is the firstborn's share of an inheritance (Deuteronomy 21:17): not twice Elijah's power, but the heir's portion of his spirit. The narrative then quietly counts: Elisha's recorded miracles are about double Elijah's."
    ],
    "places": {
@@ -9069,7 +9069,7 @@
      "leg": "dash",
      "badge": [
       "explicit",
-      "Explicit in Scripture · a difficult text, handled honestly"
+      "Explicit in Scripture · a difficult text"
      ],
      "why": "From Jericho Elisha goes up to Bethel — Jeroboam's shrine city, home of one of the golden calves, a centre of the northern kingdom's rival worship. On the road, youths come out of the city and jeer at him: “Go up, you baldhead! Go up, you baldhead!”",
      "what": "This is the hardest stop on Elisha's walk, and it will not be softened here. Elisha turns, looks at them, and curses them in the name of the LORD. Two she-bears come out of the woods and maul forty-two of the youths. Then Elisha goes on to Mount Carmel, and from there to Samaria, and the text says no more about it. Readers have wrestled with this passage ever since. The Hebrew word can mean young men rather than small children; “go up” likely mocks Elijah's ascent — go up like your master, and good riddance; Bethel's calf shrine makes the jeering a theological act, contempt for the LORD's prophet at the door of an idol's city. In the covenant world of Kings, mocking the prophet is mocking the God who sent him, and judgment falls as it fell on other contempt. None of that makes forty-two mauled young men an easy text, and this page does not pretend otherwise. It stands in the record between a healed spring and a restored child — a reminder that the same book which tells of mercy upon mercy also tells of judgment, and that Elisha, for all his kindness, is a prophet of a holy God in a kingdom hardening itself against Him. We note it, grieve its severity, and walk on, as the text does.",
@@ -9225,7 +9225,7 @@
    "whyLabel": "Why he was here",
    "finalStep": "Walk to Tahpanhes in Egypt →",
    "endTitle": "The word outlived the city.",
-   "endBody": "Jeremiah's last recorded sermons are preached in Egypt, to the remnant that dragged him there, still calling them back from the idolatry that destroyed Jerusalem (Jeremiah 44). Scripture does not record his death; later tradition, labelled as such, says he was stoned by his own people at Tahpanhes. What the book does record is the promise he carried through the ruins: “I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people… For I will forgive their iniquity, and I will remember their sin no more” (Jeremiah 31:33–34). The weeping prophet's word outlived the temple, the king and the city — and Christians hear it fulfilled at a table, in a cup called the new covenant. Small seeds, planted in His Word.",
+   "endBody": "Jeremiah's last recorded sermons are preached in Egypt, to the remnant that dragged him there, still calling them back from the idolatry that destroyed Jerusalem (Jeremiah 44). Scripture does not record his death; later tradition, marked as such, says he was stoned by his own people at Tahpanhes. What the book does record is the promise he carried through the ruins: “I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people… For I will forgive their iniquity, and I will remember their sin no more” (Jeremiah 31:33–34). The weeping prophet's word outlived the temple, the king and the city — and Christians hear it fulfilled at a table, in a cup called the new covenant. Small seeds, planted in His Word.",
    "endStats": [
     [
      "8",
@@ -9482,7 +9482,7 @@
       "Explicit in Scripture · death by tradition"
      ],
      "why": "The remnant arrives at Tahpanhes, in Egypt's eastern Delta — the very refuge Jeremiah warned would become their grave. There the word of the LORD comes to him again, and he takes large stones and buries them in the mortar of the brick pavement at the entrance to Pharaoh's house, in sight of the Judeans.",
-     "what": "“Behold, I will send and take Nebuchadnezzar the king of Babylon, my servant, and I will set his throne above these stones that I have buried” — Egypt itself will be invaded, and the refuge will not hold. Then comes Jeremiah's last recorded sermon, to all the Judeans in Egypt, rehearsing the whole history: you saw the disaster I brought on Jerusalem for your idolatry; you have provoked me again with offerings to other gods in Egypt; therefore sword and famine will consume you here, and only a few fugitives will return. The people's answer is the walk's bleakest moment, and they give it with their wives standing by: “As for the word that you have spoken to us in the name of the LORD, we will not listen to you. But we will do everything that we have vowed, make offerings to the queen of heaven… For then we had plenty of food, and prospered, and saw no disaster.” They blame their suffering not on idolatry but on stopping it. Jeremiah answers once more — the LORD could no longer bear your evil deeds; therefore your land became a desolation — and the book falls silent about him. Later tradition, labelled as tradition and not Scripture, says he was stoned to death by his own people at Tahpanhes. What is certain is the shape of the end: the prophet carried to the place he warned against, preaching to the end, unheeded to the end — and the new covenant promise he carried outliving every hearer who refused it.",
+     "what": "“Behold, I will send and take Nebuchadnezzar the king of Babylon, my servant, and I will set his throne above these stones that I have buried” — Egypt itself will be invaded, and the refuge will not hold. Then comes Jeremiah's last recorded sermon, to all the Judeans in Egypt, rehearsing the whole history: you saw the disaster I brought on Jerusalem for your idolatry; you have provoked me again with offerings to other gods in Egypt; therefore sword and famine will consume you here, and only a few fugitives will return. The people's answer is the walk's bleakest moment, and they give it with their wives standing by: “As for the word that you have spoken to us in the name of the LORD, we will not listen to you. But we will do everything that we have vowed, make offerings to the queen of heaven… For then we had plenty of food, and prospered, and saw no disaster.” They blame their suffering not on idolatry but on stopping it. Jeremiah answers once more — the LORD could no longer bear your evil deeds; therefore your land became a desolation — and the book falls silent about him. Later tradition, marked as tradition, not Scripture, says he was stoned to death by his own people at Tahpanhes. What is certain is the shape of the end: the prophet carried to the place he warned against, preaching to the end, unheeded to the end — and the new covenant promise he carried outliving every hearer who refused it.",
      "wrote": "He carried stones buried at Pharaoh's door, and a last sermon — and, inside the judgment, a covenant written on hearts.",
      "context": "Tahpanhes, in the eastern Delta, is identified with Tell Defenneh. Jeremiah's death is not recorded in Scripture; the stoning is later tradition. The road from Mizpah to Egypt is reconstructed, so the line is dashed.",
      "churches": 8,
@@ -9556,7 +9556,7 @@
    "letterTitle": "The chronology, and the places we cannot pin",
    "letterParas": [
     "Genesis gives Jacob precise ages — 130 when he stands before Pharaoh, 147 when he dies, twenty years with Laban — but no anchor in datable history, and scholars place the patriarchs anywhere across several centuries, or question how the narratives map onto history at all. The internal chronology also strains: Dinah's story, the ages of the sons, and the years at Shechem do not sit easily together, and readers have long noticed. This page labels the chronology debated and walks the story in the order Genesis tells it.",
-    "Some places are secure — Beersheba, Bethel, Shechem, Hebron, Haran. Others are not: Peniel, where Jacob wrestled, is placed by the Jabbok but its exact site is argued over, so its marker carries a question mark rather than a false pin. Rachel's tomb near Bethlehem is a traditional identification, honoured for centuries and labelled as tradition. The roads between are all reconstructed; Jacob left no itinerary, only altars."
+    "Some places are secure — Beersheba, Bethel, Shechem, Hebron, Haran. Others are not: Peniel, where Jacob wrestled, is placed by the Jabbok but its exact site is argued over, so its marker carries a question mark rather than a false pin. Rachel's tomb near Bethlehem is a traditional identification, honoured for centuries and marked as tradition. The roads between are all reconstructed; Jacob left no itinerary, only altars."
    ],
    "places": {
     "beersheba": {
@@ -9776,7 +9776,7 @@
      "why": "God says, “Arise, go up to Bethel and dwell there. Make an altar there to the God who appeared to you when you fled from your brother Esau.” Jacob orders his household to put away their foreign gods — Rachel's stolen idols among them — purify themselves, and change their garments.",
      "what": "The idols and earrings are buried under the oak near Shechem, and a terror from God falls on the surrounding cities so no one pursues them. At Bethel Jacob builds the altar and calls the place El-bethel; Deborah, Rebekah's nurse, dies and is buried under the oak of weeping — the last living link to the mother who sent him away. God appears again and renews everything without the bargaining: “Your name is Jacob; no longer shall your name be called Jacob, but Israel shall be your name… I am God Almighty: be fruitful and multiply… The land that I gave to Abraham and Isaac I will give to you.” Jacob sets up the pillar again, pours out a drink offering and oil. Then the road south turns to grief: Rachel, bearing her second son on the way to Ephrath, dies in hard labour, naming him Ben-oni, son of my sorrow, with her last breath; Jacob renames him Benjamin and sets a pillar over her grave. Almost at once comes another wound — Reuben lies with Bilhah, his father's concubine, and Jacob hears of it. The promise is renewed at Bethel; the family that carries it keeps breaking on the road home.",
      "wrote": "He carried buried idols behind him, a renewed name — and Rachel's pillar on the road to Bethlehem.",
-     "context": "Rachel's tomb “on the way to Ephrath (that is, Bethlehem)” is a traditional identification near Bethlehem, honoured for centuries and labelled traditional. Bethel's oak and pillar mark Jacob's return to the place of the ladder.",
+     "context": "Rachel's tomb “on the way to Ephrath (that is, Bethlehem)” is a traditional identification near Bethlehem, honoured for centuries and marked traditional. Bethel's oak and pillar mark Jacob's return to the place of the ladder.",
      "churches": 7,
      "hard": 10,
      "cost": "Deborah buried, Rachel dead in childbirth, Reuben's shame."

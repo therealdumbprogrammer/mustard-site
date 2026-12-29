@@ -41,14 +41,14 @@ import entries from '../../data/is-it-in-the-bible/entries.json';
           <span class="verdict-note" id="verdictNote" aria-live="polite"></span>
         </p>
         <h3>What Scripture actually says</h3>
-        <p id="closestText"></p>
+        <div id="closestText"></div>
         <ul class="ref-cards" id="refCards"></ul>
-        <p id="explanation"></p>
+        <div id="explanation"></div>
         <h3>Why we believe it</h3>
-        <p id="whyBelieve"></p>
+        <div id="whyBelieve"></div>
         <div id="originWrap" hidden>
           <h3>Where it came from</h3>
-          <p id="originText"></p>
+          <div id="originText"></div>
         </div>
         <div class="reveal-actions">
           <button type="button" class="btn-share" id="shareBtn">Share this seed</button>
@@ -174,21 +174,21 @@ import entries from '../../data/is-it-in-the-bible/entries.json';
     badge.textContent = current.verdict === 'false' ? 'Scripture says otherwise' : 'Not stated in Scripture';
     badge.classList.toggle('not-stated', current.verdict !== 'false');
     note.textContent = wasRight ? 'well guessed — now sit with the text.' : 'a familiar one — now sit with the text.';
-    $('closestText').textContent = current.closest_actual_text || '';
-    $('explanation').textContent = current.explanation;
-    $('whyBelieve').textContent = current.why_we_believe_it;
+    $('closestText').innerHTML = window.mustardExplain(current.closest_actual_text || '');
+    $('explanation').innerHTML = window.mustardExplain(current.explanation);
+    $('whyBelieve').innerHTML = window.mustardExplain(current.why_we_believe_it);
     const refs = $('refCards');
     refs.innerHTML = '';
     (current.scripture_refs || []).forEach((r) => {
       const li = document.createElement('li');
       const s = document.createElement('span'); s.className = 'ref'; s.textContent = r.reference;
-      const rel = document.createElement('span'); rel.className = 'rel'; rel.textContent = r.relevance;
+      const rel = document.createElement('span'); rel.className = 'rel'; rel.innerHTML = window.mustardExplain(r.relevance);
       li.append(s, rel); refs.append(li);
     });
     const ow = $('originWrap');
     if (current.origin && current.origin.text) {
       ow.hidden = false;
-      $('originText').textContent = current.origin.text + ' ';
+      $('originText').innerHTML = window.mustardExplain(current.origin.text);
       if (current.origin.source_url) {
         const a = document.createElement('a');
         a.href = current.origin.source_url; a.target = '_blank'; a.rel = 'noopener';

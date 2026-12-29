@@ -16,7 +16,7 @@ const nameList = nameData.names.map((n) => n.name).join(', ');
   </div>
   <p class="p-kicker">seed 05 · follow the name</p>
   <h1>one name,<br><em>many centuries.</em></h1>
-  <p class="p-lede">Choose a name or title and follow it stop by stop — given, claimed, confessed, changed — every verse opening right here, in its original language, with its meaning and how sure we are. Where scholars debate, the card says so.</p>
+  <p class="p-lede">Choose a name or title and follow it stop by stop — given, claimed, confessed, changed — with every verse opening as you go, in its original language, with its meaning and how sure that meaning is. Where scholars read it differently, you will see why.</p>
   <svg class="p-hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 110 C 240 40, 480 130, 760 84 C 1020 42, 1240 116, 1440 70 L1440 190 L0 190 Z" fill="rgba(251,246,233,.35)"/>
     <path d="M0 150 C 260 92, 520 168, 820 128 C 1080 94, 1280 156, 1440 124 L1440 190 L0 190 Z" fill="#fbf6e9"/>
@@ -25,8 +25,8 @@ const nameList = nameData.names.map((n) => n.name).join(', ');
 
 <main>
   <section class="p-card" id="nmPicker" aria-label="Choose a name">
-    <h2>Choose a name · thirty-nine open · catalogue complete</h2>
-    <p>All seven batches — the catalogue complete, thirty-nine names: <strong>YHWH — I AM</strong>, the covenant name revealed at the bush; <strong>Jesus / Yeshua</strong>, Joshua’s name given again with its meaning stated; <strong>Son of Man</strong>, Jesus’ own title, glory and suffering in one breath; <strong>Christ / Messiah</strong>, the Anointed One, confessed and crucified; <strong>Lamb of God</strong>, provided, Passover-marked, standing as though slain; <strong>Shepherd</strong>, confessed of the LORD and claimed by Jesus; <strong>Abraham &amp; Sarah</strong>, renamed before fulfilment; and <strong>El Roi</strong>, the name Hagar gave God. Batch three adds <strong>El Shaddai</strong>, <strong>Elohim</strong>, <strong>Ancient of Days</strong>, <strong>Father</strong>, and <strong>Rock</strong> — five names of God whose meanings, grammar and debates are handled in the open. Batch four adds the six compound names — <strong>YHWH-Jireh</strong> (the LORD will provide), <strong>YHWH-Rapha</strong> (your healer), <strong>YHWH-Nissi</strong> (my banner), <strong>YHWH-Shalom</strong> (is peace), <strong>YHWH-Tsidkenu</strong> (our righteousness) and <strong>YHWH-Shammah</strong> (is there) — altar, place and statement names later gathered into a list, badged as such, with misuse guards on provision and healing. Batch five turns to seven titles of Jesus — <strong>Son of God</strong>, <strong>Immanuel</strong> with its ʿalmāh/parthenos ambiguity in the open, <strong>Prince of Peace</strong>, <strong>Alpha &amp; Omega</strong>, <strong>the Word / Logos</strong>, the grouped <strong>“I am” sayings</strong> followed as one title, and <strong>the Holy One</strong>. Batch six adds five people — <strong>Jacob → Israel</strong>, <strong>Simon → Peter</strong> with his denial kept as a counter-stop, <strong>Saul / Paul</strong> and the rename that never happened, <strong>Isaac</strong> named out of laughter, and <strong>Moses</strong> named at the river. Batch seven completes the catalogue: <strong>Samuel</strong> asked of God, <strong>Solomon / Jedidiah</strong> beloved of the LORD, the paired <strong>exile names</strong> — Zaphenath-Paneah and Belteshazzar, empire renaming Joseph and Daniel — <strong>John the Baptist</strong> named against custom, <strong>Hosea’s children</strong> named as judgements and reversed, <strong>Maher-Shalal-Hash-Baz</strong> swift spoil beside Immanuel, <strong>Redeemer</strong> the kinsman who buys back, and the paired <strong>King / Judge</strong>, rejected, confessed, and seen at last as King of kings. Filter by kind or search by name, then tap a name to follow it below.</p>
+    <h2>Choose a name</h2>
+    <p>Filter by kind or search by name, then tap a name to follow it. Names of God, titles of Jesus, people renamed by God — each one gathers meaning as the centuries pass.</p>
     <div class="filter-row" id="nmFilters" role="group" aria-label="Filter names by kind">
       <div class="thread-search">
         <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
@@ -41,8 +41,8 @@ const nameList = nameData.names.map((n) => n.name).join(', ');
 
   <section class="p-card" id="nmStage" aria-label="Name journey">
     <h2 id="nmHead">Name 1 of 39 · YHWH — I AM · name of God</h2>
-    <p id="nmIntro"></p>
-    <p class="modern-line" id="nmLang"></p>
+    <div id="nmIntro"></div>
+    <div class="modern-line" id="nmLang"></div>
 
     <div class="scene" style="margin-top:20px">
       <svg viewBox="0 0 720 260" aria-hidden="true">
@@ -79,11 +79,11 @@ const nameList = nameData.names.map((n) => n.name).join(', ');
   <section class="p-card end" id="nmEnd" hidden aria-label="End of the name">
     <span class="badge confessed" id="nmEndBadge">The name, followed</span>
     <p class="big" id="nmEndBig"></p>
-    <p id="nmSummary"></p>
+    <div id="nmSummary"></div>
     <div class="trail" id="nmTrail" aria-label="Stops you followed"></div>
     <p class="share-line" id="nmShare"></p>
     <div class="end-actions">
-      <button type="button" class="primary" id="nmCopy">Copy the share line</button>
+      <button type="button" class="primary" id="nmCopy">Copy a line to share</button>
       <button type="button" id="nmRestart">Follow it again</button>
       <button type="button" id="nmChoose">Choose another name</button>
       <a href="/">Back home</a>
@@ -95,7 +95,9 @@ const nameList = nameData.names.map((n) => n.name).join(', ');
   <section class="p-card">
     <h2>How to follow a name</h2>
     <p class="p-verse">“You shall call his name Jesus, for he will save his people from their sins.” — Matthew 1:21</p>
-    <p>The name stays; the centuries gather around it. Tap a seed on the line, or walk it with Next and Previous. Every stop opens its verse here, with the name in its original language, what it means, and how confident that meaning is — a meaning the text itself states outranks a later dictionary. The badge on each card is a flat readout: it tells you how this stop holds the name, honestly, and forces no claim the text does not make.</p>
+    <p>The name stays; the centuries gather around it. Tap a seed on the line, or walk it with Next and Previous.</p>
+    <p>Every stop opens its verse, with the name in its original language, what it means, and how sure we can be of that meaning — a meaning the text itself states outranks a later dictionary.</p>
+    <p>The badge tells you how this stop holds the name:</p>
     <div class="legend" aria-label="Badge meanings">
       <span class="badge given">Name given</span>
       <span class="badge claimed">Title claimed</span>
@@ -104,7 +106,14 @@ const nameList = nameData.names.map((n) => n.name).join(', ');
       <span class="badge debated">Meaning debated</span>
       <span class="badge historical">Historical note</span>
     </div>
-    <p style="margin-top:14px"><strong>Name given</strong> — heaven or parents name someone, often with the meaning stated. <strong>Title claimed</strong> — God or Jesus claims it for himself. <strong>Title confessed</strong> — others confess it of him. <strong>Name changed</strong> — an old name is replaced, and the change is the story. <strong>Meaning debated</strong> — scholars dispute the root or the referent, and the card says so. <strong>Historical note</strong> — background, pronunciation or translation history, from outside the passage itself.</p>
+    <ul class="badge-list">
+      <li><strong>Name given</strong><span>Heaven or parents name someone, often with the meaning stated.</span></li>
+      <li><strong>Title claimed</strong><span>God or Jesus claims it for himself.</span></li>
+      <li><strong>Title confessed</strong><span>Others confess it of him.</span></li>
+      <li><strong>Name changed</strong><span>An old name is replaced, and the change is the story.</span></li>
+      <li><strong>Meaning debated</strong><span>Scholars dispute the root or the referent, and you will see the options.</span></li>
+      <li><strong>Historical note</strong><span>Background, pronunciation or translation history, from outside the passage itself.</span></li>
+    </ul>
   </section>
 </main>
 
@@ -301,7 +310,7 @@ import nameData from '../../data/follow-the-name/names.json';
       grid.appendChild(b);
     });
     $("nmPickerEmpty").hidden=n>0;
-    $("nmPickerStatus").textContent=n===NAMES.length?"Thirty-nine names open — all seven batches, the catalogue complete.":n+" of "+NAMES.length+" names shown.";
+    $("nmPickerStatus").textContent=n===NAMES.length?"Choose a name and follow it slowly.":n+" of "+NAMES.length+" names shown.";
   }
 
   function selectName(i,scroll){
@@ -311,8 +320,8 @@ import nameData from '../../data/follow-the-name/names.json';
   function renderStage(){
     var p=NAMES[cur];
     $("nmHead").textContent="Name "+(cur+1)+" of "+NAMES.length+" · "+p.name+" · "+p.kindLabel.toLowerCase();
-    $("nmIntro").textContent=p.intro;
-    $("nmLang").textContent=p.lang;
+    $("nmIntro").innerHTML=window.mustardExplain(p.intro);
+    $("nmLang").innerHTML=window.mustardExplain(p.lang);
     $("nmGlyph").textContent=p.glyph;
     $("nmGlyphSub").textContent=p.glyphSub;
     var eras=[];p.stops.forEach(function(s){if(eras.indexOf(s.era)===-1)eras.push(s.era)});
@@ -351,8 +360,8 @@ import nameData from '../../data/follow-the-name/names.json';
       '<p class="stop-title">'+esc(s.title)+'</p>'+
       '<div class="stop-meta"><span class="meta-chip">'+esc(s.era)+'</span><span class="meta-chip">'+esc(s.when)+'</span><span class="meta-chip">'+esc(s.who)+'</span><span class="meta-chip form-chip">'+esc(s.form)+'</span></div>'+
       '<blockquote>'+esc(s.verse)+'<footer>'+esc(s.ref)+'</footer></blockquote>'+
-      '<h4 class="why-h">Why this stop, for this name</h4><p class="why">'+esc(s.why)+'</p>'+
-      (s.note?'<div class="note"><b>Reading it honestly</b><p>'+esc(s.note)+'</p></div>':'')+
+      '<h4 class="why-h">Why this stop, for this name</h4><div class="why">'+window.mustardExplain(s.why)+'</div>'+
+      (s.note?'<div class="note"><b>Reading it honestly</b>'+window.mustardExplain(s.note)+'</div>':'')+
       '</div>';
     $("nmPrev").disabled=idx===0;
     $("nmNext").textContent=idx===n-1?"Finish the name →":"Next stop →";
@@ -366,7 +375,7 @@ import nameData from '../../data/follow-the-name/names.json';
   function showEnd(){
     var p=NAMES[cur];
     $("nmEndBig").innerHTML=p.endBig;
-    $("nmSummary").textContent=p.summary;
+    $("nmSummary").innerHTML=window.mustardExplain(p.summary);
     $("nmTrail").innerHTML=p.stops.map(function(s){return "<span>"+esc(s.short)+"</span>"}).join("");
     $("nmShare").textContent=p.share;
     $("nmCopyNote").textContent="";
