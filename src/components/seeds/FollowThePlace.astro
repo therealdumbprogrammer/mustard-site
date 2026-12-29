@@ -1,0 +1,394 @@
+---
+import placeData from '../../data/follow-the-place/places.json';
+const placeNames = placeData.places.map((p) => p.name).join(', ');
+---
+<!-- Seed 04 — Follow the place. Ported from the combined mustard.
+     prototype; data in src/data/follow-the-place/places.json
+     (35 places, 236 stops, catalogue complete). Stateless:
+     picker/filter/search and traversal live in the page. -->
+<div id="view-place">
+<header class="p-hero">
+  <div class="p-top">
+    <a class="p-mark" href="/"><i aria-hidden="true"></i>mustard.</a>
+    <nav class="p-links" aria-label="Place navigation">
+      <a href="/">home</a><a href="/seeds/follow-the-promise/">seed 03</a><a href="/simulators/">simulators</a>
+    </nav>
+  </div>
+  <p class="p-kicker">seed 04 · follow the place</p>
+  <h1>one place,<br><em>many centuries.</em></h1>
+  <p class="p-lede">Choose a place and stand there while the eras change around it — altar, temple, ruin, return — every verse opening right here. Where Scripture states it is the same ground, the card says so. Where it is tradition, nearby, or only an echo, it says that too.</p>
+  <svg class="p-hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110 C 240 40, 480 130, 760 84 C 1020 42, 1240 116, 1440 70 L1440 190 L0 190 Z" fill="rgba(251,246,233,.35)"/>
+    <path d="M0 150 C 260 92, 520 168, 820 128 C 1080 94, 1280 156, 1440 124 L1440 190 L0 190 Z" fill="#fbf6e9"/>
+  </svg>
+</header>
+
+<main>
+  <section class="p-card" id="plPicker" aria-label="Choose a place">
+    <h2>Choose a place · thirty-five open · catalogue complete</h2>
+    <p>All seven batches — the catalogue complete: a mountain city, a ladder town, a little town of bread, a river, a cave and crown, paired cities, a thematic garden, an imperial city — then mountains and waters: Sinai/Horeb, the Sea of Galilee, Carmel, the Mount of Olives and Nebo — then ancient cities and the desert: Beersheba, Jericho, Shiloh, Dan, Jezreel and the Wilderness — then Jesus and church cities: Nazareth, Capernaum, Caesarea, Antioch, Ephesus and Rome — then the nations and the edges: Damascus, Gaza, Tyre/Sidon, Nineveh, Megiddo and Sodom/Dead Sea — and finally origins and the remaining church cities: Ur/Haran, Egypt/Nile, Corinth and Philippi. Filter by kind or search by name, then tap a place to stand there below.</p>
+    <div class="filter-row" id="plFilters" role="group" aria-label="Filter places by kind">
+      <div class="thread-search">
+        <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
+        <input id="plSearch" type="search" placeholder="Search — Bethlehem…" aria-label="Search places by name" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="search-clear" id="plSearchClear" aria-label="Clear search" hidden>×</button>
+      </div>
+    </div>
+    <p class="picker-status" id="plPickerStatus" aria-live="polite"></p>
+    <div class="place-grid" id="plGrid"></div>
+    <p class="picker-empty" id="plPickerEmpty" hidden>No place by that name yet.<button type="button" id="plPickerEmptyClear">Clear search</button></p>
+  </section>
+
+  <section class="p-card" id="plStage" aria-label="Place journey">
+    <h2 id="plHead">Place 1 of 35 · Moriah / Jerusalem · mountain city</h2>
+    <p id="plIntro"></p>
+    <p class="modern-line" id="plModern"></p>
+
+    <div class="scene" style="margin-top:20px">
+      <svg viewBox="0 0 720 260" aria-hidden="true">
+        <circle cx="628" cy="48" r="20" fill="#f2c14e" opacity=".9"/>
+        <circle cx="628" cy="48" r="38" fill="#f2c14e" opacity=".18"/>
+        <path d="M0 214 C 160 178, 320 226, 480 196 C 580 178, 660 196, 720 184 L720 260 L0 260 Z" fill="#3c4f35"/>
+        <path d="M0 238 C 200 210, 420 248, 720 222 L720 260 L0 260 Z" fill="#2c3d28"/>
+        <g id="plLayers"></g>
+        <g id="plPin">
+          <path d="M360 96 C 340 96, 328 110, 328 126 C 328 146, 360 176, 360 176 C 360 176, 392 146, 392 126 C 392 110, 380 96, 360 96 Z" fill="#fbf6e9"/>
+          <circle cx="360" cy="126" r="13" fill="#96503d"/>
+          <circle cx="360" cy="126" r="5" fill="#e8b94e"/>
+          <ellipse cx="360" cy="182" rx="26" ry="6" fill="#141f16" opacity=".4"/>
+        </g>
+      </svg>
+      <div class="cap" id="plCap"></div>
+    </div>
+
+    <div class="eras" id="plEras" aria-label="Eras at this place"></div>
+    <div class="line-wrap" id="plLine">
+      <div class="bands" id="plBands" aria-hidden="true"></div>
+      <div class="track" aria-hidden="true"></div>
+      <div class="fill" id="plFill" aria-hidden="true"></div>
+    </div>
+    <p class="scale-note">The line is a journey, not a ruler — eras are schematic, not to scale. Dates are approximate and debated; standing in one place while time passes is the point.</p>
+
+    <div class="progress"><span id="plProg">Stop 1 of 10</span><span id="plEraNow"></span></div>
+    <div class="bar" aria-hidden="true"><i id="plBar"></i></div>
+
+    <div id="plStop" aria-live="polite"></div>
+
+    <div class="nav">
+      <button type="button" id="plPrev">← Previous</button>
+      <button type="button" class="next" id="plNext">Next era →</button>
+    </div>
+  </section>
+
+  <section class="p-card end" id="plEnd" hidden aria-label="End of the place">
+    <span class="badge thematic" id="plEndBadge">The ground remembers</span>
+    <p class="big" id="plEndBig"></p>
+    <p id="plSummary"></p>
+    <div class="trail" id="plTrail" aria-label="Stops you stood through"></div>
+    <p class="share-line" id="plShare"></p>
+    <div class="end-actions">
+      <button type="button" class="primary" id="plCopy">Copy the share line</button>
+      <button type="button" id="plRestart">Stand here again</button>
+      <button type="button" id="plChoose">Choose another place</button>
+      <a href="/">Back home</a>
+      <a href="/seeds/follow-the-promise/">Seed 03 · promise</a>
+    </div>
+    <p id="plCopyNote" style="margin-top:14px;font-size:14.5px" aria-live="polite"></p>
+  </section>
+
+  <section class="p-card">
+    <h2>How to follow a place</h2>
+    <p class="p-verse">“Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah…” — 2 Chronicles 3:1</p>
+    <p>The pin never moves; the centuries do. Tap a seed on the line, or walk it with Next and Previous. Every stop opens its verse here, with who was there, roughly when, and why this moment matters on this ground. The badge on each card is a flat readout — it tells you how firmly this stop is tied to the place itself, honestly, and forces no claim the text does not make.</p>
+    <div class="legend" aria-label="Badge meanings">
+      <span class="badge same">Same place stated</span>
+      <span class="badge traditional">Traditional identification</span>
+      <span class="badge nearby">Nearby</span>
+      <span class="badge thematic">Thematic echo</span>
+      <span class="badge historical">Historical note</span>
+    </div>
+    <p style="margin-top:14px"><strong>Same place stated</strong> — Scripture itself names this ground for this event. <strong>Traditional identification</strong> — the site is identified by later tradition, not pinned by the text. <strong>Nearby</strong> — close, in the same city or valley, but not shown to be the exact spot. <strong>Thematic echo</strong> — the place returns as image and promise, not geography. <strong>Historical note</strong> — what happened here after the biblical account, from history.</p>
+  </section>
+</main>
+
+<footer class="p-foot">
+  <p><span class="serif">“On the mount of the LORD it shall be provided.”</span><br>Genesis 22:14 · mustard. — small seeds, planted in His Word, grown for His glory.</p>
+</footer>
+<noscript><p class="p-noscript">Thirty-five places through Scripture: {placeNames}. This seed needs JavaScript to stand in a place era by era — please enable it to follow the place.</p></noscript>
+</div>
+<style is:global>
+/* ---------- seed view: Follow the place ---------- */
+  #view-place{--p-cream:#fbf6e9;--p-cream2:#f4ecd7;--p-card:#fffdf4;--p-ink:#2e4230;--p-soft:#5a6d5b;--p-green:#7a9b76;--p-deep:#2f4531;--p-mustard:#d9a441;--p-line:rgba(47,69,49,.16);--p-night1:#2a3a2e;--p-night2:#5a6b45;--p-flat:#efe8d2;--p-choice:#fff;--p-choice-line:rgba(47,69,49,.5);background:var(--p-cream);color:var(--p-ink);min-height:100svh}
+  @media(prefers-color-scheme:dark){#view-place{--p-cream:#16211a;--p-cream2:#223626;--p-card:#223328;--p-ink:#f0e9d4;--p-soft:#b9c4ae;--p-green:#8fb487;--p-deep:#dfe8cf;--p-line:rgba(240,233,212,.18);--p-flat:#2b3d2e;--p-choice:#33493a;--p-choice-line:rgba(240,233,212,.55)}}
+    #view-place .p-hero{position:relative;overflow:hidden;text-align:center;padding:14px 20px 84px;background:linear-gradient(180deg,var(--p-night1),var(--p-night2) 62%,var(--p-cream));color:#f4ecd7}
+  #view-place .p-hero .stars{position:absolute;inset:0;pointer-events:none}
+  #view-place .p-hero .stars i{position:absolute;border-radius:50%;background:#f7ecc8;opacity:.85}
+  #view-place .p-top{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:14px;max-width:960px;margin:0 auto}
+  #view-place .p-mark{font-size:21px;font-weight:600;letter-spacing:-.02em;display:inline-flex;gap:8px;align-items:center;color:#f4ecd7;text-decoration:none;padding:10px 2px;min-height:44px}
+  #view-place .p-mark i{width:9px;height:9px;border-radius:50% 50% 50% 4px;background:var(--p-mustard);transform:rotate(45deg)}
+  #view-place .p-links{display:flex;gap:4px;font-size:14.5px;white-space:nowrap}
+  #view-place .p-links a{color:rgba(244,236,215,.85);text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+  #view-place .p-links a:hover{text-decoration:underline;text-underline-offset:4px}
+  #view-place a:focus-visible,#view-place button:focus-visible{outline:3px solid var(--p-mustard);outline-offset:2px}
+  #view-place .p-kicker{position:relative;z-index:2;margin:18px 0 0;font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#e8b94e}
+  #view-place h1{position:relative;z-index:2;font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(34px,7vw,56px);line-height:1.06;margin:14px auto;color:#fbf6e9}
+  #view-place h1 em{font-style:italic}
+  #view-place .p-lede{position:relative;z-index:2;max-width:560px;margin:0 auto;color:rgba(244,236,215,.88);font-size:17px;line-height:1.65;font-weight:300}
+  #view-place .p-hills{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:96px;display:block}
+  #view-place main{max-width:780px;margin:-44px auto 0;padding:0 18px 70px;position:relative;z-index:2;background:transparent}
+  #view-place section{padding:0}
+  #view-place .p-card{background:var(--p-card);border:1px solid var(--p-line);border-radius:28px;padding:clamp(22px,5vw,34px);box-shadow:0 18px 44px rgba(47,69,49,.10);margin-bottom:26px}
+  #view-place .p-card h2{margin:0 0 8px;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--p-green)}
+  #view-place .p-card p{color:var(--p-soft);line-height:1.7;font-weight:300;font-size:16.5px;margin:0}
+  #view-place .p-card p+p{margin-top:10px}
+  #view-place .p-verse{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:19px!important;color:var(--p-ink)!important}
+  /* badges: flat readouts, never buttons */
+  #view-place .badge{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--p-flat);color:var(--p-soft);border:1px solid var(--p-line);box-shadow:none}
+  #view-place .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--p-green)}
+  #view-place .badge.same::before{background:#3e7a44}
+  #view-place .badge.traditional::before{background:#b07d4f}
+  #view-place .badge.nearby::before{background:#d9a441}
+  #view-place .badge.thematic::before{background:#6d7fa8}
+  #view-place .badge.historical::before{background:#8a7a5c}
+  /* filter + thread picker: raised choices */
+  #view-place .filter-row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+  #view-place .filter-btn{cursor:pointer;border-radius:999px;padding:11px 18px;min-height:48px;font-size:15px;font-weight:600;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 10px 20px rgba(47,69,49,.10);transition:transform .15s,box-shadow .15s,background .15s}
+  #view-place .filter-btn:hover{transform:translateY(-2px)}
+  #view-place .filter-btn[aria-pressed="true"]{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-place .filter-btn[aria-pressed="true"]{background:var(--p-mustard);color:#223626}}
+  #view-place .picker-status{font-size:14px!important;margin-top:10px!important}
+  #view-place .thread-search{position:relative;flex:1 1 220px;max-width:340px;margin-left:auto}
+  #view-place .thread-search .search-icon{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--p-soft);display:flex;pointer-events:none}
+  #view-place .thread-search input{width:100%;min-height:50px;border:2px solid var(--p-choice-line);border-radius:999px;background:var(--p-choice);color:var(--p-ink);padding:10px 44px 10px 42px;font:inherit;font-size:15.5px;box-sizing:border-box}
+  #view-place .thread-search input::placeholder{color:var(--p-soft)}
+  #view-place .thread-search input:focus{outline:3px solid var(--p-mustard);outline-offset:1px;border-color:var(--p-mustard)}
+  #view-place .thread-search input::-webkit-search-cancel-button{display:none}
+  #view-place .search-clear{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:var(--p-flat);color:var(--p-ink);font-size:19px;line-height:1;cursor:pointer}
+  #view-place .search-clear[hidden]{display:none}
+  #view-place .picker-empty{margin-top:16px!important;text-align:center}
+  #view-place .picker-empty button{margin-left:10px;cursor:pointer;border-radius:999px;padding:9px 16px;min-height:44px;font-size:14.5px;font-weight:600;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink)}
+  @media(max-width:560px){#view-place .thread-search{flex:1 1 100%;max-width:none;margin-left:0}}
+  #view-place .thread-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  @media(max-width:560px){#view-place .thread-grid{grid-template-columns:1fr 1fr;gap:10px}}
+  #view-place .thread-card{cursor:pointer;text-align:left;border-radius:20px;padding:16px 18px;min-height:104px;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 12px 24px rgba(47,69,49,.10);transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column;gap:3px}
+  #view-place .thread-card:hover{transform:translateY(-2px);box-shadow:0 5px 0 rgba(47,69,49,.28),0 16px 30px rgba(47,69,49,.14)}
+  #view-place .thread-card[aria-pressed="true"]{border-color:#a87614;background:var(--p-cream2);box-shadow:inset 0 0 0 1.5px #a87614,0 3px 0 rgba(47,69,49,.28)}
+  #view-place .thread-card .t-cat{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--p-green)}
+  #view-place .thread-card[aria-pressed="true"] .t-cat{color:#a87614}
+  #view-place .thread-card .t-name{font-family:"Newsreader",Georgia,serif;font-size:21px;font-weight:500;line-height:1.15}
+  #view-place .thread-card .t-desc{color:var(--p-soft);font-size:13.5px;font-weight:300;line-height:1.45}
+  #view-place .thread-card .t-meta{margin-top:auto;padding-top:8px;font-size:12.5px;font-weight:600;color:var(--p-soft)}
+  @media(max-width:560px){#view-place .thread-card{padding:13px 14px;min-height:118px}#view-place .thread-card .t-name{font-size:18px}#view-place .thread-card .t-desc{font-size:12.5px}}
+  #view-place .scene .m-el{transition:opacity .9s ease}
+  #view-place .node.alt span{top:54px}
+  #view-place .line-wrap{height:82px}
+  @media(max-width:560px){#view-place .p-hero{padding-bottom:88px}#view-place .p-kicker{margin-top:20px}#view-place h1{font-size:38px}}
+  #view-place .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  /* thread picker */
+  #view-place .thread-row{display:flex;align-items:center;gap:14px;padding:15px 4px;border-top:1px solid var(--p-line)}
+  #view-place .thread-row .t-name{font-family:"Newsreader",Georgia,serif;font-size:20px;font-weight:500}
+  #view-place .thread-row .t-desc{color:var(--p-soft);font-size:14.5px;font-weight:300;line-height:1.5;margin-top:2px}
+  #view-place .thread-row .t-tag{margin-left:auto;flex:none;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--p-flat);color:var(--p-soft);border:1px solid var(--p-line)}
+  #view-place .thread-row.live .t-tag{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-place .thread-row.live .t-tag{background:var(--p-mustard);color:#223626}}
+  /* scene */
+  #view-place .scene{position:relative;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#101d33,#1f3a34 78%);min-height:230px;margin-bottom:8px}
+  #view-place .scene svg{display:block;width:100%;height:auto}
+  #view-place .scene .cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;color:rgba(244,236,215,.92);font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:16.5px;padding:0 18px}
+  #view-place .scene .star{transition:opacity .9s ease}
+  /* era bands + journey line */
+  #view-place .eras{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 4px}
+  #view-place .era{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--p-flat);color:var(--p-soft);border:1px solid var(--p-line);box-shadow:none;transition:background .3s,color .3s}
+  #view-place .era.now{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-place .era.now{background:var(--p-mustard);color:#223626}}
+  #view-place .line-wrap{position:relative;margin:30px 6px 6px;height:64px}
+  #view-place .bands{position:absolute;left:0;right:0;top:14px;height:14px;border-radius:99px;overflow:hidden;display:flex;opacity:.5}
+  #view-place .bands i{display:block;height:100%}
+  #view-place .track{position:absolute;left:0;right:0;top:20px;height:3px;border-radius:99px;background:var(--p-line)}
+  #view-place .fill{position:absolute;left:0;top:20px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--p-green),var(--p-mustard));transition:width .7s ease}
+  #view-place .node{position:absolute;top:21px;transform:translate(-50%,-50%);width:44px;height:44px;border:0;background:transparent;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
+  #view-place .node i{display:block;width:17px;height:17px;margin:auto;border-radius:50% 50% 50% 4px;transform:rotate(45deg);background:var(--p-card);border:2.5px solid var(--p-green);transition:background .3s,transform .3s}
+  #view-place .node.done i{background:var(--p-mustard);border-color:#a87614}
+  #view-place .node.now i{background:var(--p-mustard);border-color:#a87614;transform:rotate(45deg) scale(1.35);box-shadow:0 0 0 6px rgba(217,164,65,.28)}
+  #view-place .node span{position:absolute;left:50%;top:40px;transform:translateX(-50%);font-size:11px;font-weight:600;color:var(--p-soft);white-space:nowrap}
+  #view-place .node.now span{color:var(--p-ink)}
+  #view-place .scale-note{font-size:13px;color:var(--p-soft);font-weight:300;text-align:center;margin:2px 0 0}
+  /* stop card */
+  #view-place .progress{display:flex;justify-content:space-between;gap:12px;color:var(--p-soft);font-size:14px;margin:22px 2px 10px}
+  #view-place .bar{height:6px;border-radius:99px;background:var(--p-cream2);overflow:hidden;margin-bottom:20px}
+  #view-place .bar i{display:block;height:100%;width:11%;background:linear-gradient(90deg,var(--p-green),var(--p-mustard));border-radius:99px;transition:width .6s ease}
+  #view-place .stop-head{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  #view-place .stop-ref{font-family:"Newsreader",Georgia,serif;font-size:clamp(28px,6vw,38px);font-weight:500;line-height:1.1;margin:0}
+  #view-place .stop-title{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:20px;color:var(--p-soft);margin:6px 0 0}
+  #view-place .stop-meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  #view-place .meta-chip{font-size:13.5px;font-weight:500;color:var(--p-soft);background:var(--p-flat);border:1px solid var(--p-line);border-radius:999px;padding:6px 13px;box-shadow:none}
+  #view-place blockquote{margin:22px 0 0;padding:20px 22px;border-radius:18px;background:var(--p-cream);border:1px dashed var(--p-line);font-family:"Newsreader",Georgia,serif;font-size:clamp(19px,4.6vw,23px);line-height:1.5;font-style:italic}
+  #view-place blockquote footer{margin-top:10px;background:none;padding:0;text-align:left;font-family:"Outfit",system-ui,sans-serif;font-style:normal;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--p-green)}
+  #view-place .why-h{margin:24px 0 6px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--p-green)}
+  #view-place .why{color:var(--p-ink)!important}
+  #view-place .note{margin-top:20px;border-radius:16px;background:var(--p-flat);border:1px solid var(--p-line);padding:16px 18px;box-shadow:none}
+  #view-place .note b{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--p-soft);margin-bottom:6px}
+  #view-place .note p{font-size:15.5px}
+  #view-place .stop-anim{animation:seedRise .5s ease}
+  /* nav buttons: raised choices */
+  #view-place .nav{display:flex;gap:10px;margin-top:28px}
+  #view-place .nav button{cursor:pointer;border-radius:999px;padding:16px 22px;font-size:16.5px;font-weight:600;min-height:56px;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 12px 24px rgba(47,69,49,.12);transition:transform .15s,box-shadow .15s}
+  #view-place .nav button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 5px 0 rgba(47,69,49,.28),0 16px 30px rgba(47,69,49,.16)}
+  #view-place .nav button:active:not(:disabled){transform:translateY(1px);box-shadow:0 1px 0 rgba(47,69,49,.28)}
+  #view-place .nav button:disabled{opacity:.45;cursor:default;box-shadow:none}
+  #view-place .nav .next{flex:1;background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-place .nav .next{background:var(--p-mustard);color:#223626}}
+  /* ending */
+  #view-place .end{text-align:center}
+  #view-place .end .big{font-family:"Newsreader",Georgia,serif;font-size:clamp(27px,6vw,34px);line-height:1.3;margin:12px 0;color:var(--p-ink)}
+  #view-place .trail{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:20px 0}
+  #view-place .trail span{font-size:13px;font-weight:600;background:var(--p-flat);border:1px solid var(--p-line);border-radius:999px;padding:6px 12px;box-shadow:none}
+  #view-place .share-line{border:1px dashed var(--p-line);border-radius:16px;padding:18px;background:var(--p-cream);font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:17.5px;line-height:1.6;color:var(--p-ink)!important;text-align:left}
+  #view-place .end-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;justify-content:center}
+  #view-place .end-actions button,#view-place .end-actions a{cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;min-height:54px;border-radius:999px;padding:15px 22px;font-size:15.5px;font-weight:600;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 12px 24px rgba(47,69,49,.12)}
+  #view-place .end-actions .primary{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-place .end-actions .primary{background:var(--p-mustard);color:#223626}}
+  #view-place footer.p-foot{background:transparent;text-align:center;color:var(--p-soft);font-size:14px;line-height:1.7;padding:6px 20px 48px;font-weight:300}
+  #view-place footer.p-foot .serif{font-style:italic;font-size:16px;color:var(--p-ink)}
+  #view-place [hidden]{display:none!important}
+  @media(max-width:560px){#view-place .node span{font-size:10px}#view-place .p-links{font-size:13.5px}#view-place .p-links a:nth-child(2),#view-place .p-links a:nth-child(3){display:none}}
+  @media(prefers-reduced-motion:reduce){#view-place .stop-anim{animation:none}#view-place .fill,#view-place .bar i,#view-place .scene .star{transition:none}}
+
+  /* place scene: one pin, eras change around it */
+  #view-place .scene{background:linear-gradient(180deg,#33473a,#5a6b45 78%)}
+  #view-place .scene .layer{transition:opacity .9s ease}
+  #view-place .modern-line{font-size:14.5px!important;margin-top:8px!important}
+  #view-place .place-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  @media(max-width:560px){#view-place .place-grid{grid-template-columns:1fr 1fr;gap:10px}#view-place .p-hero{padding-bottom:72px}#view-place .p-lede{font-size:15.5px;line-height:1.55}}
+  #view-place .p-noscript{max-width:780px;margin:0 auto;padding:24px 18px 60px;line-height:1.7}
+</style>
+<script>
+import placeData from '../../data/follow-the-place/places.json';
+  var BADGES=placeData.badges;
+  var ERACOLORS=placeData.eraColors;
+  var PLACES=placeData.places;
+  var $=function(id){return document.getElementById(id)};
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+  var filters=[["all","All places"],["mountain","Mountains"],["city","Cities & towns"],["river","River"],["water","Sea"],["garden","Garden · wilderness · thematic"]];
+  var curFilter="all",query="",cur=0,idx=0;
+
+  var fRow=$("plFilters");
+  filters.forEach(function(f){
+    var b=document.createElement("button");b.type="button";b.className="filter-btn";
+    b.textContent=f[1];b.setAttribute("aria-pressed",f[0]==="all"?"true":"false");
+    b.addEventListener("click",function(){curFilter=f[0];
+      fRow.querySelectorAll(".filter-btn").forEach(function(x){x.setAttribute("aria-pressed","false")});
+      b.setAttribute("aria-pressed","true");renderPicker();});
+    fRow.insertBefore(b,$("plSearch").closest(".thread-search"));
+  });
+  var search=$("plSearch"),clear=$("plSearchClear");
+  search.addEventListener("input",function(){query=search.value.trim().toLowerCase();clear.hidden=!query;renderPicker();});
+  function clearSearch(){search.value="";query="";clear.hidden=true;renderPicker();search.focus();}
+  clear.addEventListener("click",clearSearch);
+  $("plPickerEmptyClear").addEventListener("click",clearSearch);
+
+  function visible(p){
+    if(curFilter!=="all"&&p.kind!==curFilter)return false;
+    if(query&&(p.name+" "+p.desc+" "+p.kindLabel).toLowerCase().indexOf(query)===-1)return false;
+    return true;
+  }
+  function renderPicker(){
+    var grid=$("plGrid");grid.innerHTML="";var n=0;
+    PLACES.forEach(function(p,i){
+      if(!visible(p))return;n++;
+      var b=document.createElement("button");b.type="button";b.className="thread-card";
+      b.setAttribute("aria-pressed",i===cur?"true":"false");
+      b.innerHTML='<span class="t-cat">'+esc(p.kindLabel)+'</span><span class="t-name">'+esc(p.name)+'</span><span class="t-desc">'+esc(p.desc)+'</span><span class="t-meta">'+p.stops.length+' stops · '+esc(p.stops[0].short)+' → '+esc(p.stops[p.stops.length-1].short)+'</span>';
+      b.addEventListener("click",function(){selectPlace(i,true);});
+      grid.appendChild(b);
+    });
+    $("plPickerEmpty").hidden=n>0;
+    $("plPickerStatus").textContent=n===PLACES.length?"Thirty-five places open — all seven batches, the catalogue complete.":n+" of "+PLACES.length+" places shown.";
+  }
+
+  function selectPlace(i,scroll){
+    cur=i;idx=0;$("plEnd").hidden=true;renderPicker();renderStage();
+    if(scroll)$("plStage").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  function renderStage(){
+    var p=PLACES[cur];
+    $("plHead").textContent="Place "+(cur+1)+" of "+PLACES.length+" · "+p.name+" · "+p.kindLabel.toLowerCase();
+    $("plIntro").textContent=p.intro;
+    $("plModern").textContent=p.modern;
+    /* eras */
+    var eras=[];p.stops.forEach(function(s){if(eras.indexOf(s.era)===-1)eras.push(s.era)});
+    $("plEras").innerHTML=eras.map(function(e){return '<span class="era" data-era="'+esc(e)+'">'+esc(e)+'</span>'}).join("");
+    /* bands */
+    $("plBands").innerHTML=p.stops.map(function(s,i){
+      return '<i style="flex:1;background:'+ERACOLORS[eras.indexOf(s.era)%ERACOLORS.length]+'"></i>'}).join("");
+    /* nodes */
+    var line=$("plLine");line.querySelectorAll(".node").forEach(function(n){n.remove()});
+    p.stops.forEach(function(s,i){
+      var b=document.createElement("button");b.type="button";b.className="node"+(i%2?" alt":"");
+      b.style.left=(p.stops.length===1?50:(4+i*(92/(p.stops.length-1))))+"%";
+      b.setAttribute("aria-label","Stop "+(i+1)+": "+s.ref+" — "+s.title);
+      b.innerHTML="<i></i><span>"+esc(s.short)+"</span>";
+      b.addEventListener("click",function(){idx=i;renderStop();});
+      line.appendChild(b);
+    });
+    renderStop();
+  }
+  function renderStop(){
+    var p=PLACES[cur],s=p.stops[idx],n=p.stops.length;
+    $("plProg").textContent="Stop "+(idx+1)+" of "+n;
+    $("plEraNow").textContent=s.era+" · "+s.when;
+    $("plBar").style.width=((idx+1)/n*100)+"%";
+    $("plFill").style.width=(n===1?100:(4+idx*(92/(n-1))))+"%";
+    $("plCap").textContent=s.cap;
+    document.querySelectorAll("#plEras .era").forEach(function(e){
+      e.classList.toggle("now",e.getAttribute("data-era")===s.era);});
+    document.querySelectorAll("#plLine .node").forEach(function(node,i){
+      node.classList.toggle("done",i<idx);node.classList.toggle("now",i===idx);
+      if(i===idx)node.setAttribute("aria-current","true");else node.removeAttribute("aria-current");});
+    /* scene layers: past faint, present full */
+    $("plLayers").innerHTML=p.stops.map(function(x,i){
+      var op=i===idx?1:(i<idx?0.22:0);
+      return '<g class="layer" opacity="'+op+'">'+x.art+'</g>';}).join("");
+    $("plStop").innerHTML=
+      '<div class="stop-anim"><div class="stop-head"><h3 class="stop-ref">'+esc(s.ref)+'</h3>'+
+      '<span class="badge '+s.badge+'">'+esc(BADGES[s.badge])+'</span></div>'+
+      '<p class="stop-title">'+esc(s.title)+'</p>'+
+      '<div class="stop-meta"><span class="meta-chip">'+esc(s.era)+'</span><span class="meta-chip">'+esc(s.when)+'</span><span class="meta-chip">'+esc(s.who)+'</span><span class="meta-chip">'+esc(p.name)+'</span></div>'+
+      '<blockquote>'+esc(s.verse)+'<footer>'+esc(s.ref)+'</footer></blockquote>'+
+      '<h4 class="why-h">Why this stop, on this ground</h4><p class="why">'+esc(s.why)+'</p>'+
+      (s.note?'<div class="note"><b>Reading it honestly</b><p>'+esc(s.note)+'</p></div>':'')+
+      '</div>';
+    $("plPrev").disabled=idx===0;
+    $("plNext").textContent=idx===n-1?"Finish the place →":"Next era →";
+  }
+  $("plPrev").addEventListener("click",function(){if(idx>0){idx--;renderStop();}});
+  $("plNext").addEventListener("click",function(){
+    var p=PLACES[cur];
+    if(idx<p.stops.length-1){idx++;renderStop();}
+    else{showEnd();}
+  });
+  function showEnd(){
+    var p=PLACES[cur];
+    $("plEndBig").innerHTML=p.endBig;
+    $("plSummary").textContent=p.summary;
+    $("plTrail").innerHTML=p.stops.map(function(s){return "<span>"+esc(s.short)+"</span>"}).join("");
+    $("plShare").textContent=p.share;
+    $("plCopyNote").textContent="";
+    var end=$("plEnd");end.hidden=false;
+    end.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  $("plCopy").addEventListener("click",function(){
+    var text=PLACES[cur].share,note=$("plCopyNote");
+    function done(){note.textContent="Copied — pass it on.";}
+    function copy(){
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(done);}
+      else{var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(_){}ta.remove();done();}
+    }
+    if(navigator.share){navigator.share({text:text}).catch(function(err){if(!err||err.name!=="AbortError")copy();});}
+    else copy();
+  });
+  $("plRestart").addEventListener("click",function(){idx=0;$("plEnd").hidden=true;renderStop();$("plStage").scrollIntoView({behavior:"smooth",block:"start"});});
+  $("plChoose").addEventListener("click",function(){$("plPicker").scrollIntoView({behavior:"smooth",block:"start"});});
+
+  renderPicker();renderStage();
+</script>

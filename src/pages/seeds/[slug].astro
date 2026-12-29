@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import IsItInTheBible from '../../components/seeds/IsItInTheBible.astro';
 import WalkWithThem from '../../components/seeds/WalkWithThem.astro';
 import FollowThePromise from '../../components/seeds/FollowThePromise.astro';
+import FollowThePlace from '../../components/seeds/FollowThePlace.astro';
 import { getCollection, render } from 'astro:content';
 
 // Only live seeds get a page. Growing placeholders are listed as
@@ -22,9 +23,15 @@ const isBibleSeed = seed.id === 'is-it-in-the-bible';
 const isWalkSeed = seed.id === 'walk-with-them';
 // Seed 03 likewise carries its own hero/picker/line layout.
 const isPromiseSeed = seed.id === 'follow-the-promise';
+// Seed 04 likewise carries its own hero/picker/line layout.
+const isPlaceSeed = seed.id === 'follow-the-place';
 ---
 <BaseLayout title={`${seed.data.title} — mustard.`} description={seed.data.shareDescription}>
-  {isPromiseSeed ? (
+  {isPlaceSeed ? (
+    <main class="place-main">
+      <FollowThePlace />
+    </main>
+  ) : isPromiseSeed ? (
     <main class="promise-main">
       <FollowThePromise />
     </main>
@@ -67,6 +74,7 @@ const isPromiseSeed = seed.id === 'follow-the-promise';
   .seed-nav a:hover{text-decoration:underline}
   .walk-main{padding-top:clamp(96px,14vh,132px)}
   .promise-main{padding-top:clamp(72px,10vh,96px)}
+  .place-main{padding-top:clamp(72px,10vh,96px)}
   .walk-main .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
   .walk-main .seed-nav{margin-bottom:8px}
 </style>

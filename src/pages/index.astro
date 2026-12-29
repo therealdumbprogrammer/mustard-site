@@ -10,6 +10,7 @@ const featured = seeds.filter((s) => s.data.featured && s.data.status === 'live'
 const seed01 = featured.find((s) => s.id === 'is-it-in-the-bible') ?? featured[0];
 const seed02 = featured.find((s) => s.id === 'walk-with-them');
 const seed03 = featured.find((s) => s.id === 'follow-the-promise');
+const seed04 = featured.find((s) => s.id === 'follow-the-place');
 ---
 <BaseLayout title="mustard. — planted in His Word, grown for His glory" description={home.data.description}>
 <!-- ============ HERO ============ -->
@@ -138,9 +139,9 @@ const seed03 = featured.find((s) => s.id === 'follow-the-promise');
     <div class="wrap">
       <p class="eyebrow reveal">the garden</p>
       <h2 class="reveal">come and see <span class="serif">what&rsquo;s growing here.</span></h2>
-      <p class="lede reveal">Welcome in. Take your time — three seeds are growing here now: one to guess and check, one to walk slowly, one to follow a promise from the day it was spoken to the day it is fulfilled — and a door, simulators, where you step inside a feast, a day, a choice. Explore Scripture, one small seed at a time.</p>
+      <p class="lede reveal">Welcome in. Take your time — four seeds are growing here now: one to guess and check, one to walk slowly, one to follow a promise from the day it was spoken to the day it is fulfilled, one to stand in a single place and watch centuries gather on the same ground — and a door, simulators, where you step inside a feast, a day, a choice. Explore Scripture, one small seed at a time.</p>
 
-      <div class="featured three">
+      <div class="featured four">
         <div class="seed-feature">
           <a class="packet reveal" href={`/seeds/${seed01.id}/`} aria-label="Seed 01 — Is it actually in the Bible? Start guessing.">
             <span class="packet-inner">
@@ -217,6 +218,32 @@ const seed03 = featured.find((s) => s.id === 'follow-the-promise');
             <p>A promise is spoken under the stars, echoed for centuries, and fulfilled in ways nobody at the first stop could have pictured. Forty-two threads are open — the full catalogue, complete — bookended by the Bible’s first promise and its last hope — the seed of the woman, Abraham’s seed, David’s throne, the new covenant, the Spirit poured out, Jerusalem’s fall, exile and diaspora, the suffering servant, “I will be with you,” the temple destroyed and rebuilt, Babylon’s fall, Bethlehem, the forerunner, resurrection hope, Immanuel, the king on a donkey, the pierced one, the prophet like Moses, Melchizedek priest forever, the northern kingdom’s fall, Nineveh, Tyre, Edom, the day of the LORD, the land promise, blessing to the nations, rest, forgiveness, fruitfulness, seek and find, light to the nations, the resurrection of the Messiah, death swallowed up, every knee bowing, the knowledge of the LORD filling the earth, return and restoration, the marriage supper, God our shepherd, refuge and fortress, the Father of the fatherless, covenant blessings and curses, and the new creation. Traverse any line stop by stop; every reference opens right here.</p>
             <span class="status-pill"><i aria-hidden="true"></i>seed 03 · now growing</span>
             <div><a class="seed-cta" href={`/seeds/${seed03.id}/`}>Follow the thread <span aria-hidden="true">→</span></a></div>
+          </div>
+        </div>
+        )}
+
+        {seed04 && (
+        <div class="seed-feature">
+          <a class="packet clay reveal" href={`/seeds/${seed04.id}/`} aria-label="Seed 04 — Follow the place. Thirty-five places, era by era — the catalogue complete. Start standing there.">
+            <span class="packet-inner">
+              <span class="p-brand">mustard. · seed 04</span>
+              <svg viewBox="0 0 120 110" aria-hidden="true">
+                <path d="M8 88 C 34 70, 52 84, 72 72 C 88 63, 100 68, 112 60 L112 104 L8 104 Z" fill="#fbf0e2" opacity=".28"/>
+                <path d="M60 14 C 44 14, 34 26, 34 40 C 34 58, 60 84, 60 84 C 60 84, 86 58, 86 40 C 86 26, 76 14, 60 14 Z" fill="#fbf6e9"/>
+                <circle cx="60" cy="40" r="11" fill="#96503d"/>
+                <circle cx="60" cy="40" r="4.5" fill="#e8b94e"/>
+                <ellipse cx="60" cy="96" rx="34" ry="6" fill="#fbf0e2" opacity=".22"/>
+              </svg>
+              <span class="p-title long">follow<br>the place</span>
+              <span class="p-sub">thirty-five places, era by era</span>
+              <span class="p-foot">stand · watch · connect</span>
+            </span>
+          </a>
+          <div class="featured-copy reveal">
+            <h3>Follow <span class="serif">the place</span></h3>
+            <p>One location, many centuries. Stand on Moriah where Abraham lifted the knife and Solomon later built the temple — Scripture itself links the two. Then Bethel, where Jacob saw a ladder and Jeroboam later set a calf; Bethlehem, from Rachel&rsquo;s grave to a manger; the Jordan, crossed on dry ground and entered by Jesus at his baptism; Hebron, where Abraham bought a cave and David was crowned; Shechem and Samaria, from covenant stone to Jacob&rsquo;s well; the Garden, Eden to Gethsemane to the tree of life — thematic, not one map pin; and Babylon, tower to exile to symbol. Batch three adds the mountains and the sea: Sinai/Horeb, its exact peak unknown; the Sea of Galilee, from Isaiah’s light to a resurrection breakfast; Carmel, where fire fell and rain followed; the Mount of Olives, from David’s tears to the ascension; and Nebo, where Moses saw the land and died with his grave unknown. Batch four adds the ancient cities and the desert: Beersheba, well of the oath; Jericho, walls and healed water, its archaeology honestly debated; Shiloh, the first sanctuary and standing warning; Dan, the northern calf-shrine; Jezreel, Naboth’s vineyard and a name redeemed; and the Wilderness itself — Hagar to Revelation, a thematic region, not one pin. Batch five follows Jesus and the church into the cities: Nazareth, the hometown that said no; Capernaum, his base town under a woe; Caesarea, Herod’s harbour turned doorway to the nations; Antioch, where “Christian” was coined and the mission sent; Ephesus, Artemis’ city warned about first love; and Rome, reached in chains, its traditions honestly labelled. Batch six goes to the nations and the edges: Damascus, where Saul was stopped on the road; Gaza of Samson’s gates and the desert road; Tyre and Sidon, cedar partners turned proud, where a mother’s faith was praised; Nineveh, the capital that repented and later fell; Megiddo, the pass where Josiah died and Armageddon’s name began — read without modern mapping; and Sodom by the Dead Sea, its site unlocated, its warning unmistakable. Batch seven completes the catalogue with origins and the remaining church cities: Ur and Haran, where the leaving began; Egypt and the Nile, refuge and house of slavery and shelter again; Corinth, factions answered with love; and Philippi, a riverside beginning and singing in prison. Thirty-five places in all. The pin stays put; the eras change around it. Where the same spot is stated, the card says so — where it is tradition, nearby, or only an echo, it says that too.</p>
+            <span class="status-pill"><i aria-hidden="true"></i>seed 04 · catalogue complete · thirty-five places</span>
+            <div><a class="seed-cta" href={`/seeds/${seed04.id}/`}>Stand in one place <span aria-hidden="true">→</span></a></div>
           </div>
         </div>
         )}
