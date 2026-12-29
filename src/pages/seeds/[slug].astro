@@ -7,6 +7,7 @@ import FollowThePlace from '../../components/seeds/FollowThePlace.astro';
 import FollowTheName from '../../components/seeds/FollowTheName.astro';
 import FollowTheQuestion from '../../components/seeds/FollowTheQuestion.astro';
 import FollowTheNumber from '../../components/seeds/FollowTheNumber.astro';
+import FollowTheWord from '../../components/seeds/FollowTheWord.astro';
 import { getCollection, render } from 'astro:content';
 
 // Only live seeds get a page. Growing placeholders are listed as
@@ -34,9 +35,15 @@ const isNameSeed = seed.id === 'follow-the-name';
 const isQuestionSeed = seed.id === 'follow-the-question';
 // Seed 07 likewise carries its own hero/picker/guess layout.
 const isNumberSeed = seed.id === 'follow-the-number';
+// Seed 08 likewise carries its own hero/picker/dossier layout.
+const isWordSeed = seed.id === 'follow-the-word';
 ---
 <BaseLayout title={`${seed.data.title} — mustard.`} description={seed.data.shareDescription}>
-  {isNumberSeed ? (
+  {isWordSeed ? (
+    <main class="word-main">
+      <FollowTheWord />
+    </main>
+  ) : isNumberSeed ? (
     <main class="number-main">
       <FollowTheNumber />
     </main>
@@ -99,6 +106,7 @@ const isNumberSeed = seed.id === 'follow-the-number';
   .name-main{padding-top:clamp(72px,10vh,96px)}
   .question-main{padding-top:clamp(72px,10vh,96px)}
   .number-main{padding-top:clamp(72px,10vh,96px)}
+  .word-main{padding-top:clamp(72px,10vh,96px)}
   .walk-main .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
   .walk-main .seed-nav{margin-bottom:8px}
 </style>

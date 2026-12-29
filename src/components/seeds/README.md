@@ -14,4 +14,6 @@ data from `src/data/follow-the-place/places.json`), and `FollowTheName.astro`
 (seed 06; styles scoped under `#view-question`, data from
 `src/data/follow-the-question/questions.json`), and `FollowTheNumber.astro`
 (seed 07; styles scoped under `#view-number`, data from
-`src/data/follow-the-number/numbers.json`).
+`src/data/follow-the-number/numbers.json`), and `FollowTheWord.astro`
+(seed 08; styles scoped under `#view-word`, data from
+`src/data/follow-the-word/words.json`).

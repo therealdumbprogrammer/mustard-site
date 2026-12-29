@@ -399,6 +399,11 @@
   .packet.indigo:hover{transform:rotate(0deg) translateY(-6px)}
   .packet.indigo .packet-inner{color:#eef0fb;border-color:rgba(238,240,251,.55)}
   .packet.indigo .p-foot{border-top-color:rgba(238,240,251,.35)}
+  /* seed 08 packet (manuscript) */
+.packet.manuscript{background:linear-gradient(165deg,#6b4250 0%,#4a2c35 58%,#2e1f2b 100%);box-shadow:0 30px 60px rgba(46,31,43,.38),0 6px 16px rgba(46,31,43,.26);transform:rotate(1.7deg)}
+  .packet.manuscript:hover{transform:rotate(0deg) translateY(-6px)}
+  .packet.manuscript .packet-inner{color:#f6ecdd;border-color:rgba(246,236,221,.55)}
+  .packet.manuscript .p-foot{border-top-color:rgba(246,236,221,.35)}
 
   .seed-cta{
     margin-top:26px;display:inline-flex;align-items:center;gap:10px;text-decoration:none;
