@@ -1,0 +1,900 @@
+<!-- Seed 09 — Follow the silence. Ported from the combined mustard.
+     prototype; data in src/data/follow-the-silence/silences.json
+     (26 silences, mixed format). Four rooms by type: Sit in it
+     (timed quiet room), Walk it (story stops), Wait through it
+     (long timeline), Listen (breathing). Nothing scored or stored. -->
+<div id="view-silence">
+<header class="q-hero">
+  <div class="q-stars" id="qHeroStars" aria-hidden="true"></div>
+  <div class="q-top">
+    <a class="q-mark" href="/"><i aria-hidden="true"></i>mustard.</a>
+    <nav class="q-links" aria-label="Silence navigation">
+      <a href="/">home</a><a href="/seeds/follow-the-word/">seed 08</a><a href="/simulators/">simulators</a>
+    </nav>
+  </div>
+  <p class="q-kicker">seed 09 · follow the silence</p>
+  <h1>when words stop,<br><em>stay a while.</em></h1>
+  <p class="q-lede">Scripture knows more than one kind of silence, so this seed has more than one kind of room. Sit inside one, walk through one, wait through one, or listen for one — choose by what you need today.</p>
+  <p class="q-hero-verse">&ldquo;The LORD is in his holy temple; let all the earth keep silence before him.&rdquo;<br>Habakkuk 2:20</p>
+  <svg class="q-hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110 C 240 40, 480 130, 760 84 C 1020 42, 1240 116, 1440 70 L1440 190 L0 190 Z" fill="rgba(251,246,233,.28)"/>
+    <path d="M0 150 C 260 92, 520 168, 820 128 C 1080 94, 1280 156, 1440 124 L1440 190 L0 190 Z" fill="#f7f3e8"/>
+  </svg>
+</header>
+
+<main>
+  <section class="q-card" aria-label="Choose a silence">
+    <h2>Four rooms · twenty-six silences</h2>
+    <p>Each silence is entered the way it asks to be entered.</p>
+    <p>There is no score here, and nothing to finish. Leave any room whenever you need.</p>
+
+    <div class="q-group">
+      <div class="q-group-head">
+        <h3>Sit in it</h3><span class="q-format">the quiet room · 5 silences</span>
+        <p>For when God seems silent. A timed, dim room with very few words.</p>
+      </div>
+      <button type="button" class="q-room-card" data-room="sit-psalm88" aria-pressed="false">
+        <span class="r-ref">Psalm 88</span>
+        <span class="r-name">The prayer that ends in darkness</span>
+        <span class="r-desc">One psalm that never turns the corner into praise. Sit with it, unresolved.</span>
+        <span class="r-meta">1, 3 or 7 quiet minutes · leave anytime</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="sit-saturday" aria-pressed="false">
+        <span class="r-ref">Mark 15 · Luke 23–24</span>
+        <span class="r-name">The Saturday</span>
+        <span class="r-desc">The day between cross and resurrection, barely narrated. A sealed tomb, women resting.</span>
+        <span class="r-meta">1, 3 or 7 quiet minutes · leave anytime</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="sit-aaron" aria-pressed="false">
+        <span class="r-ref">Leviticus 10</span>
+        <span class="r-name">Aaron, holding his peace</span>
+        <span class="r-desc">Two sons dead on a holy day, and a father with no words. Sit with grief that cannot yet speak.</span>
+        <span class="r-meta">1, 3 or 7 quiet minutes · leave anytime</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="sit-lamentations" aria-pressed="false">
+        <span class="r-ref">Lamentations 3 · 5</span>
+        <span class="r-name">Alone in the darkness</span>
+        <span class="r-desc">&ldquo;He has driven me into darkness without any light.&rdquo; Hope remembered, not yet felt.</span>
+        <span class="r-meta">1, 3 or 7 quiet minutes · leave anytime</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="sit-psalm13" aria-pressed="false">
+        <span class="r-ref">Psalm 13</span>
+        <span class="r-name">How long?</span>
+        <span class="r-desc">Four times in two verses. Sit with the question before the psalm finds its trust.</span>
+        <span class="r-meta">1, 3 or 7 quiet minutes · leave anytime</span>
+      </button>
+    </div>
+
+    <div class="q-group">
+      <div class="q-group-head">
+        <h3>Walk it</h3><span class="q-format">story stops · 8 silences</span>
+        <p>For when a person is silent. Walk the moments and see what the silence did in them.</p>
+      </div>
+      <button type="button" class="q-room-card" data-room="walk-zechariah" aria-pressed="false">
+        <span class="r-ref">Luke 1</span>
+        <span class="r-name">Zechariah, muted</span>
+        <span class="r-desc">A priest who asked for proof, and nine quiet months that answered him.</span>
+        <span class="r-meta">6 stops · a few minutes</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="walk-pilate" aria-pressed="false">
+        <span class="r-ref">Matthew 27 · Luke 23 · John 18–19</span>
+        <span class="r-name">Jesus before Pilate and Herod</span>
+        <span class="r-desc">No answer to a single charge — and silence that becomes testimony.</span>
+        <span class="r-meta">7 stops · a few minutes</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="walk-hannah" aria-pressed="false">
+        <span class="r-ref">1 Samuel 1–2</span>
+        <span class="r-name">Hannah, lips moving</span>
+        <span class="r-desc">A prayer with no sound in it — misread by the priest, heard by God.</span>
+        <span class="r-meta">6 stops · a few minutes</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="walk-servant" aria-pressed="false">
+        <span class="r-ref">Isaiah 52–53</span>
+        <span class="r-name">The Servant who opened not his mouth</span>
+        <span class="r-desc">A unique silence, borne for others — never a command to endure harm quietly.</span>
+        <span class="r-meta">6 stops · a few minutes</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="walk-amos" aria-pressed="false">
+        <span class="r-ref">Amos 5 · 7</span>
+        <span class="r-name">Amos and the prudent silence</span>
+        <span class="r-desc">&ldquo;The prudent will keep silent in such a time&rdquo; — wisdom, or complicity? Walk the line Amos walked.</span>
+        <span class="r-meta">6 stops · a few minutes</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="walk-job-friends" aria-pressed="false">
+        <span class="r-ref">Job 1–3 · 42</span>
+        <span class="r-name">Job&rsquo;s friends, seven days</span>
+        <span class="r-desc">They sat with him on the ground and said nothing. Then they spoke — and wounded him.</span>
+        <span class="r-meta">6 stops · a few minutes</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="walk-mary" aria-pressed="false">
+        <span class="r-ref">Luke 1–2 · John 19 · Acts 1</span>
+        <span class="r-name">Mary, pondering</span>
+        <span class="r-desc">She treasured up all these things — pondering as active keeping, not passivity.</span>
+        <span class="r-meta">7 stops · a few minutes</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="walk-joseph" aria-pressed="false">
+        <span class="r-ref">Matthew 1–2 · Luke 2</span>
+        <span class="r-name">Joseph, with no recorded words</span>
+        <span class="r-desc">Dreams, obedience, protection — and not one recorded word. Absence, labelled plainly.</span>
+        <span class="r-meta">6 stops · a few minutes</span>
+      </button>
+    </div>
+
+    <div class="q-group">
+      <div class="q-group-head">
+        <h3>Wait through it</h3><span class="q-format">the long wait · 6 silences</span>
+        <p>For waiting itself. A timeline with the empty stretches left empty.</p>
+      </div>
+      <button type="button" class="q-room-card" data-room="wait-habakkuk" aria-pressed="false">
+        <span class="r-ref">Habakkuk 1–3</span>
+        <span class="r-name">Habakkuk on the watchtower</span>
+        <span class="r-desc">&ldquo;How long?&rdquo; — then a harder answer, then a long, honest wait.</span>
+        <span class="r-meta">scroll slowly · the gaps are part of it</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="wait-years" aria-pressed="false">
+        <span class="r-ref">Malachi 4 · Luke 2 · Mark 1</span>
+        <span class="r-name">The years between the testaments</span>
+        <span class="r-desc">Centuries of waiting — and why &ldquo;400 years of silence&rdquo; needs care.</span>
+        <span class="r-meta">scroll slowly · the gaps are centuries</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="wait-ezekiel" aria-pressed="false">
+        <span class="r-ref">Ezekiel 3–33</span>
+        <span class="r-name">Ezekiel, bound and sealed</span>
+        <span class="r-desc">A prophet shut in his house, tongue stilled — until the day the city falls.</span>
+        <span class="r-meta">scroll slowly · the gaps are years</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="wait-daniel" aria-pressed="false">
+        <span class="r-ref">Daniel 8–12</span>
+        <span class="r-name">Daniel, sealed — no timetable</span>
+        <span class="r-desc">&ldquo;I heard, but I did not understand.&rdquo; Told to go his way, rest, and wait.</span>
+        <span class="r-meta">scroll slowly · the gaps have no dates</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="wait-micah" aria-pressed="false">
+        <span class="r-ref">Micah 3–7</span>
+        <span class="r-name">Micah, waiting in the dark</span>
+        <span class="r-desc">&ldquo;I will look to the LORD; I will wait for the God of my salvation.&rdquo;</span>
+        <span class="r-meta">scroll slowly · the gaps are part of it</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="wait-john" aria-pressed="false">
+        <span class="r-ref">Mark 1 · Matthew 11 · Mark 6</span>
+        <span class="r-name">John in prison</span>
+        <span class="r-desc">The voice in the wilderness ends in a cell, sending one honest question.</span>
+        <span class="r-meta">scroll slowly · the gaps are prison days</span>
+      </button>
+    </div>
+
+    <div class="q-group">
+      <div class="q-group-head">
+        <h3>Listen</h3><span class="q-format">breathing slowly · 7 silences</span>
+        <p>For learning to hear. Slow breathing, after the noise — on a mountain, at dawn, in heaven&rsquo;s quiet.</p>
+      </div>
+      <button type="button" class="q-room-card" data-room="listen-elijah" aria-pressed="false">
+        <span class="r-ref">1 Kings 19</span>
+        <span class="r-name">Elijah and the sheer silence</span>
+        <span class="r-desc">Wind, earthquake and fire pass by. Then something quieter.</span>
+        <span class="r-meta">breathe slowly · 6 moments</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="listen-bestill" aria-pressed="false">
+        <span class="r-ref">Psalm 46</span>
+        <span class="r-name">Be still</span>
+        <span class="r-desc">Spoken into chaos, not calm — to raging nations and frightened people alike.</span>
+        <span class="r-meta">breathe slowly · 6 moments</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="listen-heaven" aria-pressed="false">
+        <span class="r-ref">Revelation 8</span>
+        <span class="r-name">Silence in heaven</span>
+        <span class="r-desc">The loudest book in the Bible stops for half an hour. Prayers rise inside the quiet.</span>
+        <span class="r-meta">breathe slowly · 6 moments</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="listen-ecclesiastes" aria-pressed="false">
+        <span class="r-ref">Ecclesiastes 3</span>
+        <span class="r-name">A time to keep silence</span>
+        <span class="r-desc">For everything there is a season. Breathe through the poem, pair by pair.</span>
+        <span class="r-meta">breathe slowly · 6 moments</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="listen-psalm130" aria-pressed="false">
+        <span class="r-ref">Psalm 130</span>
+        <span class="r-name">Watchmen for the morning</span>
+        <span class="r-desc">Out of the depths, a soul waits — more than watchmen wait for dawn.</span>
+        <span class="r-meta">breathe slowly · 6 moments</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="listen-gethsemane" aria-pressed="false">
+        <span class="r-ref">Matthew 26 · Luke 22</span>
+        <span class="r-name">Gethsemane, friends asleep</span>
+        <span class="r-desc">&ldquo;Watch with me,&rdquo; he asked. Three times he found them sleeping — and prayed on.</span>
+        <span class="r-meta">breathe slowly · 6 moments</span>
+      </button>
+      <button type="button" class="q-room-card" data-room="listen-withdrew" aria-pressed="false">
+        <span class="r-ref">Mark 1 · Luke 5 · Matthew 14</span>
+        <span class="r-name">Jesus withdrew</span>
+        <span class="r-desc">At the height of demand, again and again: lonely places, chosen quiet, prayer.</span>
+        <span class="r-meta">breathe slowly · 6 moments</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="q-room" id="qRoom" hidden></div>
+
+  <section class="q-card">
+    <h2>How to read a silence</h2>
+    <p>Silence in Scripture is not one thing, and it is not always a problem to solve.</p>
+    <p>Sometimes it is grief that has run out of words. Sometimes it is discipline, or awe, or a long wait for an answer that has not come yet. Sometimes it is the very place where God is heard.</p>
+    <span class="q-label">What these rooms will not do</span>
+    <p>They will not rush an unresolved prayer into a happy ending.</p>
+    <p>Where Scripture leaves the darkness standing, the room leaves it standing too — and stays with you in it.</p>
+    <span class="q-label">What they will do</span>
+    <p>They will keep you company in the text, at the pace the text itself moves.</p>
+    <p>And they will let you pray at the end — or simply remain, if prayer has no words today.</p>
+  </section>
+</main>
+
+<footer class="q-foot">
+  <p><span class="serif">&ldquo;Be still, and know that I am God.&rdquo;</span><br>Psalm 46:10 · mustard. — small seeds, planted in His Word, grown for His glory.</p>
+</footer>
+</div>
+<style is:global>
+/* ===== seed 09 · follow the silence (mixed format) ===== */
+  #view-silence{--q-cream:#f7f3e8;--q-card:#fffdf4;--q-ink:#26303a;--q-soft:#5d6a72;--q-deep:#1c2438;--q-night:#141b2c;--q-mustard:#d9a441;--q-line:rgba(38,48,58,.16);--q-flat:#ece7d8;--q-choice:#fff;--q-choice-line:rgba(38,48,58,.5);background:var(--q-cream);color:var(--q-ink);min-height:100svh}
+  @media(prefers-color-scheme:dark){#view-silence{--q-cream:#101623;--q-card:#1a2233;--q-ink:#f0e9d4;--q-soft:#b3bcc9;--q-deep:#dfe6f2;--q-flat:#232e44;--q-choice:#26324a;--q-choice-line:rgba(240,233,212,.55);--q-line:rgba(240,233,212,.18)}}
+  #view-silence[hidden]{display:none!important}
+  #view-silence .q-hero{position:relative;overflow:hidden;text-align:center;padding:14px 20px 92px;background:linear-gradient(180deg,#0d1322,#1c2a44 62%,var(--q-cream));color:#f4ecd7}
+  #view-silence .q-stars{position:absolute;inset:0;pointer-events:none}
+  #view-silence .q-stars i{position:absolute;border-radius:50%;background:#f7ecc8;opacity:.8}
+  #view-silence .q-top{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:14px;max-width:960px;margin:0 auto}
+  #view-silence .q-mark{font-size:21px;font-weight:600;display:inline-flex;gap:8px;align-items:center;color:#f4ecd7;text-decoration:none;padding:10px 2px;min-height:44px}
+  #view-silence .q-mark i{width:9px;height:9px;border-radius:50% 50% 50% 4px;background:var(--q-mustard);transform:rotate(45deg)}
+  #view-silence .q-links{display:flex;gap:4px;font-size:14.5px;white-space:nowrap}
+  #view-silence .q-links a{color:rgba(244,236,215,.88);text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+  #view-silence .q-links a:hover{text-decoration:underline;text-underline-offset:4px}
+  #view-silence a:focus-visible,#view-silence button:focus-visible{outline:3px solid var(--q-mustard);outline-offset:2px}
+  #view-silence .q-kicker{position:relative;z-index:2;margin:22px 0 0;font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#e8b94e}
+  #view-silence h1{position:relative;z-index:2;font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(36px,7.5vw,58px);line-height:1.06;margin:14px auto;color:#fbf6e9}
+  #view-silence h1 em{font-style:italic}
+  #view-silence .q-lede{position:relative;z-index:2;max-width:560px;margin:0 auto;color:rgba(244,236,215,.9);font-size:17px;line-height:1.68;font-weight:300}
+  #view-silence .q-hero-verse{position:relative;z-index:2;margin:22px auto 0;max-width:520px;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:18px;line-height:1.55;color:rgba(251,246,233,.94)}
+  #view-silence .q-hills{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:96px;display:block}
+  #view-silence main{max-width:780px;margin:-46px auto 0;padding:0 18px 70px;position:relative;z-index:2;background:transparent}
+  #view-silence section{padding:0}
+  #view-silence .q-card{background:var(--q-card);border:1px solid var(--q-line);border-radius:28px;padding:clamp(22px,5vw,34px);box-shadow:0 18px 44px rgba(28,36,56,.10);margin-bottom:26px}
+  #view-silence .q-card h2{margin:0 0 8px;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--q-soft)}
+  #view-silence .q-card p{color:var(--q-soft);line-height:1.75;font-weight:300;font-size:16.5px;margin:0}
+  #view-silence .q-card p+p{margin-top:12px}
+  #view-silence .q-group{margin-top:26px}
+  #view-silence .q-group:first-of-type{margin-top:18px}
+  #view-silence .q-group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:0 2px 12px}
+  #view-silence .q-group-head h3{margin:0;font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:25px;color:var(--q-ink)}
+  #view-silence .q-format{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--q-soft);background:var(--q-flat);border:1px solid var(--q-line);border-radius:999px;padding:6px 12px}
+  #view-silence .q-group-head p{flex:1 1 100%;margin:2px 0 0;font-size:15px}
+  #view-silence .q-room-card{width:100%;cursor:pointer;text-align:left;border-radius:22px;padding:20px 22px;min-height:104px;border:2px solid var(--q-choice-line);background:var(--q-choice);color:var(--q-ink);box-shadow:0 3px 0 rgba(28,36,56,.3),0 12px 24px rgba(28,36,56,.12);transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column;gap:4px;font-family:inherit}
+  #view-silence .q-room-card + .q-room-card{margin-top:12px}
+#view-silence .night-stage.dawn{background:linear-gradient(180deg,#2a2a44,#5a4a52 55%,#a8763e)}
+#view-silence .night-stage.heaven{background:linear-gradient(180deg,#0a0f22,#1d2a52 60%,#31457a)}
+#view-silence .night-stage.season{background:linear-gradient(180deg,#232433,#4a4250 55%,#8a6a4a)}
+#view-silence .q-room-card:hover{transform:translateY(-2px);box-shadow:0 5px 0 rgba(28,36,56,.3),0 16px 30px rgba(28,36,56,.16)}
+  #view-silence .q-room-card[aria-pressed="true"]{border-color:#a87614;background:var(--q-flat);box-shadow:inset 0 0 0 1.5px #a87614,0 3px 0 rgba(28,36,56,.3)}
+  #view-silence .q-room-card .r-ref{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--q-soft)}
+  #view-silence .q-room-card .r-name{font-family:"Newsreader",Georgia,serif;font-size:24px;font-weight:500;line-height:1.15}
+  #view-silence .q-room-card .r-desc{color:var(--q-soft);font-size:14.5px;font-weight:300;line-height:1.55}
+  #view-silence .q-room-card .r-meta{margin-top:auto;padding-top:10px;font-size:13px;font-weight:600;color:var(--q-soft)}
+  #view-silence .q-room[hidden]{display:none!important}
+  #view-silence .q-room-head{margin:6px 2px 18px}
+  #view-silence .q-room-head .r-kicker{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#a87614;margin:0 0 8px}
+  @media(prefers-color-scheme:dark){#view-silence .q-room-head .r-kicker{color:#e8b94e}}
+  #view-silence .q-room-head h2{margin:0;font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(30px,6vw,42px);line-height:1.1;color:var(--q-ink);letter-spacing:normal;text-transform:none}
+  #view-silence .q-room-head h2 em{font-style:italic}
+  #view-silence .q-room-head p{margin:12px 0 0;color:var(--q-soft);line-height:1.72;font-weight:300;font-size:16.5px;max-width:620px}
+  #view-silence .q-label{display:block;margin:26px 0 8px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--q-soft)}
+  #view-silence .q-label:first-child{margin-top:0}
+  #view-silence blockquote{margin:20px 0 0;padding:20px 22px;border-radius:18px;background:var(--q-cream);border:1px dashed var(--q-line);font-family:"Newsreader",Georgia,serif;font-size:clamp(19px,4.6vw,23px);line-height:1.55;font-style:italic;color:var(--q-ink)}
+  #view-silence blockquote footer{margin-top:10px;background:none;padding:0;text-align:left;font-family:"Outfit",system-ui,sans-serif;font-style:normal;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--q-soft)}
+  #view-silence .q-note{margin-top:20px;border-radius:16px;background:var(--q-flat);border:1px solid var(--q-line);padding:16px 18px}
+  #view-silence .q-note .q-label{margin:0 0 6px}
+  #view-silence .q-note p{font-size:15.5px}
+  #view-silence .q-choices{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  #view-silence .q-choice{cursor:pointer;border-radius:999px;padding:13px 22px;min-height:52px;font-size:15.5px;font-weight:600;border:2px solid var(--q-choice-line);background:var(--q-choice);color:var(--q-ink);box-shadow:0 3px 0 rgba(28,36,56,.3),0 10px 20px rgba(28,36,56,.10);transition:transform .15s,box-shadow .15s;font-family:inherit}
+  #view-silence .q-choice:hover{transform:translateY(-2px)}
+  #view-silence .q-choice[aria-pressed="true"]{background:#1c2438;color:#f4ecd7;border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-silence .q-choice[aria-pressed="true"]{background:var(--q-mustard);color:#1c2438}}
+  #view-silence .q-btn{cursor:pointer;border-radius:999px;padding:15px 26px;min-height:56px;font-size:16px;font-weight:600;border:2px solid var(--q-choice-line);background:var(--q-choice);color:var(--q-ink);box-shadow:0 3px 0 rgba(28,36,56,.3),0 12px 24px rgba(28,36,56,.12);transition:transform .15s;font-family:inherit}
+  #view-silence .q-btn:hover:not(:disabled){transform:translateY(-2px)}
+  #view-silence .q-btn:disabled{opacity:.45;cursor:default;box-shadow:none}
+  #view-silence .q-btn.primary{background:#1c2438;color:#f4ecd7;border-color:transparent;flex:1}
+  @media(prefers-color-scheme:dark){#view-silence .q-btn.primary{background:var(--q-mustard);color:#1c2438}}
+  #view-silence .q-nav{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+  #view-silence .q-nav .q-btn{flex:1;min-width:140px}
+  /* quiet room */
+  #view-silence .quiet-stage{position:relative;overflow:hidden;border-radius:26px;background:linear-gradient(180deg,#0b1120,#16203a 70%,#1c2a44);color:#f4ecd7;padding:clamp(26px,6vw,44px);min-height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  #view-silence .quiet-stage .q-stars i{opacity:.55}
+  #view-silence .quiet-line{position:relative;z-index:2;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:clamp(21px,5vw,28px);line-height:1.55;max-width:520px;margin:0;opacity:0;transition:opacity 2.4s ease}
+  #view-silence .quiet-line.shown{opacity:1}
+  #view-silence .quiet-ref{position:relative;z-index:2;margin-top:18px;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,236,215,.65);opacity:0;transition:opacity 2.4s ease}
+  #view-silence .quiet-ref.shown{opacity:1}
+  #view-silence .quiet-breath{position:relative;z-index:2;width:54px;height:54px;border-radius:50%;margin:34px auto 0;background:radial-gradient(circle,#e8b94e 0%,rgba(232,185,78,.35) 55%,transparent 72%);opacity:.75}
+  #view-silence .quiet-breath.breathing{animation:qBreath 8s ease-in-out infinite}
+  @keyframes qBreath{0%,100%{transform:scale(.72);opacity:.5}50%{transform:scale(1.18);opacity:.95}}
+  #view-silence .quiet-meta{position:relative;z-index:2;margin-top:26px;font-size:14px;color:rgba(244,236,215,.7);font-weight:300}
+  #view-silence .quiet-bar{position:relative;z-index:2;width:min(320px,80%);height:4px;border-radius:99px;background:rgba(244,236,215,.18);margin-top:14px;overflow:hidden}
+  #view-silence .quiet-bar i{display:block;height:100%;width:0;background:#e8b94e;border-radius:99px;transition:width 1s linear}
+  #view-silence .quiet-leave{position:relative;z-index:2;margin-top:28px;cursor:pointer;border-radius:999px;padding:13px 24px;min-height:50px;font-size:15px;font-weight:600;border:2px solid rgba(244,236,215,.55);background:rgba(244,236,215,.08);color:#f4ecd7;box-shadow:0 3px 0 rgba(0,0,0,.45),0 10px 20px rgba(0,0,0,.25);font-family:inherit}
+  #view-silence .quiet-leave:hover{background:rgba(244,236,215,.16)}
+  /* walk stops */
+  #view-silence .q-progress{display:flex;justify-content:space-between;gap:12px;color:var(--q-soft);font-size:14px;margin:0 2px 10px}
+  #view-silence .q-bar{height:6px;border-radius:99px;background:var(--q-flat);overflow:hidden;margin-bottom:20px}
+  #view-silence .q-bar i{display:block;height:100%;background:linear-gradient(90deg,#5a6b8a,var(--q-mustard));border-radius:99px;transition:width .6s ease}
+  #view-silence .q-stop-ref{font-family:"Newsreader",Georgia,serif;font-size:clamp(26px,6vw,36px);font-weight:500;line-height:1.12;margin:0;color:var(--q-ink)}
+  #view-silence .q-stop-title{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:20px;color:var(--q-soft);margin:6px 0 0}
+  #view-silence .q-dots{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  #view-silence .q-dot{cursor:pointer;width:44px;height:44px;border-radius:50%;border:2px solid var(--q-choice-line);background:var(--q-choice);color:var(--q-ink);font-size:14px;font-weight:700;box-shadow:0 3px 0 rgba(28,36,56,.3);font-family:inherit}
+  #view-silence .q-dot[aria-current="true"]{background:#1c2438;color:#f4ecd7;border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-silence .q-dot[aria-current="true"]{background:var(--q-mustard);color:#1c2438}}
+  /* long wait timeline */
+  #view-silence .wait-line{position:relative;margin:8px 0 0;padding-left:34px}
+  #view-silence .wait-line::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;border-left:3px dotted var(--q-line)}
+  #view-silence .wait-node{position:relative;margin-bottom:8px;opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+  #view-silence .wait-node.seen{opacity:1;transform:none}
+  #view-silence .wait-node::before{content:"";position:absolute;left:-30px;top:26px;width:15px;height:15px;border-radius:50% 50% 50% 3px;transform:rotate(45deg);background:var(--q-mustard);border:2px solid var(--q-card)}
+  #view-silence .wait-gap{display:flex;align-items:center;min-height:118px;padding:10px 0 10px 2px;color:var(--q-soft);font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:16.5px;line-height:1.55}
+  #view-silence .wait-gap.tall{min-height:170px}
+  /* listen / breathing night */
+  #view-silence .night-stage{position:relative;overflow:hidden;border-radius:26px;background:linear-gradient(180deg,#0a1020,#182640 68%,#24365a);color:#f4ecd7;padding:clamp(24px,5vw,38px);text-align:center}
+  #view-silence .night-stage svg{display:block;width:100%;height:auto;margin:6px auto 0}
+  #view-silence .breath-orb{width:86px;height:86px;border-radius:50%;margin:10px auto 4px;background:radial-gradient(circle at 42% 38%,#fdf3d0 0%,#e8b94e 46%,rgba(232,185,78,.28) 72%,transparent 78%);opacity:.9}
+  #view-silence .breath-orb.breathing{animation:qBreath 8s ease-in-out infinite}
+  #view-silence .breath-word{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:20px;margin:8px 0 0;color:rgba(251,246,233,.94);min-height:1.5em}
+  #view-silence .night-stage .q-choices{justify-content:center}
+  #view-silence .night-stage .q-choice{background:rgba(244,236,215,.08);color:#f4ecd7;border-color:rgba(244,236,215,.55);box-shadow:0 3px 0 rgba(0,0,0,.45)}
+  #view-silence .night-stage .q-choice[aria-pressed="true"]{background:#e8b94e;color:#1c2438;border-color:transparent}
+  #view-silence .q-carry{text-align:center}
+  #view-silence .q-carry .big{font-family:"Newsreader",Georgia,serif;font-size:clamp(25px,5.5vw,33px);line-height:1.35;margin:10px 0;color:var(--q-ink)}
+  #view-silence .q-carry .q-label{margin-top:0}
+  #view-silence footer.q-foot{background:transparent;text-align:center;color:var(--q-soft);font-size:14px;line-height:1.7;padding:6px 20px 48px;font-weight:300}
+  #view-silence footer.q-foot .serif{font-style:italic;font-size:16px;color:var(--q-ink)}
+  @media(max-width:560px){#view-silence .q-links{font-size:13.5px}#view-silence .q-links a:nth-child(2){display:none}#view-silence h1{font-size:38px}#view-silence .quiet-stage{min-height:400px}#view-silence .wait-line{padding-left:28px}#view-silence .wait-node::before{left:-24px}}
+  @media(prefers-reduced-motion:reduce){#view-silence .quiet-breath.breathing,#view-silence .breath-orb.breathing{animation:none}#view-silence .quiet-line,#view-silence .quiet-ref{transition:none}#view-silence .wait-node{opacity:1;transform:none;transition:none}#view-silence .q-room-card,#view-silence .q-choice,#view-silence .q-btn{transition:none}}
+</style>
+<script>
+import silenceData from '../../data/follow-the-silence/silences.json';
+/* ===== seed 09 · follow the silence — mixed format, complete =====
+   Four rooms, twenty-six silences: sit (Psalm 88, the Saturday, Aaron,
+   Lamentations, Psalm 13), walk (Zechariah, Jesus before Pilate and
+   Herod, Hannah, the Servant, Amos, Job and his friends, Mary, Joseph),
+   wait (Habakkuk, the years between the testaments, Ezekiel, Daniel,
+   Micah, John in prison), listen (Elijah, Be still, silence in heaven,
+   Ecclesiastes, Psalm 130, Gethsemane, Jesus withdrew).
+   Nothing scored, nothing stored. */
+(function(){
+  "use strict";
+  var view=document.getElementById('view-silence');
+  if(!view) return;
+  var roomEl=document.getElementById('qRoom');
+  var cards=view.querySelectorAll('.q-room-card');
+  var timers=[];
+  function later(fn,ms){var t=setTimeout(fn,ms);timers.push(t);return t;}
+  function every(fn,ms){var t=setInterval(fn,ms);timers.push(t);return t;}
+  function clearTimers(){timers.forEach(function(t){clearTimeout(t);clearInterval(t);});timers=[];}
+  function stars(el,n){
+    if(!el||el.childNodes.length) return;
+    for(var i=0;i<n;i++){
+      var s=document.createElement('i');
+      var size=(Math.random()*2+1).toFixed(1);
+      s.style.width=size+'px';s.style.height=size+'px';
+      s.style.left=(Math.random()*100).toFixed(1)+'%';
+      s.style.top=(Math.random()*72).toFixed(1)+'%';
+      s.style.opacity=(0.35+Math.random()*0.6).toFixed(2);
+      el.appendChild(s);
+    }
+  }
+  stars(document.getElementById('qHeroStars'),70);
+  function scrollRoom(){
+    var y=roomEl.getBoundingClientRect().top+window.pageYOffset-14;
+    try{window.scrollTo({top:y,behavior:'smooth'});}catch(_){window.scrollTo(0,y);}
+  }
+  function label(t){return '<span class="q-label">'+t+'</span>';}
+  function quote(text,ref){return '<blockquote>&ldquo;'+text+'&rdquo;<footer>'+ref+'</footer></blockquote>';}
+  function carry(big,small){
+    return '<section class="q-card q-carry">'+label('Carry this with you')
+      +'<p class="big">'+big+'</p><p>'+small+'</p>'
+      +'<div class="q-nav"><button type="button" class="q-btn" data-qback>Choose another room</button></div></section>';
+  }
+  function bindBack(){
+    var b=roomEl.querySelector('[data-qback]');
+    if(b) b.addEventListener('click',function(){
+      clearTimers();roomEl.hidden=true;roomEl.innerHTML='';
+      cards.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      var y=view.querySelector('.q-card').getBoundingClientRect().top+window.pageYOffset-14;
+      try{window.scrollTo({top:y,behavior:'smooth'});}catch(_){window.scrollTo(0,y);}
+    });
+  }
+
+  /* ---------- SIT · the quiet room (Psalm 88 · the Saturday) ---------- */
+  var SIT_PSALM88=silenceData.SIT_PSALM88;
+  var SIT_SATURDAY=silenceData.SIT_SATURDAY;
+  function renderSitRoom(cfg){
+    var html='<div class="q-room-head"><p class="r-kicker">'+cfg.kicker+'</p>'
+      +'<h2>'+cfg.title+'</h2>';
+    cfg.intro.forEach(function(p){html+='<p>'+p+'</p>';});
+    html+='</div><section class="q-card">'
+      +label(cfg.whatLabel);
+    cfg.what.forEach(function(p){html+='<p>'+p+'</p>';});
+    html+=quote(cfg.quote[0],cfg.quote[1])
+      +label(cfg.notLabel);
+    cfg.not.forEach(function(p){html+='<p>'+p+'</p>';});
+    html+=label('How long can you stay?')
+      +'<p>'+cfg.how+'</p>'
+      +'<div class="q-choices" role="group" aria-label="Choose how long to sit">'
+      +'<button type="button" class="q-choice" data-mins="1" aria-pressed="true">1 minute</button>'
+      +'<button type="button" class="q-choice" data-mins="3" aria-pressed="false">3 minutes</button>'
+      +'<button type="button" class="q-choice" data-mins="7" aria-pressed="false">7 minutes</button>'
+      +'</div>'
+      +'<div class="q-nav"><button type="button" class="q-btn primary" id="qSitBegin">Begin sitting</button></div>'
+      +'</section>'
+      +'<div id="qSitStage"></div>';
+    roomEl.innerHTML=html;
+    var mins=1;
+    roomEl.querySelectorAll('[data-mins]').forEach(function(b){
+      b.addEventListener('click',function(){
+        mins=parseInt(b.getAttribute('data-mins'),10);
+        roomEl.querySelectorAll('[data-mins]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      });
+    });
+    document.getElementById('qSitBegin').addEventListener('click',function(){startSit(mins,cfg);});
+  }
+  function startSit(mins,cfg){
+    clearTimers();
+    var stage=document.getElementById('qSitStage');
+    var lines=cfg.lines;
+    stage.innerHTML='<section class="quiet-stage" aria-label="The quiet room">'
+      +'<div class="q-stars" id="qSitStars" aria-hidden="true"></div>'
+      +'<p class="quiet-line" id="qSitLine"></p>'
+      +'<p class="quiet-ref" id="qSitRef"></p>'
+      +'<div class="quiet-breath breathing" aria-hidden="true"></div>'
+      +'<p class="quiet-meta" id="qSitMeta" aria-live="polite"></p>'
+      +'<div class="quiet-bar" aria-hidden="true"><i id="qSitBar"></i></div>'
+      +'<button type="button" class="quiet-leave" id="qSitLeave">Leave the room</button>'
+      +'</section><div id="qSitEnd"></div>';
+    stars(document.getElementById('qSitStars'),60);
+    var lineEl=document.getElementById('qSitLine'),refEl=document.getElementById('qSitRef'),
+        metaEl=document.getElementById('qSitMeta'),barEl=document.getElementById('qSitBar');
+    var total=mins*60,left=total,idx=0,done=false;
+    function fmt(s){var m=Math.floor(s/60),r=s%60;return m+':'+(r<10?'0':'')+r;}
+    function showLine(){
+      if(idx>=lines.length){lineEl.classList.remove('shown');refEl.classList.remove('shown');return;}
+      lineEl.classList.remove('shown');refEl.classList.remove('shown');
+      later(function(){
+        lineEl.textContent='“'+lines[idx][0]+'”';
+        refEl.textContent=lines[idx][1];
+        lineEl.classList.add('shown');refEl.classList.add('shown');
+        idx++;
+      },900);
+    }
+    metaEl.textContent=fmt(left)+' remaining · breathe slowly · leave anytime';
+    showLine();
+    var lineEvery=Math.max(14,Math.floor(total/(lines.length+1)));
+    var elapsed=0;
+    every(function(){
+      if(done) return;
+      left--;elapsed++;
+      barEl.style.width=Math.min(100,(elapsed/total)*100)+'%';
+      metaEl.textContent=left>0?(fmt(left)+' remaining · breathe slowly · leave anytime'):'';
+      if(elapsed%lineEvery===0&&idx<lines.length) showLine();
+      if(left<=0) finishSit(false);
+    },1000);
+    function finishSit(leftEarly){
+      if(done) return;done=true;clearTimers();
+      lineEl.classList.remove('shown');refEl.classList.remove('shown');
+      metaEl.textContent=leftEarly?'You left when you needed to. That is allowed here.':cfg.doneMeta;
+      barEl.style.width='100%';
+      var end=document.getElementById('qSitEnd');
+      end.innerHTML='<section class="q-card">'
+        +label('Pray, or remain')
+        +'<p>Two honest ways to end. Choose either — or neither, and simply go.</p>'
+        +'<div class="q-choices" role="group" aria-label="Pray or remain">'
+        +'<button type="button" class="q-choice" data-end="pray" aria-pressed="false">Pray</button>'
+        +'<button type="button" class="q-choice" data-end="remain" aria-pressed="false">Remain</button>'
+        +'</div><div id="qSitEndText"></div></section>'
+        +carry(cfg.carryBig,cfg.carrySmall);
+      bindBack();
+      end.querySelectorAll('[data-end]').forEach(function(b){
+        b.addEventListener('click',function(){
+          end.querySelectorAll('[data-end]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+          var t=document.getElementById('qSitEndText');
+          var paras=b.getAttribute('data-end')==='pray'?cfg.pray:cfg.remain;
+          var head=b.getAttribute('data-end')==='pray'?cfg.prayLabel:cfg.remainLabel;
+          var out=label(head);
+          paras.forEach(function(p){out+='<p>'+p+'</p>';});
+          t.innerHTML=out;
+        });
+      });
+      end.scrollIntoView({behavior:'smooth',block:'nearest'});
+    }
+    document.getElementById('qSitLeave').addEventListener('click',function(){finishSit(true);});
+    stage.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+
+  /* ---------- WALK · story stops (Zechariah · Pilate and Herod) ---------- */
+  var WALK=silenceData.WALK;
+  var PILATE=silenceData.PILATE;
+  function renderWalkRoom(cfg){
+    roomEl.innerHTML=
+      '<div class="q-room-head"><p class="r-kicker">'+cfg.kicker+'</p>'
+      +'<h2>'+cfg.title+'</h2>'
+      +'<p>'+cfg.intro+'</p></div>'
+      +'<section class="q-card"><div id="qWalkStop"></div>'
+      +'<div class="q-dots" id="qWalkDots" role="group" aria-label="Choose a stop"></div>'
+      +'<div class="q-nav"><button type="button" class="q-btn" id="qWalkPrev">← Back</button>'
+      +'<button type="button" class="q-btn primary" id="qWalkNext">Next stop →</button></div></section>'
+      +'<div id="qWalkEnd"></div>';
+    var stops=cfg.stops,i=0;
+    var dots=document.getElementById('qWalkDots');
+    stops.forEach(function(s,n){
+      var d=document.createElement('button');
+      d.type='button';d.className='q-dot';d.textContent=String(n+1);
+      d.setAttribute('aria-label','Stop '+(n+1)+': '+s.title);
+      d.addEventListener('click',function(){i=n;show();});
+      dots.appendChild(d);
+    });
+    function show(){
+      var s=stops[i];
+      document.getElementById('qWalkStop').innerHTML=
+        '<div class="q-progress"><span>Stop '+(i+1)+' of '+stops.length+'</span><span>'+s.ref+'</span></div>'
+        +'<div class="q-bar" aria-hidden="true"><i style="width:'+((i+1)/stops.length*100)+'%"></i></div>'
+        +'<h3 class="q-stop-ref">'+s.title+'</h3>'
+        +quote(s.quote,s.qref)
+        +label('What happened')+'<p>'+s.what+'</p>'
+        +label('What the silence did')+'<p>'+s.silence+'</p>'
+        +'<div class="q-note">'+label('Sit with this')+'<p>'+s.sit+'</p></div>';
+      dots.querySelectorAll('.q-dot').forEach(function(d,n){d.setAttribute('aria-current',n===i?'true':'false');});
+      document.getElementById('qWalkPrev').disabled=i===0;
+      document.getElementById('qWalkNext').textContent=i===stops.length-1?'Finish the walk':'Next stop →';
+      document.getElementById('qWalkEnd').innerHTML='';
+    }
+    document.getElementById('qWalkPrev').addEventListener('click',function(){if(i>0){i--;show();}});
+    document.getElementById('qWalkNext').addEventListener('click',function(){
+      if(i<stops.length-1){i++;show();scrollRoom();}
+      else{
+        document.getElementById('qWalkEnd').innerHTML=carry(cfg.carryBig,cfg.carrySmall);
+        bindBack();
+        document.getElementById('qWalkEnd').scrollIntoView({behavior:'smooth',block:'nearest'});
+      }
+    });
+    show();
+  }
+
+
+  /* ---------- WAIT · the long wait (Habakkuk · the years between) ---------- */
+  var WAIT=silenceData.WAIT;
+  var YEARS=silenceData.YEARS;
+  function renderWaitRoom(cfg){
+    var html='<div class="q-room-head"><p class="r-kicker">'+cfg.kicker+'</p>'
+      +'<h2>'+cfg.title+'</h2>'
+      +'<p>'+cfg.intro+'</p></div>'
+      +'<section class="q-card">'
+      +label('About the gaps');
+    cfg.about.forEach(function(p){html+='<p>'+p+'</p>';});
+    html+='</section><div class="wait-line">';
+    cfg.nodes.forEach(function(n){
+      html+='<div class="wait-node"><section class="q-card" style="margin-bottom:0">'
+        +'<div class="q-progress"><span>'+n.ref+'</span></div>'
+        +'<h3 class="q-stop-ref">'+n.title+'</h3>'
+        +quote(n.quote,n.qref)
+        +label('What is happening')+'<p>'+n.body+'</p>'
+        +'</section></div>';
+      if(n.gap) html+='<div class="wait-gap'+(n.tall?' tall':'')+'" aria-hidden="true"><span>'+n.gap+'</span></div>';
+    });
+    html+='</div>'+carry(cfg.carryBig,cfg.carrySmall);
+    roomEl.innerHTML=html;
+    bindBack();
+    var nodes=roomEl.querySelectorAll('.wait-node');
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target);}});
+      },{threshold:0.12});
+      nodes.forEach(function(n){io.observe(n);});
+    }else{
+      nodes.forEach(function(n){n.classList.add('seen');});
+    }
+  }
+
+
+  /* ---------- LISTEN · breathing (Elijah · Be still · silence in heaven) ---------- */
+  var LISTEN=silenceData.LISTEN;
+  var BESTILL=silenceData.BESTILL;
+  var HEAVEN=silenceData.HEAVEN;
+  function renderListenRoom(cfg){
+    roomEl.innerHTML=
+      '<div class="q-room-head"><p class="r-kicker">'+cfg.kicker+'</p>'
+      +'<h2>'+cfg.title+'</h2>'
+      +'<p>'+cfg.intro+'</p></div>'
+      +'<section class="night-stage'+(cfg.stageClass?' '+cfg.stageClass:'')+'" aria-label="'+cfg.stageLabel+'">'
+      +'<div class="q-stars" id="qNightStars" aria-hidden="true"></div>'
+      +'<div class="breath-orb" id="qBreathOrb" aria-hidden="true"></div>'
+      +'<p class="breath-word" id="qBreathWord">breathe in… and out…</p>'
+      +'<div class="q-choices" role="group" aria-label="Breathing pace">'
+      +'<button type="button" class="q-choice" id="qBreathToggle" aria-pressed="false">Begin breathing slowly</button>'
+      +'</div>'
+      +'<svg viewBox="0 0 640 150" aria-hidden="true"><path d="M0 150 L150 55 L250 105 L360 30 L470 100 L560 60 L640 110 L640 150 Z" fill="rgba(10,16,32,.75)"/><path d="M0 150 L120 95 L260 130 L420 80 L640 135 L640 150 Z" fill="rgba(6,10,20,.9)"/></svg>'
+      +'</section>'
+      +'<section class="q-card" style="margin-top:26px"><div id="qListenStop"></div>'
+      +'<div class="q-dots" id="qListenDots" role="group" aria-label="Choose a moment"></div>'
+      +'<div class="q-nav"><button type="button" class="q-btn" id="qListenPrev">← Back</button>'
+      +'<button type="button" class="q-btn primary" id="qListenNext">Next moment →</button></div></section>'
+      +'<div id="qListenEnd"></div>';
+    stars(document.getElementById('qNightStars'),80);
+    var orb=document.getElementById('qBreathOrb'),word=document.getElementById('qBreathWord'),
+        toggle=document.getElementById('qBreathToggle'),breathing=false,phase=false;
+    toggle.addEventListener('click',function(){
+      breathing=!breathing;
+      toggle.setAttribute('aria-pressed',breathing?'true':'false');
+      toggle.textContent=breathing?'Rest from breathing':'Begin breathing slowly';
+      orb.classList.toggle('breathing',breathing);
+      clearTimers();
+      if(breathing){
+        word.textContent='breathe in…';
+        every(function(){phase=!phase;word.textContent=phase?'…and out':'breathe in…';},4000);
+      }else{
+        word.textContent='breathe in… and out…';
+      }
+    });
+    var moments=cfg.moments,i=0,dots=document.getElementById('qListenDots');
+    moments.forEach(function(s,n){
+      var d=document.createElement('button');
+      d.type='button';d.className='q-dot';d.textContent=String(n+1);
+      d.setAttribute('aria-label','Moment '+(n+1)+': '+s.title);
+      d.addEventListener('click',function(){i=n;show();});
+      dots.appendChild(d);
+    });
+    function show(){
+      var s=moments[i];
+      document.getElementById('qListenStop').innerHTML=
+        '<div class="q-progress"><span>Moment '+(i+1)+' of '+moments.length+'</span><span>'+s.ref+'</span></div>'
+        +'<div class="q-bar" aria-hidden="true"><i style="width:'+((i+1)/moments.length*100)+'%"></i></div>'
+        +'<h3 class="q-stop-ref">'+s.title+'</h3>'
+        +quote(s.quote,s.qref)
+        +label('Listen for this')+'<p>'+s.body+'</p>';
+      dots.querySelectorAll('.q-dot').forEach(function(d,n){d.setAttribute('aria-current',n===i?'true':'false');});
+      document.getElementById('qListenPrev').disabled=i===0;
+      document.getElementById('qListenNext').textContent=i===moments.length-1?'Finish listening':'Next moment →';
+      document.getElementById('qListenEnd').innerHTML='';
+    }
+    document.getElementById('qListenPrev').addEventListener('click',function(){if(i>0){i--;show();}});
+    document.getElementById('qListenNext').addEventListener('click',function(){
+      if(i<moments.length-1){i++;show();}
+      else{
+        document.getElementById('qListenEnd').innerHTML=carry(cfg.carryBig,cfg.carrySmall);
+        bindBack();
+        document.getElementById('qListenEnd').scrollIntoView({behavior:'smooth',block:'nearest'});
+      }
+    });
+    show();
+  }
+
+
+  /* ---------- batch 3 · mixed OT silences ---------- */
+
+  /* SIT · Aaron (Leviticus 10) */
+  var SIT_AARON=silenceData.SIT_AARON;
+
+  /* WALK · Hannah (1 Samuel 1–2) */
+  var HANNAH=silenceData.HANNAH;
+
+  /* WALK · the Servant (Isaiah 52–53) */
+  var SERVANT=silenceData.SERVANT;
+
+  /* WALK · Amos (Amos 5 · 7) */
+  var AMOS=silenceData.AMOS;
+
+  /* WAIT · Ezekiel (Ezekiel 3–33) */
+  var EZEKIEL=silenceData.EZEKIEL;
+
+  /* LISTEN · Ecclesiastes (Ecclesiastes 3) */
+  var ECCLESIASTES=silenceData.ECCLESIASTES;
+
+
+  /* ---------- batch 4 · mixed silences ---------- */
+
+  /* WALK · Job and his friends (Job 1–3 · 42) */
+  var JOBFRIENDS=silenceData.JOBFRIENDS;
+
+  /* SIT · Lamentations (Lamentations 3 · 5) */
+  var SIT_LAMENTATIONS=silenceData.SIT_LAMENTATIONS;
+
+  /* WAIT · Daniel (Daniel 8–12) */
+  var DANIELWAIT=silenceData.DANIELWAIT;
+
+  /* WAIT · Micah (Micah 3–7) */
+  var MICAHWAIT=silenceData.MICAHWAIT;
+
+  /* LISTEN · Psalm 130 (watchmen for the morning) */
+  var PSALM130=silenceData.PSALM130;
+
+  /* SIT · Psalm 13 (how long?) */
+  var SIT_PSALM13=silenceData.SIT_PSALM13;
+
+  /* ---------- batch 5 · New Testament hiddenness ---------- */
+
+  /* WALK · Mary pondered (Luke 1–2 · John 2, 19 · Acts 1) */
+  var MARYPONDER=silenceData.MARYPONDER;
+
+  /* WALK · Joseph, with no recorded words (Matthew 1–2 · Luke 2) */
+  var JOSEPHWALK=silenceData.JOSEPHWALK;
+
+  /* WAIT · John in prison (Mark 1 · John 3 · Matthew 11 · Mark 6) */
+  var JOHNPRISON=silenceData.JOHNPRISON;
+
+  /* LISTEN · Gethsemane, friends asleep (Matthew 26 · Luke 22) */
+  var GETHSEMANE=silenceData.GETHSEMANE;
+
+  /* LISTEN · Jesus withdrew (Mark 1 · Luke 5 · Matthew 14 · Luke 6 · John 6) */
+  var WITHDREW=silenceData.WITHDREW;
+
+  var RENDER={
+    'sit-psalm88':function(){renderSitRoom(SIT_PSALM88);},
+    'sit-saturday':function(){renderSitRoom(SIT_SATURDAY);},
+    'walk-zechariah':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'Zechariah, <em>muted</em>',
+      intro:'Walk beside an old priest through the months he could not speak — and notice what the silence did in him.',
+      stops:WALK,
+      carryBig:'Nine quiet months —<br>and the first word was blessing.',
+      carrySmall:'God may be tuning your voice in a silence you did not choose. When it returns, let blessing come out first. (Luke 1:64)'});},
+    'walk-pilate':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'Jesus before <em>Pilate and Herod</em>',
+      intro:'The one who answered everyone stops answering — and the silence itself becomes testimony. Walk the trial rooms one by one.',
+      stops:PILATE,
+      carryBig:'He gave no answer —<br>and it was testimony.',
+      carrySmall:'“For this purpose I was born… to bear witness to the truth.” (John 18:37) Silence toward lies, speech toward truth: that was the pattern.'});},
+    'wait-habakkuk':function(){renderWaitRoom({
+      kicker:'Wait through it · the long wait',title:'Habakkuk <em>on the watchtower</em>',
+      intro:'Scroll slowly. The empty stretches are not decoration — they are where most of waiting actually happens.',
+      about:['Habakkuk does not date his waits, so neither do we.',
+             'The spaces below are felt time, not measured years: the ordinary days between one word from God and the next.'],
+      nodes:WAIT,
+      carryBig:'“If it seems slow, wait for it;<br>it will surely come.”',
+      carrySmall:'Habakkuk 2:3. Climb to your watchpost, write the vision plainly, and live by faith in the meantime.'});},
+    'wait-years':function(){renderWaitRoom({
+      kicker:'Wait through it · the long wait',title:'The years <em>between the testaments</em>',
+      intro:'Scroll slowly. Between Malachi and Matthew lie centuries — and a famous label for them that Scripture itself never uses.',
+      about:['Unlike Habakkuk&rsquo;s waits, these gaps really are centuries.',
+             'Malachi is usually dated to the fifth century before Christ, and John the Baptist appears more than four hundred years later. The exact span is debated, which is one reason the popular label should be handled with care.'],
+      nodes:YEARS,
+      carryBig:'Waiting for the consolation of Israel —<br>and then, a voice.',
+      carrySmall:'“My eyes have seen your salvation.” (Luke 2:30) The long wait was real, and so was the God who was never absent from it.'});},
+    'listen-elijah':function(){renderListenRoom({
+      kicker:'Listen · breathing at night',title:'Elijah and <em>the sheer silence</em>',
+      intro:'Stand on the mountain at night. Breathe slowly with the light, and move through the moments one by one — wind, earthquake, fire, and then something quieter.',
+      stageClass:'',stageLabel:'Breathing on the mountain',moments:LISTEN,
+      carryBig:'After the fire,<br>the sound of sheer silence.',
+      carrySmall:'God may not be in the noise you expected. Wrap your face, step to the cave&rsquo;s mouth, and listen for the quiet. (1 Kings 19:12)'});},
+    'listen-bestill':function(){renderListenRoom({
+      kicker:'Listen · breathing at dawn',title:'Be still — <em>spoken into chaos</em>',
+      intro:'Psalm 46&rsquo;s famous command is not spoken into calm. Breathe slowly, and listen to the whole psalm around it — collapsing mountains, raging nations, and a river that makes glad.',
+      stageClass:'dawn',stageLabel:'Breathing at dawn',moments:BESTILL,
+      carryBig:'“Be still, and know<br>that I am God.”',
+      carrySmall:'Psalm 46:10 — let go, cease striving. “The LORD of hosts is with us; the God of Jacob is our fortress.” (Psalm 46:11)'});},
+    'listen-heaven':function(){renderListenRoom({
+      kicker:'Listen · breathing in heaven&rsquo;s quiet',title:'Silence in heaven — <em>half an hour</em>',
+      intro:'The loudest book in the Bible stops for about half an hour, and the prayers of God&rsquo;s people rise inside the quiet. Breathe slowly through the noise, the cry, and the pause.',
+      stageClass:'heaven',stageLabel:'Breathing in the silence of heaven',moments:HEAVEN,
+      carryBig:'“There was silence in heaven<br>for about half an hour.”',
+      carrySmall:'Revelation 8:1. And inside it: “The smoke of the incense, with the prayers of the saints, rose before God.” (Revelation 8:4)'});},
+    'sit-aaron':function(){renderSitRoom(SIT_AARON);},
+    'walk-hannah':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'Hannah, <em>lips moving</em>',
+      intro:'Walk with a woman whose prayer made no sound — provoked for years, misread by the priest, and heard by God.',
+      stops:HANNAH,
+      carryBig:'Her lips moved, and no sound came out —<br>and heaven heard every word.',
+      carrySmall:'“I have been pouring out my soul before the LORD.” (1 Samuel 1:15) Silent prayer is still prayer, and it is still heard.'});},
+    'walk-servant':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'The Servant who <em>opened not his mouth</em>',
+      intro:'Walk the song of Isaiah 53 slowly. And hear this first: his silence was borne for others — it is never a command for you to endure harm silently.',
+      stops:SERVANT,
+      carryBig:'He opened not his mouth —<br>so that the silenced could speak.',
+      carrySmall:'Isaiah 53:7 is a gift to receive, not a gag to obey. If you are being harmed, telling someone and seeking safety is faithfulness, not failure.'});},
+    'walk-amos':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'Amos and <em>the prudent silence</em>',
+      intro:'Walk the line Amos walked: when silence is wisdom in an evil time, and when it is surrender to the powerful.',
+      stops:AMOS,
+      carryBig:'Prudent silence, yes —<br>but never at Amaziah&rsquo;s orders.',
+      carrySmall:'“The prudent will keep silent in such a time” (Amos 5:13) — and the same Amos refused to stop prophesying (7:14–15). Discern the season; do not take the gag.'});},
+    'wait-ezekiel':function(){renderWaitRoom({
+      kicker:'Wait through it · the long wait',title:'Ezekiel, <em>bound and sealed</em>',
+      intro:'Scroll slowly. A prophet shut in his house, his tongue stilled, preaching in signs — for years, until the city falls.',
+      about:['Ezekiel dates his own waits, so the gaps below follow his dates: called in the fifth year of exile, mouth opened in the twelfth.',
+             'His silence was never total — words were given along the way. What was bound was his freedom to reprove at will. The spaces below are the years inside that binding.'],
+      nodes:EZEKIEL,
+      carryBig:'Bound for years —<br>and then, breath for dry bones.',
+      carrySmall:'“I will cause breath to enter you, and you shall live.” (Ezekiel 37:5) The sealed mouth was not the end of the story.'});},
+    'listen-ecclesiastes':function(){renderListenRoom({
+      kicker:'Listen · breathing through the seasons',title:'A time <em>to keep silence</em>',
+      intro:'Breathe slowly through the Preacher&rsquo;s poem, pair by pair — until silence and speaking each take their season.',
+      stageClass:'season',stageLabel:'Breathing through the seasons',moments:ECCLESIASTES,
+      carryBig:'“A time to keep silence,<br>and a time to speak.”',
+      carrySmall:'Ecclesiastes 3:7. Wisdom is not choosing one forever; it is discerning which season you are in.'});},
+    'walk-job-friends':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'Job&rsquo;s friends, <em>seven days</em>',
+      intro:'Walk with three friends who did the best thing first — sat in the ashes and said nothing — and then undid it with explanations.',
+      stops:JOBFRIENDS,
+      carryBig:'Seven days of silence —<br>and God called the lament right.',
+      carrySmall:'“You have not spoken of me what is right, as my servant Job has.” (Job 42:7) Presence before explanation. Lament before theory.'});},
+    'sit-lamentations':function(){renderSitRoom(SIT_LAMENTATIONS);},
+    'wait-daniel':function(){renderWaitRoom({
+      kicker:'Wait through it · the long wait',title:'Daniel, sealed — <em>no timetable</em>',
+      intro:'Scroll slowly. A prophet who understood empires could not understand his own vision — and was told to seal it, rest, and go his way.',
+      about:['Daniel&rsquo;s gaps are not measured in years he could count down. The book was sealed, and the end was not dated for him.',
+             'The spaces below are the shape of that waiting: heard, delayed, refused a timetable, and promised rest. No dates will be decoded here.'],
+      nodes:DANIELWAIT,
+      carryBig:'“Go your way till the end…<br>you shall rest, and shall stand.”',
+      carrySmall:'Daniel 12:13. You may not be given the timetable. You are given a place to stand at the end of the days.'});},
+    'wait-micah':function(){renderWaitRoom({
+      kicker:'Wait through it · the long wait',title:'Micah, <em>waiting in the dark</em>',
+      intro:'Scroll slowly. A prophet who announced God&rsquo;s hidden face, saw plowshares centuries away, and learned to wait in the darkness.',
+      about:['Micah&rsquo;s waits run on two clocks: judgment near at hand, and peace generations away.',
+             'The spaces below hold both — the years between the warning and the wonder, lived out in justice, kindness, and a humble walk.'],
+      nodes:MICAHWAIT,
+      carryBig:'“I will look to the LORD;<br>I will wait for the God of my salvation.”',
+      carrySmall:'Micah 7:7. “When I sit in darkness, the LORD will be a light to me.” (7:8) The darkness is real. So is the light.'});},
+    'listen-psalm130':function(){renderListenRoom({
+      kicker:'Listen · breathing before dawn',title:'Watchmen <em>for the morning</em>',
+      intro:'Breathe slowly through Psalm 130 — from the depths, through forgiveness, into a waiting more certain than watchmen watching for dawn.',
+      stageClass:'dawn',stageLabel:'Breathing before dawn',moments:PSALM130,
+      carryBig:'“My soul waits for the Lord<br>more than watchmen for the morning.”',
+      carrySmall:'Psalm 130:6. Watchmen cannot hurry the sun. They only stay awake, knowing it comes. Stay awake with them.'});},
+    'sit-psalm13':function(){renderSitRoom(SIT_PSALM13);},
+    'walk-mary':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'Mary, <em>pondering</em>',
+      intro:'Walk with a mother who received the loudest news in the world and kept it, twice, quietly in her heart — pondering as active work, not passivity.',
+      stops:MARYPONDER,
+      carryBig:'“Let it be to me<br>according to your word.”',
+      carrySmall:'Luke 1:38. And when the pieces do not fit yet: “Mary treasured up all these things, pondering them in her heart.” (Luke 2:19)'});},
+    'walk-joseph':function(){renderWalkRoom({
+      kicker:'Walk it · story stops',title:'Joseph, <em>with no recorded words</em>',
+      intro:'Walk with a man the Gospels tell entirely through his actions — dreams, obedience, protection. No recorded words does not mean no words; it means we are shown his hands, not his speeches.',
+      stops:JOSEPHWALK,
+      carryBig:'“He rose and took the child<br>and his mother by night.”',
+      carrySmall:'Matthew 2:14. Quiet obedience, at cost, in the dark — heaven noticed, even if no speech was recorded.'});},
+    'wait-john':function(){renderWaitRoom({
+      kicker:'Wait through it · the long wait',title:'John <em>in prison</em>',
+      intro:'Scroll slowly. The voice in the wilderness ends in a cell, sending one question into the silence: are you the one, or shall we look for another?',
+      about:['The Gospels do not date John&rsquo;s prison days, so the gaps below are felt time, not measured months.',
+             'Mark tells of John&rsquo;s death as a flashback; here the question of Matthew 11 comes before the burial, in the order John lived them. His question is never shamed in this room.'],
+      nodes:JOHNPRISON,
+      carryBig:'“He must increase,<br>but I must decrease.”',
+      carrySmall:'John 3:30 — spoken in joy, before the cell. And from the cell, his question was answered, not rebuked. Yours will be met the same way.'});},
+    'listen-gethsemane':function(){renderListenRoom({
+      kicker:'Listen · breathing in the garden',title:'Gethsemane, <em>friends asleep</em>',
+      intro:'Breathe slowly through the garden at night: a request for company, a prayer no voice answers, friends who cannot stay awake — and resolve. Stay awake with him a little while.',
+      stageClass:'',stageLabel:'Breathing in the garden at night',moments:GETHSEMANE,
+      carryBig:'“Not as I will,<br>but as you will.”',
+      carrySmall:'Matthew 26:39. And his request still stands, gentle as ever: “Remain here, and watch with me.” (Matthew 26:38)'});},
+    'listen-withdrew':function(){renderListenRoom({
+      kicker:'Listen · breathing in lonely places',title:'Jesus <em>withdrew</em>',
+      intro:'Breathe slowly through a pattern, gathered from across the Gospels: again and again, at the height of demand, Jesus leaves for lonely places. His silences were chosen, and they were prayer.',
+      stageClass:'dawn',stageLabel:'Breathing before dawn',moments:WITHDREW,
+      carryBig:'“He would withdraw to<br>desolate places and pray.”',
+      carrySmall:'Luke 5:16. If he needed quiet, you are allowed to need it too — before dawn, after success, in grief, before choosing.'});}
+  };
+  cards.forEach(function(card){
+    card.addEventListener('click',function(){
+      var key=card.getAttribute('data-room');
+      cards.forEach(function(c){c.setAttribute('aria-pressed',c===card?'true':'false');});
+      clearTimers();
+      roomEl.hidden=false;
+      try{history.replaceState(null,'','#'+key);}catch(_){}
+      RENDER[key]();
+      scrollRoom();
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&!view.hidden){
+      var leave=document.getElementById('qSitLeave');
+      if(leave) leave.click();
+    }
+  });
+  window.addEventListener('pagehide',clearTimers);
+  /* deep link: /seeds/follow-the-silence/#walk-joseph */
+  var dm=(window.location.hash||'').match(/^#((?:sit|walk|wait|listen)-[a-z0-9-]+)$/);
+  if(dm&&RENDER[dm[1]]){
+    cards.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-room')===dm[1]?'true':'false');});
+    roomEl.hidden=false;RENDER[dm[1]]();
+  }
+})();
+</script>

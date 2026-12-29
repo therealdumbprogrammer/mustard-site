@@ -15,6 +15,8 @@ prototype) and `follow-the-number/numbers.json`
 (19 numbers, 158 stops, extracted faithfully from the combined
 prototype) and `follow-the-word/words.json`
 (32 words, 248 verse stops, extracted faithfully from the combined
-prototype).
+prototype) and `follow-the-silence/silences.json`
+(26 silences in four rooms — sit/walk/wait/listen — extracted
+faithfully from the combined prototype).
 
 Simulators: `simulators/simulators.json` (21 chunks + 2 collections metadata), `simulators/views/*.html` (view markup fragments extracted faithfully from the combined prototype), `simulators/chunks/*.json` (shared-engine chunk beats).
