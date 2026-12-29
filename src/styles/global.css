@@ -384,6 +384,11 @@
   .packet.clay .packet-inner{color:#fbf0e2;border-color:rgba(251,240,226,.55)}
   .packet.clay .p-foot{border-top-color:rgba(251,240,226,.35)}
   @media (max-width:760px){.featured.four{grid-template-columns:1fr;justify-items:center}}
+  /* seed 07 packet (ledger) */
+  .packet.ledger{background:linear-gradient(165deg,#2e5a4e 0%,#1e4a42 58%,#14332f 100%);box-shadow:0 30px 60px rgba(20,51,47,.36),0 6px 16px rgba(20,51,47,.24);transform:rotate(-1.8deg)}
+    .packet.ledger:hover{transform:rotate(0deg) translateY(-6px)}
+    .packet.ledger .packet-inner{color:#eaf2e4;border-color:rgba(234,242,228,.55)}
+    .packet.ledger .p-foot{border-top-color:rgba(234,242,228,.35)}
   /* seed 05 packet (five seeds, as in the wired prototype) */
   /* seed 06 packet (dawn) */
   .packet.dawn{background:linear-gradient(165deg,#6a5578 0%,#5a4668 55%,#3a2f4a 100%);box-shadow:0 30px 60px rgba(58,47,74,.36),0 6px 16px rgba(58,47,74,.24);transform:rotate(1.6deg)}
