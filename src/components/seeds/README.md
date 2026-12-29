@@ -4,4 +4,6 @@ The interactive part of each seed lives here as an Astro component,
 one per seed slug (e.g. `CheckForward.astro` for
 `src/content/seeds/check-forward.md`). Components: `IsItInTheBible.astro` (seed 01) and `WalkWithThem.astro`
 (seed 02; styles scoped under `#view-walk`, data from
-`src/data/walk-with-them/walks.json`).
+`src/data/walk-with-them/walks.json`), and `FollowThePromise.astro`
+(seed 03; styles scoped under `#view-promise`, data from
+`src/data/follow-the-promise/threads.json`).

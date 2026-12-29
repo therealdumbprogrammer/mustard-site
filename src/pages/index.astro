@@ -9,6 +9,7 @@ const seeds = (await getCollection('seeds'))
 const featured = seeds.filter((s) => s.data.featured && s.data.status === 'live');
 const seed01 = featured.find((s) => s.id === 'is-it-in-the-bible') ?? featured[0];
 const seed02 = featured.find((s) => s.id === 'walk-with-them');
+const seed03 = featured.find((s) => s.id === 'follow-the-promise');
 ---
 <BaseLayout title="mustard. — planted in His Word, grown for His glory" description={home.data.description}>
 <!-- ============ HERO ============ -->
@@ -137,9 +138,9 @@ const seed02 = featured.find((s) => s.id === 'walk-with-them');
     <div class="wrap">
       <p class="eyebrow reveal">the garden</p>
       <h2 class="reveal">come and see <span class="serif">what&rsquo;s growing here.</span></h2>
-      <p class="lede reveal">Welcome in. Take your time — two seeds are growing here now: one to guess and check, one to walk slowly. Explore Scripture, one small seed at a time.</p>
+      <p class="lede reveal">Welcome in. Take your time — three seeds are growing here now: one to guess and check, one to walk slowly, one to follow a promise from the day it was spoken to the day it is fulfilled — and a door, simulators, where you step inside a feast, a day, a choice. Explore Scripture, one small seed at a time.</p>
 
-      <div class="featured two">
+      <div class="featured three">
         <div class="seed-feature">
           <a class="packet reveal" href={`/seeds/${seed01.id}/`} aria-label="Seed 01 — Is it actually in the Bible? Start guessing.">
             <span class="packet-inner">
@@ -190,6 +191,32 @@ const seed02 = featured.find((s) => s.id === 'walk-with-them');
             <p>Abraham leaves Ur with a promise; Jacob wrestles until daybreak and limps home renamed; Joseph is sold by his brothers and learns to forgive; Joshua crosses the Jordan and says “choose this day”; Ruth clings to Naomi and gleans her way home; Elisha heals water and feeds an enemy army; Jeremiah weeps over a city that will not listen; Daniel stays put while empires change; Stephen barely leaves one city. Choose who to walk with — twenty-five walks through Scripture, stop by stop, at walking pace.</p>
             <span class="status-pill"><i aria-hidden="true"></i>seed 02 · now growing</span>
             <div><a class="seed-cta" href={`/seeds/${seed02.id}/`}>Start walking <span aria-hidden="true">→</span></a></div>
+          </div>
+        </div>
+        )}
+
+        {seed03 && (
+        <div class="seed-feature">
+          <a class="packet night reveal" href={`/seeds/${seed03.id}/`} aria-label="Seed 03 — Follow the promise. Forty-two threads, stop by stop. Start following.">
+            <span class="packet-inner">
+              <span class="p-brand">mustard. · seed 03</span>
+              <svg viewBox="0 0 120 110" aria-hidden="true">
+                <g fill="#f7ecc8"><circle cx="22" cy="20" r="2.2"/><circle cx="48" cy="12" r="1.7"/><circle cx="76" cy="18" r="2.4"/><circle cx="98" cy="10" r="1.6"/><circle cx="34" cy="36" r="1.5"/><circle cx="64" cy="32" r="1.9"/><circle cx="90" cy="38" r="1.5"/><circle cx="106" cy="28" r="2"/></g>
+                <path d="M14 92 C 38 66, 58 84, 76 58 C 88 42, 98 40, 106 30" fill="none" stroke="#e8b94e" stroke-width="3.2" stroke-dasharray="1 8" stroke-linecap="round"/>
+                <g fill="#fbf6e9" stroke="#16233a" stroke-width="2.4"><circle cx="14" cy="92" r="7"/><circle cx="58" cy="76" r="7"/><circle cx="106" cy="30" r="7"/></g>
+                <g fill="#16233a" font-family="Outfit,sans-serif" font-size="8.5" font-weight="700" text-anchor="middle"><text x="14" y="95">1</text><text x="58" y="79">2</text><text x="106" y="33">3</text></g>
+                <ellipse cx="60" cy="102" rx="36" ry="6" fill="#f4ecd7" opacity=".16"/>
+              </svg>
+              <span class="p-title long">follow<br>the promise</span>
+              <span class="p-sub">forty-two threads, stop by stop</span>
+              <span class="p-foot">traverse · read · see fulfilment</span>
+            </span>
+          </a>
+          <div class="featured-copy reveal">
+            <h3>Follow <span class="serif">the promise</span></h3>
+            <p>A promise is spoken under the stars, echoed for centuries, and fulfilled in ways nobody at the first stop could have pictured. Forty-two threads are open — the full catalogue, complete — bookended by the Bible’s first promise and its last hope — the seed of the woman, Abraham’s seed, David’s throne, the new covenant, the Spirit poured out, Jerusalem’s fall, exile and diaspora, the suffering servant, “I will be with you,” the temple destroyed and rebuilt, Babylon’s fall, Bethlehem, the forerunner, resurrection hope, Immanuel, the king on a donkey, the pierced one, the prophet like Moses, Melchizedek priest forever, the northern kingdom’s fall, Nineveh, Tyre, Edom, the day of the LORD, the land promise, blessing to the nations, rest, forgiveness, fruitfulness, seek and find, light to the nations, the resurrection of the Messiah, death swallowed up, every knee bowing, the knowledge of the LORD filling the earth, return and restoration, the marriage supper, God our shepherd, refuge and fortress, the Father of the fatherless, covenant blessings and curses, and the new creation. Traverse any line stop by stop; every reference opens right here.</p>
+            <span class="status-pill"><i aria-hidden="true"></i>seed 03 · now growing</span>
+            <div><a class="seed-cta" href={`/seeds/${seed03.id}/`}>Follow the thread <span aria-hidden="true">→</span></a></div>
           </div>
         </div>
         )}
