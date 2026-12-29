@@ -384,6 +384,11 @@
   .packet.clay .packet-inner{color:#fbf0e2;border-color:rgba(251,240,226,.55)}
   .packet.clay .p-foot{border-top-color:rgba(251,240,226,.35)}
   @media (max-width:760px){.featured.four{grid-template-columns:1fr;justify-items:center}}
+  /* seed 05 packet (five seeds, as in the wired prototype) */
+  .packet.indigo{background:linear-gradient(165deg,#3d4a7a 0%,#2e3a63 58%,#1f2947 100%);box-shadow:0 30px 60px rgba(31,41,71,.36),0 6px 16px rgba(31,41,71,.26);transform:rotate(-1.6deg)}
+  .packet.indigo:hover{transform:rotate(0deg) translateY(-6px)}
+  .packet.indigo .packet-inner{color:#eef0fb;border-color:rgba(238,240,251,.55)}
+  .packet.indigo .p-foot{border-top-color:rgba(238,240,251,.35)}
 
   .seed-cta{
     margin-top:26px;display:inline-flex;align-items:center;gap:10px;text-decoration:none;
