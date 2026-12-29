@@ -9,6 +9,8 @@ from the combined prototype) and `follow-the-promise/threads.json`
 prototype) and `follow-the-place/places.json` (35 places, 236 stops,
 extracted faithfully from the combined prototype) and `follow-the-name/names.json`
 (39 names, 256 stops, extracted faithfully from the combined
+prototype) and `follow-the-question/questions.json`
+(37 questions, 229 stops, extracted faithfully from the combined
 prototype).
 
 Simulators: `simulators/simulators.json` (21 chunks + 2 collections metadata), `simulators/views/*.html` (view markup fragments extracted faithfully from the combined prototype), `simulators/chunks/*.json` (shared-engine chunk beats).

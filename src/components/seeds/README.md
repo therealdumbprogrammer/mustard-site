@@ -10,4 +10,6 @@ one per seed slug (e.g. `CheckForward.astro` for
 `FollowThePlace.astro` (seed 04; styles scoped under `#view-place`,
 data from `src/data/follow-the-place/places.json`), and `FollowTheName.astro`
 (seed 05; styles scoped under `#view-name`, data from
-`src/data/follow-the-name/names.json`).
+`src/data/follow-the-name/names.json`), and `FollowTheQuestion.astro`
+(seed 06; styles scoped under `#view-question`, data from
+`src/data/follow-the-question/questions.json`).

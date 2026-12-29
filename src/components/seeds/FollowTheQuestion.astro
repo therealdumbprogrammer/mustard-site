@@ -1,0 +1,520 @@
+---
+import questionData from '../../data/follow-the-question/questions.json';
+const questionList = questionData.questions.map((q) => q.name).join(', ');
+---
+<!-- Seed 06 — Follow the question. Ported from the combined mustard.
+     prototype; data in src/data/follow-the-question/questions.json
+     (37 questions, 229 stops, catalogue complete). Prayer theme:
+     Hear, Sit, Reflect, Pray, Carry. Stateless: reflection is
+     private, unscored, unstored and unshared. -->
+<div id="view-question">
+<header class="p-hero">
+  <div class="p-top">
+    <a class="p-mark" href="/"><i aria-hidden="true"></i>mustard.</a>
+    <nav class="p-links" aria-label="Question navigation">
+      <a href="/">home</a><a href="/seeds/follow-the-name/">seed 05</a><a href="/simulators/">simulators</a>
+    </nav>
+  </div>
+  <p class="p-kicker">seed 06 · follow the question</p>
+  <h1>sit with it,<br><em>in prayer.</em></h1>
+  <p class="p-lede">Some questions in Scripture are not asking for information. They are asking for you. Choose one, follow it stop by stop — then slow right down: hear it, sit with it, reflect, pray it back, and carry one line into your day.</p>
+  <svg class="p-hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110 C 240 40, 480 130, 760 84 C 1020 42, 1240 116, 1440 70 L1440 190 L0 190 Z" fill="rgba(251,246,233,.35)"/>
+    <path d="M0 150 C 260 92, 520 168, 820 128 C 1080 94, 1280 156, 1440 124 L1440 190 L0 190 Z" fill="#fbf6e9"/>
+  </svg>
+</header>
+
+<main>
+  <section class="p-card" id="qPicker" aria-label="Choose a question">
+    <h2>Choose a question · thirty-seven open · catalogue complete</h2>
+    <p>Batch one opens four questions to pray with: <strong>“Where are you?”</strong> — God calling to a hiding man, examination without shame. <strong>“How long, O LORD?”</strong> — lament brought to God, never hurried out of. <strong>“Whom shall I send?”</strong> — heaven’s question over a cleansed prophet. And <strong>“Who do you say I am?”</strong> — Jesus turning from the crowds to you. Batch two adds <strong>“Do you love me?”</strong> — Peter restored by the charcoal fire; <strong>“What do you want me to do for you?”</strong> — thrones for the brothers, sight for Bartimaeus; <strong>“Why have you forsaken me?”</strong> — lament at the cross, never rushed; and <strong>“Can these bones live?”</strong> — “O Lord GOD, you know.” Batch three adds four God asks: <strong>“Where is your brother?”</strong> — the keeper question; <strong>“What have you done?”</strong> — past blame, toward confession; <strong>“What are you doing here, Elijah?”</strong> — rest before assignment; and <strong>“Do you do well to be angry?”</strong> — Jonah’s unanswered ending, left open. Batch four adds five humans asking — bring your own question to God, as they did: <strong>“How will this be?”</strong> — Mary’s wonder, answered with overshadowing; <strong>“How shall I know this?”</strong> — Zechariah’s demand for certainty, answered with silence, then song; <strong>“How can these things be?”</strong> — Nicodemus by night; <strong>“What must I do to inherit eternal life?”</strong> — one thing lacking; and <strong>“Who is my neighbour?”</strong> — mercy on the Jericho road. Batch five adds six Jesus asks — answer Him personally: <strong>“What are you seeking?”</strong> — come and see, stay, and be found weeping like Mary; <strong>“Do you want to be healed?”</strong> — “Sir, I have no one,” grace before the right words, and never blame for the still-sick; <strong>“Why are you so afraid?”</strong> — rescue first, question after, His hand before His words; <strong>“Who touched me?”</strong> — the whole truth told trembling, dignity restored in public; <strong>“Do you believe this?”</strong> — Martha’s confession through grief, Jesus weeping at the tomb; and <strong>“Where are the nine?”</strong> — turning back in praise, gratitude without guilt. Batch six adds seven from the prophets and the trial: <strong>“What does the LORD require of you?”</strong> — justice, mercy, humility, no bargaining; <strong>“Who has believed our report?”</strong> — the suffering servant, astonishment before comfort; <strong>“How long shall I cry for help?”</strong> — Habakkuk’s argument, watchtower and song, lament prayed all the way through; <strong>“How long shall it be?”</strong> — Daniel waiting without understanding, and resting; <strong>“How long will you have no mercy?”</strong> — intercession for a ruined city; <strong>“Are you the King of the Jews?”</strong> — allegiance to a disarmed King; and <strong>“What is truth?”</strong> — staying in the room Pilate left. Batch seven completes the catalogue — lament and remaining, prayed without tidying: <strong>“How long, O Lord?”</strong> — the martyrs, robes and rest; <strong>Job’s questions</strong> — and God’s questions back, unexplained; <strong>“Why does the way of the wicked prosper?”</strong> — envy confessed, nearness recovered; <strong>“Unless I see”</strong> — Thomas and Philip, met not mocked; <strong>“Why do you hide your face?”</strong> — Psalm 88’s darkness, honoured to the end; <strong>“Who are you, Lord?”</strong> — Saul and Ananias, both answered with a calling; and <strong>“Lord, to whom shall we go?”</strong> — Peter staying, the catalogue’s last word. Whether God asks, a human asks, or Jesus asks, the path is the same: hear the question in its Scripture moment, sit with it in quiet, reflect privately — nothing scored, stored, or shared — pray it back in words drawn from the passage, and carry one line with you. Filter by who asks, or search, then tap a question to begin below.</p>
+    <div class="filter-row" id="qFilters" role="group" aria-label="Filter questions by who asks">
+      <div class="thread-search">
+        <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="M16 16 L21.5 21.5"></path></svg></span>
+        <input id="qSearch" type="search" placeholder="Search — love me, bones…" aria-label="Search questions" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="search-clear" id="qSearchClear" aria-label="Clear search" hidden>×</button>
+      </div>
+    </div>
+    <p class="picker-status" id="qPickerStatus" aria-live="polite"></p>
+    <div class="place-grid" id="qGrid"></div>
+    <p class="picker-empty" id="qPickerEmpty" hidden>No question by that search yet.<button type="button" id="qPickerEmptyClear">Clear search</button></p>
+  </section>
+
+  <section class="p-card" id="qStage" aria-label="Question journey">
+    <h2 id="qHead">Question 1 of 37</h2>
+    <p id="qIntro"></p>
+    <p class="modern-line" id="qLang"></p>
+
+    <div class="scene" style="margin-top:20px">
+      <svg viewBox="0 0 720 260" aria-hidden="true">
+        <circle cx="628" cy="48" r="20" fill="#f2c14e" opacity=".9"/>
+        <circle cx="628" cy="48" r="38" fill="#f2c14e" opacity=".18"/>
+        <path d="M0 214 C 160 178, 320 226, 480 196 C 580 178, 660 196, 720 184 L720 260 L0 260 Z" fill="#3c4f35"/>
+        <path d="M0 238 C 200 210, 420 248, 720 222 L720 260 L0 260 Z" fill="#2c3d28"/>
+        <text id="qGlyph" x="360" y="58" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="42" fill="#fbf6e9"></text>
+        <text id="qGlyphSub" x="360" y="84" text-anchor="middle" font-family="Outfit,system-ui,sans-serif" font-size="14" letter-spacing="2" fill="#e8b94e"></text>
+        <g id="qLayers" transform="translate(28,20) scale(0.92)"></g>
+      </svg>
+      <div class="cap" id="qCap"></div>
+    </div>
+
+    <div class="eras" id="qEras" aria-label="Eras of this question"></div>
+    <div class="line-wrap" id="qLine">
+      <div class="bands" id="qBands" aria-hidden="true"></div>
+      <div class="track" aria-hidden="true"></div>
+      <div class="fill" id="qFill" aria-hidden="true"></div>
+    </div>
+    <p class="scale-note">The line is a journey, not a ruler — stops are schematic, not to scale. There is no hurry here; the question will wait for you.</p>
+
+    <div class="progress"><span id="qProg">Stop 1 of 7</span><span id="qEraNow"></span></div>
+    <div class="bar" aria-hidden="true"><i id="qBar"></i></div>
+
+    <div id="qStop" aria-live="polite"></div>
+
+    <div class="nav">
+      <button type="button" id="qPrev">← Previous</button>
+      <button type="button" class="next" id="qNext">Next stop →</button>
+    </div>
+    <button type="button" class="pray-cta" id="qPrayCta">Sit with this question in prayer →</button>
+  </section>
+
+  <section class="p-card prayer" id="qPrayer" hidden aria-label="Pray with this question">
+    <div class="pray-steps" id="qPraySteps" aria-hidden="true"></div>
+    <div id="qPrayerBody" aria-live="polite"></div>
+  </section>
+
+  <section class="p-card">
+    <h2>How to sit with a question</h2>
+    <p class="p-verse">“Be still, and know that I am God.” — Psalm 46:10</p>
+    <p>This seed is slower than the others, on purpose. Follow the question stop by stop first — every verse opens here, with who asked, whom, and why. Then enter the prayer: <strong>hear</strong> the question, <strong>sit</strong> with it in quiet (a breathing beat is offered, never required), <strong>reflect</strong> with one gentle prompt — tap if it helps, change your mind freely; it is never scored, stored, or shared — <strong>pray it back</strong> in a short written prayer drawn from the passage, lament staying lament, and <strong>carry</strong> one Scripture line into your day. The badge on each card is a flat readout of how the question stands at that stop.</p>
+    <div class="legend" aria-label="Badge meanings">
+      <span class="badge god">God asks</span>
+      <span class="badge human">Human asks</span>
+      <span class="badge jesus">Jesus asks</span>
+      <span class="badge answered">Answered</span>
+      <span class="badge withheld">Withheld</span>
+      <span class="badge lament">Lament</span>
+      <span class="badge echoed">Echoed</span>
+    </div>
+    <p style="margin-top:14px"><strong>God asks</strong> — examination without shame; He seeks, He does not trap. <strong>Human asks</strong> — bring your own question to God, as they did. <strong>Jesus asks</strong> — answer Him personally. <strong>Answered</strong> — the text gives a reply. <strong>Withheld</strong> — heaven waits, and the waiting is part of the story. <strong>Lament</strong> — grief prayed, not shamed. <strong>Echoed</strong> — the question sounds again, centuries later, in a new key.</p>
+  </section>
+</main>
+
+<footer class="p-foot">
+  <p><span class="serif">“Be still, and know that I am God.”</span><br>Psalm 46:10 · mustard. — small seeds, planted in His Word, grown for His glory.</p>
+</footer>
+</div>
+<style is:global>
+/* ---------- seed view: Follow the question ---------- */
+  #view-question{--p-cream:#fbf6e9;--p-cream2:#f4ecd7;--p-card:#fffdf4;--p-ink:#2e4230;--p-soft:#5a6d5b;--p-green:#7a9b76;--p-deep:#2f4531;--p-mustard:#d9a441;--p-line:rgba(47,69,49,.16);--p-night1:#2a3a2e;--p-night2:#5a6b45;--p-flat:#efe8d2;--p-choice:#fff;--p-choice-line:rgba(47,69,49,.5);background:var(--p-cream);color:var(--p-ink);min-height:100svh}
+  @media(prefers-color-scheme:dark){#view-question{--p-cream:#16211a;--p-cream2:#223626;--p-card:#223328;--p-ink:#f0e9d4;--p-soft:#b9c4ae;--p-green:#8fb487;--p-deep:#dfe8cf;--p-line:rgba(240,233,212,.18);--p-flat:#2b3d2e;--p-choice:#33493a;--p-choice-line:rgba(240,233,212,.55)}}
+  #view-question[hidden]{display:none!important}
+  #view-question .p-hero{position:relative;overflow:hidden;text-align:center;padding:14px 20px 84px;background:linear-gradient(180deg,var(--p-night1),var(--p-night2) 62%,var(--p-cream));color:#f4ecd7}
+  #view-question .p-hero .stars{position:absolute;inset:0;pointer-events:none}
+  #view-question .p-hero .stars i{position:absolute;border-radius:50%;background:#f7ecc8;opacity:.85}
+  #view-question .p-top{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:14px;max-width:960px;margin:0 auto}
+  #view-question .p-mark{font-size:21px;font-weight:600;letter-spacing:-.02em;display:inline-flex;gap:8px;align-items:center;color:#f4ecd7;text-decoration:none;padding:10px 2px;min-height:44px}
+  #view-question .p-mark i{width:9px;height:9px;border-radius:50% 50% 50% 4px;background:var(--p-mustard);transform:rotate(45deg)}
+  #view-question .p-links{display:flex;gap:4px;font-size:14.5px;white-space:nowrap}
+  #view-question .p-links a{color:rgba(244,236,215,.85);text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+  #view-question .p-links a:hover{text-decoration:underline;text-underline-offset:4px}
+  #view-question a:focus-visible,#view-question button:focus-visible{outline:3px solid var(--p-mustard);outline-offset:2px}
+  #view-question .p-kicker{position:relative;z-index:2;margin:18px 0 0;font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#e8b94e}
+  #view-question h1{position:relative;z-index:2;font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(34px,7vw,56px);line-height:1.06;margin:14px auto;color:#fbf6e9}
+  #view-question h1 em{font-style:italic}
+  #view-question .p-lede{position:relative;z-index:2;max-width:560px;margin:0 auto;color:rgba(244,236,215,.88);font-size:17px;line-height:1.65;font-weight:300}
+  #view-question .p-hills{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:96px;display:block}
+  #view-question main{max-width:780px;margin:-44px auto 0;padding:0 18px 70px;position:relative;z-index:2;background:transparent}
+  #view-question section{padding:0}
+  #view-question .p-card{background:var(--p-card);border:1px solid var(--p-line);border-radius:28px;padding:clamp(22px,5vw,34px);box-shadow:0 18px 44px rgba(47,69,49,.10);margin-bottom:26px}
+  #view-question .p-card h2{margin:0 0 8px;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--p-green)}
+  #view-question .p-card p{color:var(--p-soft);line-height:1.7;font-weight:300;font-size:16.5px;margin:0}
+  #view-question .p-card p+p{margin-top:10px}
+  #view-question .p-verse{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:19px!important;color:var(--p-ink)!important}
+  /* badges: flat readouts, never buttons */
+  #view-question .badge{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--p-flat);color:var(--p-soft);border:1px solid var(--p-line);box-shadow:none}
+  #view-question .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--p-green)}
+  #view-question .badge.given::before{background:#3e7a44}
+  #view-question .badge.claimed::before{background:#b07d4f}
+  #view-question .badge.confessed::before{background:#d9a441}
+  #view-question .badge.changed::before{background:#6d7fa8}
+  #view-question .badge.historical::before{background:#8a7a5c}
+  /* filter + thread picker: raised choices */
+  #view-question .filter-row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+  #view-question .filter-btn{cursor:pointer;border-radius:999px;padding:11px 18px;min-height:48px;font-size:15px;font-weight:600;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 10px 20px rgba(47,69,49,.10);transition:transform .15s,box-shadow .15s,background .15s}
+  #view-question .filter-btn:hover{transform:translateY(-2px)}
+  #view-question .filter-btn[aria-pressed="true"]{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-question .filter-btn[aria-pressed="true"]{background:var(--p-mustard);color:#223626}}
+  #view-question .picker-status{font-size:14px!important;margin-top:10px!important}
+  #view-question .thread-search{position:relative;flex:1 1 220px;max-width:340px;margin-left:auto}
+  #view-question .thread-search .search-icon{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--p-soft);display:flex;pointer-events:none}
+  #view-question .thread-search input{width:100%;min-height:50px;border:2px solid var(--p-choice-line);border-radius:999px;background:var(--p-choice);color:var(--p-ink);padding:10px 44px 10px 42px;font:inherit;font-size:15.5px;box-sizing:border-box}
+  #view-question .thread-search input::placeholder{color:var(--p-soft)}
+  #view-question .thread-search input:focus{outline:3px solid var(--p-mustard);outline-offset:1px;border-color:var(--p-mustard)}
+  #view-question .thread-search input::-webkit-search-cancel-button{display:none}
+  #view-question .search-clear{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:var(--p-flat);color:var(--p-ink);font-size:19px;line-height:1;cursor:pointer}
+  #view-question .search-clear[hidden]{display:none}
+  #view-question .picker-empty{margin-top:16px!important;text-align:center}
+  #view-question .picker-empty button{margin-left:10px;cursor:pointer;border-radius:999px;padding:9px 16px;min-height:44px;font-size:14.5px;font-weight:600;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink)}
+  @media(max-width:560px){#view-question .thread-search{flex:1 1 100%;max-width:none;margin-left:0}}
+  #view-question .thread-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  @media(max-width:560px){#view-question .thread-grid{grid-template-columns:1fr 1fr;gap:10px}}
+  #view-question .thread-card{cursor:pointer;text-align:left;border-radius:20px;padding:16px 18px;min-height:104px;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 12px 24px rgba(47,69,49,.10);transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column;gap:3px}
+  #view-question .thread-card:hover{transform:translateY(-2px);box-shadow:0 5px 0 rgba(47,69,49,.28),0 16px 30px rgba(47,69,49,.14)}
+  #view-question .thread-card[aria-pressed="true"]{border-color:#a87614;background:var(--p-cream2);box-shadow:inset 0 0 0 1.5px #a87614,0 3px 0 rgba(47,69,49,.28)}
+  #view-question .thread-card .t-cat{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--p-green)}
+  #view-question .thread-card[aria-pressed="true"] .t-cat{color:#a87614}
+  #view-question .thread-card .t-name{font-family:"Newsreader",Georgia,serif;font-size:21px;font-weight:500;line-height:1.15}
+  #view-question .thread-card .t-desc{color:var(--p-soft);font-size:13.5px;font-weight:300;line-height:1.45}
+  #view-question .thread-card .t-meta{margin-top:auto;padding-top:8px;font-size:12.5px;font-weight:600;color:var(--p-soft)}
+  @media(max-width:560px){#view-question .thread-card{padding:13px 14px;min-height:118px}#view-question .thread-card .t-name{font-size:18px}#view-question .thread-card .t-desc{font-size:12.5px}}
+  #view-question .scene .m-el{transition:opacity .9s ease}
+  #view-question .node.alt span{top:54px}
+  #view-question .line-wrap{height:82px}
+  @media(max-width:560px){#view-question .p-hero{padding-bottom:88px}#view-question .p-kicker{margin-top:20px}#view-question h1{font-size:38px}}
+  #view-question .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  /* thread picker */
+  #view-question .thread-row{display:flex;align-items:center;gap:14px;padding:15px 4px;border-top:1px solid var(--p-line)}
+  #view-question .thread-row .t-name{font-family:"Newsreader",Georgia,serif;font-size:20px;font-weight:500}
+  #view-question .thread-row .t-desc{color:var(--p-soft);font-size:14.5px;font-weight:300;line-height:1.5;margin-top:2px}
+  #view-question .thread-row .t-tag{margin-left:auto;flex:none;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--p-flat);color:var(--p-soft);border:1px solid var(--p-line)}
+  #view-question .thread-row.live .t-tag{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-question .thread-row.live .t-tag{background:var(--p-mustard);color:#223626}}
+  /* scene */
+  #view-question .scene{position:relative;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#101d33,#1f3a34 78%);min-height:230px;margin-bottom:8px}
+  #view-question .scene svg{display:block;width:100%;height:auto}
+  #view-question .scene .cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;color:rgba(244,236,215,.92);font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:16.5px;padding:0 18px}
+  #view-question .scene .star{transition:opacity .9s ease}
+  /* era bands + journey line */
+  #view-question .eras{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 4px}
+  #view-question .era{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--p-flat);color:var(--p-soft);border:1px solid var(--p-line);box-shadow:none;transition:background .3s,color .3s}
+  #view-question .era.now{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-question .era.now{background:var(--p-mustard);color:#223626}}
+  #view-question .line-wrap{position:relative;margin:30px 6px 6px;height:64px}
+  #view-question .bands{position:absolute;left:0;right:0;top:14px;height:14px;border-radius:99px;overflow:hidden;display:flex;opacity:.5}
+  #view-question .bands i{display:block;height:100%}
+  #view-question .track{position:absolute;left:0;right:0;top:20px;height:3px;border-radius:99px;background:var(--p-line)}
+  #view-question .fill{position:absolute;left:0;top:20px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--p-green),var(--p-mustard));transition:width .7s ease}
+  #view-question .node{position:absolute;top:21px;transform:translate(-50%,-50%);width:44px;height:44px;border:0;background:transparent;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
+  #view-question .node i{display:block;width:17px;height:17px;margin:auto;border-radius:50% 50% 50% 4px;transform:rotate(45deg);background:var(--p-card);border:2.5px solid var(--p-green);transition:background .3s,transform .3s}
+  #view-question .node.done i{background:var(--p-mustard);border-color:#a87614}
+  #view-question .node.now i{background:var(--p-mustard);border-color:#a87614;transform:rotate(45deg) scale(1.35);box-shadow:0 0 0 6px rgba(217,164,65,.28)}
+  #view-question .node span{position:absolute;left:50%;top:40px;transform:translateX(-50%);font-size:11px;font-weight:600;color:var(--p-soft);white-space:nowrap}
+  #view-question .node.now span{color:var(--p-ink)}
+  #view-question .scale-note{font-size:13px;color:var(--p-soft);font-weight:300;text-align:center;margin:2px 0 0}
+  /* stop card */
+  #view-question .progress{display:flex;justify-content:space-between;gap:12px;color:var(--p-soft);font-size:14px;margin:22px 2px 10px}
+  #view-question .bar{height:6px;border-radius:99px;background:var(--p-cream2);overflow:hidden;margin-bottom:20px}
+  #view-question .bar i{display:block;height:100%;width:11%;background:linear-gradient(90deg,var(--p-green),var(--p-mustard));border-radius:99px;transition:width .6s ease}
+  #view-question .stop-head{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  #view-question .stop-ref{font-family:"Newsreader",Georgia,serif;font-size:clamp(28px,6vw,38px);font-weight:500;line-height:1.1;margin:0}
+  #view-question .stop-title{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:20px;color:var(--p-soft);margin:6px 0 0}
+  #view-question .stop-meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  #view-question .meta-chip{font-size:13.5px;font-weight:500;color:var(--p-soft);background:var(--p-flat);border:1px solid var(--p-line);border-radius:999px;padding:6px 13px;box-shadow:none}
+  #view-question blockquote{margin:22px 0 0;padding:20px 22px;border-radius:18px;background:var(--p-cream);border:1px dashed var(--p-line);font-family:"Newsreader",Georgia,serif;font-size:clamp(19px,4.6vw,23px);line-height:1.5;font-style:italic}
+  #view-question blockquote footer{margin-top:10px;background:none;padding:0;text-align:left;font-family:"Outfit",system-ui,sans-serif;font-style:normal;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--p-green)}
+  #view-question .why-h{margin:24px 0 6px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--p-green)}
+  #view-question .why{color:var(--p-ink)!important}
+  #view-question .note{margin-top:20px;border-radius:16px;background:var(--p-flat);border:1px solid var(--p-line);padding:16px 18px;box-shadow:none}
+  #view-question .note b{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--p-soft);margin-bottom:6px}
+  #view-question .note p{font-size:15.5px}
+  #view-question .stop-anim{animation:seedRise .5s ease}
+  /* nav buttons: raised choices */
+  #view-question .nav{display:flex;gap:10px;margin-top:28px}
+  #view-question .nav button{cursor:pointer;border-radius:999px;padding:16px 22px;font-size:16.5px;font-weight:600;min-height:56px;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 12px 24px rgba(47,69,49,.12);transition:transform .15s,box-shadow .15s}
+  #view-question .nav button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 5px 0 rgba(47,69,49,.28),0 16px 30px rgba(47,69,49,.16)}
+  #view-question .nav button:active:not(:disabled){transform:translateY(1px);box-shadow:0 1px 0 rgba(47,69,49,.28)}
+  #view-question .nav button:disabled{opacity:.45;cursor:default;box-shadow:none}
+  #view-question .nav .next{flex:1;background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-question .nav .next{background:var(--p-mustard);color:#223626}}
+  /* ending */
+  #view-question .end{text-align:center}
+  #view-question .end .big{font-family:"Newsreader",Georgia,serif;font-size:clamp(27px,6vw,34px);line-height:1.3;margin:12px 0;color:var(--p-ink)}
+  #view-question .trail{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:20px 0}
+  #view-question .trail span{font-size:13px;font-weight:600;background:var(--p-flat);border:1px solid var(--p-line);border-radius:999px;padding:6px 12px;box-shadow:none}
+  #view-question .share-line{border:1px dashed var(--p-line);border-radius:16px;padding:18px;background:var(--p-cream);font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:17.5px;line-height:1.6;color:var(--p-ink)!important;text-align:left}
+  #view-question .end-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;justify-content:center}
+  #view-question .end-actions button,#view-question .end-actions a{cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;min-height:54px;border-radius:999px;padding:15px 22px;font-size:15.5px;font-weight:600;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 12px 24px rgba(47,69,49,.12)}
+  #view-question .end-actions .primary{background:var(--p-deep);color:var(--p-cream);border-color:transparent}
+  @media(prefers-color-scheme:dark){#view-question .end-actions .primary{background:var(--p-mustard);color:#223626}}
+  #view-question footer.p-foot{background:transparent;text-align:center;color:var(--p-soft);font-size:14px;line-height:1.7;padding:6px 20px 48px;font-weight:300}
+  #view-question footer.p-foot .serif{font-style:italic;font-size:16px;color:var(--p-ink)}
+  #view-question [hidden]{display:none!important}
+  @media(max-width:560px){#view-question .node span{font-size:10px}#view-question .p-links{font-size:13.5px}#view-question .p-links a:nth-child(2),#view-question .p-links a:nth-child(3){display:none}}
+  @media(prefers-reduced-motion:reduce){#view-question .stop-anim{animation:none}#view-question .fill,#view-question .bar i,#view-question .scene .star{transition:none}}
+
+  /* place scene: one pin, eras change around it */
+  #view-question .scene{background:linear-gradient(180deg,#33473a,#5a6b45 78%)}
+  #view-question .scene .layer{transition:opacity .9s ease}
+  #view-question .modern-line{font-size:14.5px!important;margin-top:8px!important}
+  #view-question .place-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  @media(max-width:560px){#view-question .place-grid{grid-template-columns:1fr 1fr;gap:10px}#view-question .p-hero{padding-bottom:72px}#view-question .p-lede{font-size:15.5px;line-height:1.55}}
+  #view-question .badge.debated::before{background:#6d7fa8}
+  #view-question .form-chip{font-family:"Newsreader",Georgia,serif;font-style:italic}
+
+  /* question: dawn prayer palette + prayer flow */
+  #view-question{--p-night1:#3a2f4a;--p-night2:#8a6a72}
+  #view-question .scene{background:linear-gradient(180deg,#3a2f4a,#7a5f6d 72%,#a87f6a)}
+  #view-question .badge.god::before{background:#d9a441}
+  #view-question .badge.human::before{background:#6d7fa8}
+  #view-question .badge.jesus::before{background:#b45f3f}
+  #view-question .badge.answered::before{background:#3e7a44}
+  #view-question .badge.withheld::before{background:#8a7a5c}
+  #view-question .badge.lament::before{background:#5a6b8a}
+  #view-question .badge.echoed::before{background:#96503d}
+  #view-question .pray-cta{margin-top:18px;width:100%;cursor:pointer;border-radius:999px;padding:17px 22px;font-size:16.5px;font-weight:600;min-height:58px;border:2px solid transparent;background:linear-gradient(120deg,#5a4668,#8a5f63);color:#fbf6e9;box-shadow:0 3px 0 rgba(58,47,74,.4),0 14px 28px rgba(58,47,74,.22)}
+  #view-question .pray-cta:hover{transform:translateY(-2px)}
+  #view-question .prayer{text-align:center;padding-top:clamp(30px,6vw,46px);padding-bottom:clamp(30px,6vw,46px)}
+  #view-question .pray-steps{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 0 30px}
+  #view-question .pray-steps span{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--p-flat);color:var(--p-soft);border:1px solid var(--p-line)}
+  #view-question .pray-steps span.now{background:#5a4668;color:#fbf6e9;border-color:transparent}
+  #view-question .pray-steps span.done{color:var(--p-ink)}
+  #view-question .pray-q{font-family:"Newsreader",Georgia,serif;font-size:clamp(34px,8vw,54px);line-height:1.15;margin:10px auto 16px;max-width:560px;color:var(--p-ink)}
+  #view-question .pray-body{max-width:560px;margin:0 auto;font-size:17.5px!important;line-height:1.8!important}
+  #view-question .pray-verse{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:clamp(20px,5vw,25px);line-height:1.55;color:var(--p-ink);max-width:540px;margin:18px auto}
+  #view-question .breath-wrap{margin:34px auto 8px;width:150px;height:150px;display:flex;align-items:center;justify-content:center}
+  #view-question .breath-orb{width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#f2d492,#d9a441 62%,#b07d4f);box-shadow:0 0 0 16px rgba(217,164,65,.16),0 0 60px 18px rgba(217,164,65,.25);animation:qBreath 8s ease-in-out infinite}
+  @keyframes qBreath{0%,100%{transform:scale(.82)}50%{transform:scale(1.22)}}
+  #view-question .breath-word{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:19px;color:var(--p-soft);min-height:28px}
+  #view-question .reflect-opts{display:grid;gap:10px;max-width:520px;margin:26px auto 6px;text-align:left}
+  #view-question .reflect-opt{cursor:pointer;border-radius:18px;padding:16px 20px;min-height:56px;font-size:16px;font-weight:500;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.24),0 10px 20px rgba(47,69,49,.09);transition:transform .15s,background .15s}
+  #view-question .reflect-opt:hover{transform:translateY(-2px)}
+  #view-question .reflect-opt[aria-pressed="true"]{background:var(--p-cream2);border-color:#a87614;box-shadow:inset 0 0 0 1.5px #a87614,0 3px 0 rgba(47,69,49,.24)}
+  #view-question .private-note{font-size:13.5px!important;margin-top:16px!important}
+  #view-question .written-prayer{font-family:"Newsreader",Georgia,serif;font-size:clamp(20px,5vw,24px);line-height:1.75;color:var(--p-ink);max-width:540px;margin:8px auto;text-align:left}
+  #view-question .carry-line{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:clamp(24px,6vw,32px);line-height:1.4;color:var(--p-ink);max-width:540px;margin:16px auto 6px}
+  #view-question .pray-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:34px}
+  #view-question .pray-nav button,#view-question .pray-nav a{cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;padding:15px 26px;font-size:16px;font-weight:600;border:2px solid var(--p-choice-line);background:var(--p-choice);color:var(--p-ink);box-shadow:0 3px 0 rgba(47,69,49,.28),0 12px 24px rgba(47,69,49,.11)}
+  #view-question .pray-nav .primary{background:#5a4668;color:#fbf6e9;border-color:transparent;min-width:210px}
+  #view-question .silence-btn{margin-top:18px;cursor:pointer;border-radius:999px;padding:12px 22px;min-height:50px;font-size:15px;font-weight:600;border:2px solid var(--p-choice-line);background:transparent;color:var(--p-ink)}
+  @media(prefers-reduced-motion:reduce){#view-question .breath-orb{animation:none}}
+  </style>
+<script>
+import questionData from '../../data/follow-the-question/questions.json';
+(function(){
+  "use strict";
+  var ART={
+    tree:'<g><path d="M360 232 C356 190 358 160 360 128" stroke="#4a380e" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="360" cy="104" r="46" fill="#5d8260"/><circle cx="322" cy="126" r="30" fill="#6f9a6a"/><circle cx="398" cy="126" r="30" fill="#6f9a6a"/><g fill="#f2c14e"><circle cx="344" cy="96" r="5"/><circle cx="378" cy="112" r="5"/><circle cx="360" cy="132" r="5"/></g></g>',
+    leaves:'<g fill="#7a9b76"><ellipse cx="318" cy="150" rx="52" ry="20" transform="rotate(-24 318 150)"/><ellipse cx="402" cy="150" rx="52" ry="20" transform="rotate(24 402 150)"/><ellipse cx="360" cy="118" rx="46" ry="18"/></g>',
+    path:'<g><path d="M300 240 C340 196 380 176 430 128" fill="none" stroke="#e8b94e" stroke-width="4" stroke-dasharray="1 10" stroke-linecap="round"/><circle cx="300" cy="240" r="8" fill="#fbf6e9"/><circle cx="430" cy="128" r="8" fill="#f2c14e"/></g>',
+    star:'<g fill="#f7ecc8"><path d="M360 84 l7 22 23 0 -18 14 7 22 -19 -13 -19 13 7 -22 -18 -14 23 0 Z"/><circle cx="292" cy="110" r="3.4"/><circle cx="432" cy="102" r="3.4"/><circle cx="404" cy="158" r="2.8"/><circle cx="318" cy="162" r="2.8"/></g>',
+    lamp:'<g><circle cx="360" cy="140" r="52" fill="#f2c14e" opacity=".22"/><path d="M360 108 C344 130 344 148 360 162 C376 148 376 130 360 108 Z" fill="#f2c14e"/><path d="M322 196 h76 l-10 22 h-56 Z" fill="#8a6a3a"/><path d="M360 218 v14" stroke="#8a6a3a" stroke-width="6" stroke-linecap="round"/></g>',
+    hill:'<g><path d="M252 238 C310 168 410 168 468 238 Z" fill="#5d8260"/><circle cx="360" cy="140" r="17" fill="#f2c14e"/><circle cx="360" cy="140" r="32" fill="#f2c14e" opacity=".2"/></g>',
+    wave:'<g fill="none" stroke="#a8c8d8" stroke-width="5" stroke-linecap="round"><path d="M268 150 q23 -18 46 0 t46 0 t46 0 t46 0"/><path d="M268 182 q23 -18 46 0 t46 0 t46 0 t46 0" opacity=".65"/><path d="M268 214 q23 -18 46 0 t46 0 t46 0 t46 0" opacity=".4"/></g>',
+    tower:'<g><rect x="330" y="110" width="60" height="128" rx="4" fill="#c9b48a"/><path d="M322 110 h76 l-10 -22 h-56 Z" fill="#8a6a3a"/><rect x="350" y="132" width="20" height="30" rx="9" fill="#3a2f4a"/><circle cx="360" cy="74" r="6" fill="#f2c14e"/></g>',
+    gate:'<g><path d="M312 238 V150 a48 48 0 0 1 96 0 V238" fill="none" stroke="#c9b48a" stroke-width="13"/><path d="M360 238 V118" stroke="#c9b48a" stroke-width="5"/><circle cx="360" cy="96" r="7" fill="#f2c14e"/></g>',
+    flame:'<g><circle cx="360" cy="150" r="56" fill="#e8874e" opacity=".2"/><path d="M360 96 C330 138 332 172 360 196 C388 172 390 138 360 96 Z" fill="#e8874e"/><path d="M360 132 C344 156 346 176 360 190 C374 176 376 156 360 132 Z" fill="#f2c14e"/></g>',
+    stump:'<g><path d="M318 238 l10 -52 h64 l10 52 Z" fill="#8a6a3a"/><ellipse cx="360" cy="186" rx="32" ry="8" fill="#c9b48a"/><path d="M360 186 C358 162 362 148 372 134" stroke="#5d8260" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="384" cy="128" rx="17" ry="8" transform="rotate(-30 384 128)" fill="#7a9b76"/></g>',
+    cross:'<g><path d="M360 92 V238 M316 140 H404" stroke="#f4ecd7" stroke-width="13" stroke-linecap="round"/><circle cx="360" cy="140" r="66" fill="#f2c14e" opacity=".14"/></g>',
+    shore:'<g><path d="M300 168 C330 138 392 138 424 168 C392 196 330 196 300 168 Z" fill="#a8c8d8"/><path d="M424 168 l34 -24 v48 Z" fill="#7fa8bc"/><circle cx="338" cy="162" r="5" fill="#223626"/><g fill="none" stroke="#a8c8d8" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M268 216 q23 -16 46 0 t46 0 t46 0 t46 0"/></g><g stroke="#e8874e" stroke-width="5" stroke-linecap="round"><path d="M360 118 C350 100 356 88 360 76 C366 90 372 102 360 118"/></g></g>',
+    darkness:'<g><circle cx="360" cy="128" r="44" fill="#f4ecd7" opacity=".9"/><circle cx="382" cy="114" r="38" fill="#3a2f4a"/><g fill="#f7ecc8" opacity=".55"><circle cx="286" cy="96" r="3"/><circle cx="448" cy="88" r="3"/><circle cx="420" cy="168" r="2.6"/><circle cx="300" cy="176" r="2.6"/></g><path d="M252 240 C316 196 404 196 468 240 Z" fill="#223626"/></g>',
+    bones:'<g fill="#f4ecd7"><g transform="rotate(-18 320 196)"><rect x="292" y="188" width="56" height="13" rx="6"/><circle cx="292" cy="190" r="10"/><circle cx="292" cy="202" r="10"/><circle cx="348" cy="190" r="10"/><circle cx="348" cy="202" r="10"/></g><g transform="rotate(14 404 218)"><rect x="376" y="210" width="56" height="13" rx="6"/><circle cx="376" cy="212" r="10"/><circle cx="376" cy="224" r="10"/><circle cx="432" cy="212" r="10"/><circle cx="432" cy="224" r="10"/></g><path d="M330 150 q30 -34 60 0" fill="none" stroke="#f4ecd7" stroke-width="7" stroke-linecap="round"/></g>',
+    breath:'<g fill="none" stroke="#cfe8dd" stroke-width="6" stroke-linecap="round"><path d="M262 132 h118 a24 24 0 1 0 -24 -24"/><path d="M252 176 h168 a26 26 0 1 1 -26 26" opacity=".75"/><path d="M286 218 h96" opacity=".5"/></g>'
+  };
+  var BADGES=questionData.badges;
+  var ERACOLORS=questionData.eraColors;
+  var QUESTIONS=questionData.questions;
+  var $=function(id){return document.getElementById(id)};
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+  var filters=[["all","All questions"],["god","God asks"],["human","Humans ask"],["jesus","Jesus asks"],["lament","Lament"]];
+  var curFilter="all",query="",cur=0,idx=0,prayStep=0,reflectChoice=-1,silenceTimer=null;
+
+  var fRow=$("qFilters");
+  filters.forEach(function(f){
+    var b=document.createElement("button");b.type="button";b.className="filter-btn";
+    b.textContent=f[1];b.setAttribute("aria-pressed",f[0]==="all"?"true":"false");
+    b.addEventListener("click",function(){curFilter=f[0];
+      fRow.querySelectorAll(".filter-btn").forEach(function(x){x.setAttribute("aria-pressed","false")});
+      b.setAttribute("aria-pressed","true");renderPicker();});
+    fRow.insertBefore(b,$("qSearch").closest(".thread-search"));
+  });
+  var search=$("qSearch"),clear=$("qSearchClear");
+  search.addEventListener("input",function(){query=search.value.trim().toLowerCase();clear.hidden=!query;renderPicker();});
+  function clearSearch(){search.value="";query="";clear.hidden=true;renderPicker();search.focus();}
+  clear.addEventListener("click",clearSearch);
+  $("qPickerEmptyClear").addEventListener("click",clearSearch);
+
+  function visible(p){
+    if(curFilter!=="all"&&p.tags.indexOf(curFilter)===-1)return false;
+    if(query&&(p.name+" "+p.desc+" "+p.kindLabel+" "+p.glyphSub).toLowerCase().indexOf(query)===-1)return false;
+    return true;
+  }
+  function renderPicker(){
+    var grid=$("qGrid");grid.innerHTML="";var n=0;
+    QUESTIONS.forEach(function(p,i){
+      if(!visible(p))return;n++;
+      var b=document.createElement("button");b.type="button";b.className="thread-card";
+      b.setAttribute("aria-pressed",i===cur?"true":"false");
+      b.innerHTML='<span class="t-cat">'+esc(p.kindLabel)+'</span><span class="t-name">'+esc(p.name)+'</span><span class="t-desc">'+esc(p.desc)+'</span><span class="t-meta">'+p.stops.length+' stops · then prayer · '+esc(p.stops[0].short)+' → '+esc(p.stops[p.stops.length-1].short)+'</span>';
+      b.addEventListener("click",function(){selectQ(i,true);});
+      grid.appendChild(b);
+    });
+    $("qPickerEmpty").hidden=n>0;
+    $("qPickerStatus").textContent=n===QUESTIONS.length?"Thirty-seven questions open — all seven batches, the catalogue complete. Choose one and slow down.":n+" of "+QUESTIONS.length+" questions shown.";
+  }
+  function selectQ(i,scroll){
+    cur=i;idx=0;reflectChoice=-1;$("qPrayer").hidden=true;stopSilence();
+    renderPicker();renderStage();
+    if(scroll)$("qStage").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  function renderStage(){
+    var p=QUESTIONS[cur];
+    $("qHead").textContent="Question "+(cur+1)+" of "+QUESTIONS.length+" · "+p.name+" · "+p.kindLabel.toLowerCase();
+    $("qIntro").textContent=p.intro;
+    $("qLang").textContent=p.lang;
+    $("qGlyph").textContent=p.glyph;
+    $("qGlyphSub").textContent=p.glyphSub;
+    var eras=[];p.stops.forEach(function(s){if(eras.indexOf(s.era)===-1)eras.push(s.era)});
+    $("qEras").innerHTML=eras.map(function(e){return '<span class="era" data-era="'+esc(e)+'">'+esc(e)+'</span>'}).join("");
+    $("qBands").innerHTML=p.stops.map(function(s){
+      return '<i style="flex:1;background:'+ERACOLORS[eras.indexOf(s.era)%ERACOLORS.length]+'"></i>'}).join("");
+    var line=$("qLine");line.querySelectorAll(".node").forEach(function(n){n.remove()});
+    p.stops.forEach(function(s,i){
+      var b=document.createElement("button");b.type="button";b.className="node"+(i%2?" alt":"");
+      b.style.left=(p.stops.length===1?50:(4+i*(92/(p.stops.length-1))))+"%";
+      b.setAttribute("aria-label","Stop "+(i+1)+": "+s.ref+" — "+s.title);
+      b.innerHTML="<i></i><span>"+esc(s.short)+"</span>";
+      b.addEventListener("click",function(){idx=i;renderStop();});
+      line.appendChild(b);
+    });
+    renderStop();
+  }
+  function renderStop(){
+    var p=QUESTIONS[cur],s=p.stops[idx],n=p.stops.length;
+    $("qProg").textContent="Stop "+(idx+1)+" of "+n;
+    $("qEraNow").textContent=s.era+" · "+s.when;
+    $("qBar").style.width=((idx+1)/n*100)+"%";
+    $("qFill").style.width=(n===1?100:(4+idx*(92/(n-1))))+"%";
+    $("qCap").textContent=s.cap;
+    document.querySelectorAll("#qEras .era").forEach(function(e){
+      e.classList.toggle("now",e.getAttribute("data-era")===s.era);});
+    document.querySelectorAll("#qLine .node").forEach(function(node,i){
+      node.classList.toggle("done",i<idx);node.classList.toggle("now",i===idx);
+      if(i===idx)node.setAttribute("aria-current","true");else node.removeAttribute("aria-current");});
+    $("qLayers").innerHTML=p.stops.map(function(x,i){
+      var op=i===idx?1:(i<idx?0.22:0);
+      return '<g class="layer" opacity="'+op+'">'+(ART[x.art]||"")+'</g>';}).join("");
+    $("qStop").innerHTML=
+      '<div class="stop-anim"><div class="stop-head"><h3 class="stop-ref">'+esc(s.ref)+'</h3>'+
+      '<span class="badge '+s.badge+'">'+esc(BADGES[s.badge])+'</span></div>'+
+      '<p class="stop-title">'+esc(s.title)+'</p>'+
+      '<div class="stop-meta"><span class="meta-chip">'+esc(s.era)+'</span><span class="meta-chip">'+esc(s.when)+'</span><span class="meta-chip">'+esc(s.who)+'</span><span class="meta-chip form-chip">'+esc(s.form)+'</span></div>'+
+      '<blockquote>'+esc(s.verse)+'<footer>'+esc(s.ref)+'</footer></blockquote>'+
+      '<h4 class="why-h">Hear it in its moment</h4><p class="why">'+esc(s.why)+'</p>'+
+      (s.note?'<div class="note"><b>Reading it honestly</b><p>'+esc(s.note)+'</p></div>':'')+
+      '</div>';
+    $("qPrev").disabled=idx===0;
+    $("qNext").textContent=idx===n-1?"Finish — then pray →":"Next stop →";
+  }
+  $("qPrev").addEventListener("click",function(){if(idx>0){idx--;renderStop();}});
+  $("qNext").addEventListener("click",function(){
+    var p=QUESTIONS[cur];
+    if(idx<p.stops.length-1){idx++;renderStop();}
+    else{openPrayer();}
+  });
+  $("qPrayCta").addEventListener("click",openPrayer);
+
+  /* ---------- prayer flow: hear -> sit -> reflect -> pray -> carry ---------- */
+  var STEP_LABELS=["Hear","Sit","Reflect","Pray","Carry"];
+  function openPrayer(){prayStep=0;reflectChoice=-1;renderPrayer();
+    var el=$("qPrayer");el.hidden=false;
+    el.scrollIntoView({behavior:"smooth",block:"start"});}
+  function stopSilence(){if(silenceTimer){clearInterval(silenceTimer);silenceTimer=null;}}
+  function shareText(p){return p.name+" — "+p.carry+" ("+p.carryRef+") · mustard. · Follow the question";}
+  function renderPrayer(){
+    stopSilence();
+    var p=QUESTIONS[cur];
+    $("qPraySteps").innerHTML=STEP_LABELS.map(function(l,i){
+      return '<span class="'+(i===prayStep?"now":(i<prayStep?"done":""))+'">'+l+'</span>'}).join("");
+    var body=$("qPrayerBody"),html="";
+    if(prayStep===0){
+      html='<p class="pray-body">Hear the question, in its moment — '+esc(p.stops[0].who.toLowerCase())+', '+esc(p.stops[0].ref)+'.</p>'+
+        '<p class="pray-q">'+esc(p.name)+'</p>'+
+        '<p class="pray-verse">'+esc(p.stops[0].verse)+'</p>'+
+        '<p class="pray-body">Read it once more, slowly. Let it be addressed to you.</p>';
+    }else if(prayStep===1){
+      html='<p class="pray-q" style="font-size:clamp(28px,6vw,40px)">'+esc(p.name)+'</p>'+
+        '<div class="breath-wrap" aria-hidden="true"><div class="breath-orb"></div></div>'+
+        '<p class="breath-word" id="qBreathWord">breathe in…</p>'+
+        '<p class="pray-body">'+esc(p.sit)+'</p>'+
+        '<button type="button" class="silence-btn" id="qSilence">Begin 30 seconds of silence</button>'+
+        '<p class="private-note">The breathing is an offer, not a requirement. Stay as long as you like; continue whenever you are ready.</p>';
+    }else if(prayStep===2){
+      html='<p class="pray-body">Reflect — gently, and only for yourself.</p>'+
+        '<p class="pray-q" style="font-size:clamp(28px,6vw,40px)">'+esc(p.reflect)+'</p>'+
+        '<div class="reflect-opts" role="group" aria-label="Reflect privately">'+
+        p.options.map(function(o,i){
+          return '<button type="button" class="reflect-opt" data-i="'+i+'" aria-pressed="'+(reflectChoice===i?"true":"false")+'">'+esc(o)+'</button>'}).join("")+
+        '</div>'+
+        '<p class="private-note">Optional, changeable, unscored — and never stored or shared. Or tap nothing, and simply sit.</p>';
+    }else if(prayStep===3){
+      html='<p class="pray-body">Pray it back — silently, or aloud. Words drawn from the passage itself:</p>'+
+        '<p class="written-prayer" style="margin-top:26px">'+esc(p.prayer)+'</p>';
+    }else{
+      html='<p class="pray-body">Carry one line into your day:</p>'+
+        '<p class="carry-line">'+esc(p.carry)+'</p>'+
+        '<p class="pray-body" style="font-size:14.5px!important">'+esc(p.carryRef)+'</p>'+
+        '<p class="pray-body" style="margin-top:24px;text-align:left">'+esc(p.summary)+'</p>'+
+        '<div class="trail" aria-label="Stops you followed">'+p.stops.map(function(s){return "<span>"+esc(s.short)+"</span>"}).join("")+'</div>'+
+        '<p class="share-line" style="text-align:left">'+esc(shareText(p))+'</p>'+
+        '<p class="private-note">The share line carries the question and the line only — never your reflection.</p>'+
+        '<p id="qCopyNote" style="margin-top:12px;font-size:14.5px" aria-live="polite"></p>';
+    }
+    var nav='<div class="pray-nav">';
+    if(prayStep>0)nav+='<button type="button" id="qPrayBack">← Back</button>';
+    if(prayStep<4){
+      var labels=["Sit with it →","Reflect →","Pray it back →","Carry one line →"];
+      nav+='<button type="button" class="primary" id="qPrayNext">'+labels[prayStep]+'</button>';
+    }else{
+      nav+='<button type="button" class="primary" id="qCopy">Copy the share line</button>'+
+           '<button type="button" id="qAgain">Sit with it again</button>'+
+           '<button type="button" id="qChoose">Choose another question</button>'+
+           '<a href="/">Back home</a>';
+    }
+    nav+='</div>';
+    body.innerHTML=html+nav;
+
+    if(prayStep===1){
+      var word=$("qBreathWord"),inhale=true;
+      silenceTimer=setInterval(function(){inhale=!inhale;if(word)word.textContent=inhale?"breathe in…":"breathe out…";},4000);
+      $("qSilence").addEventListener("click",function(){
+        var btn=this,left=30;btn.disabled=true;
+        btn.textContent="Silence… "+left;
+        var t=setInterval(function(){left--;
+          if(left<=0){clearInterval(t);btn.disabled=false;btn.textContent="Begin 30 seconds of silence";
+            if(word)word.textContent="Amen. Continue when ready.";}
+          else btn.textContent="Silence… "+left;
+        },1000);
+      });
+    }
+    if(prayStep===2){
+      body.querySelectorAll(".reflect-opt").forEach(function(b){
+        b.addEventListener("click",function(){
+          var i=Number(b.getAttribute("data-i"));
+          reflectChoice=(reflectChoice===i?-1:i);
+          body.querySelectorAll(".reflect-opt").forEach(function(x,j){
+            x.setAttribute("aria-pressed",j===reflectChoice?"true":"false");});
+        });
+      });
+    }
+    var back=$("qPrayBack");if(back)back.addEventListener("click",function(){prayStep--;renderPrayer();});
+    var next=$("qPrayNext");if(next)next.addEventListener("click",function(){prayStep++;renderPrayer();
+      $("qPrayer").scrollIntoView({behavior:"smooth",block:"start"});});
+    var again=$("qAgain");if(again)again.addEventListener("click",function(){prayStep=0;reflectChoice=-1;renderPrayer();});
+    var choose=$("qChoose");if(choose)choose.addEventListener("click",function(){
+      $("qPicker").scrollIntoView({behavior:"smooth",block:"start"});});
+    var copyBtn=$("qCopy");if(copyBtn)copyBtn.addEventListener("click",function(){
+      var text=shareText(QUESTIONS[cur]),note=$("qCopyNote");
+      function done(){if(note)note.textContent="Copied — pass it on.";}
+      function copy(){
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(done);}
+        else{var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(_){}ta.remove();done();}
+      }
+      if(navigator.share){navigator.share({text:text}).catch(function(err){if(!err||err.name!=="AbortError")copy();});}
+      else copy();
+    });
+  }
+
+  renderPicker();renderStage();
+})();
+</script>
